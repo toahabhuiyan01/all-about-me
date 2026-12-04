@@ -15,13 +15,16 @@ export default function Experience() {
       title="Four roles, each with the receipts."
       lead="Reverse-chronological. Every entry links to a case study with the problems, the features, and the improvements behind it."
     >
-      <ol className="border-border lg:border-l lg:pl-10">
+      {/* The spine starts at the first entry's first line, so the list needs
+          top clearance — otherwise the rule, the spine and the index chip all
+          land on the same pixel and collide. */}
+      <ol className="border-border pt-2 lg:border-l lg:pl-10">
         {entries.map(({ entry, caseStudy }, index) => (
           <Reveal
             key={`${entry.company}-${entry.dates}`}
             as="li"
             delay={index * 60}
-            className="divider-row relative py-8 first:border-t-0 first:pt-0"
+            className="divider-row relative py-8"
           >
             <div className="flex flex-wrap items-baseline gap-x-4 gap-y-2">
               <span className="index-chip shrink-0">
@@ -34,21 +37,25 @@ export default function Experience() {
               <p className="mono-label ml-auto">{entry.dates}</p>
             </div>
 
-            <p className="mono-label mt-2.5">{entry.location}</p>
+            <p className="mono-label mt-3">{entry.location}</p>
 
             <ul className="mt-4 space-y-2.5">
               {entry.bullets.map((bullet) => (
                 <li
                   key={bullet}
-                  className="max-w-3xl leading-relaxed text-muted-foreground"
+                  className="flex max-w-3xl gap-3 leading-relaxed text-muted-foreground"
                 >
-                  {bullet}
+                  <span
+                    aria-hidden="true"
+                    className="mt-[0.6em] size-1.5 shrink-0 rounded-full bg-accent/60"
+                  />
+                  <span>{bullet}</span>
                 </li>
               ))}
             </ul>
 
             {caseStudy && (
-              <div className="mt-5 flex flex-wrap items-center gap-2 border-t border-border pt-4">
+              <div className="mt-6 flex flex-wrap items-center gap-2 border-t border-border pt-4">
                 <span className="mono-label mr-1">Shipped</span>
                 {caseStudy.shipped.slice(0, MAX_CHIPS).map((group) => (
                   <span key={group.product} className="chip">
