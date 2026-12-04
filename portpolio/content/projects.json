@@ -20,6 +20,7 @@
       "architecture": "Four services behind one domain: a NestJS API owning the prescription, appointment, and auth modules; a React doctor dashboard and a Next.js patient portal as separate frontends; an Express search microservice dual-writing medicine data into Meilisearch. Redis carries sessions and a BullMQ mail queue with retries and a dead-letter queue. Docker containers are built and deployed by GitHub Actions to a VPS, with Prometheus scraping the API and Grafana/Loki serving dashboards.",
       "challenge": "Giving patients access to a prescription without a full account. The solution was relationship-based authorization with OpenFGA — the patient is the owner, the prescribing doctor is a viewer — so sharing is a QR link with a scoped token instead of a credentials hand-off, and the trade-off is written up in an ADR.",
       "outcome": "Live at docdesk.bd and app.docdesk.bd (HTTP 200 verified 2026-11-19). 249 commits, built solo from May to Aug 2026, with CI/CD, a full Prometheus/Grafana/Loki monitoring stack, privacy and terms pages, and ADRs for the hard decisions.",
+      "resumeLine": "Live at docdesk.bd and app.docdesk.bd (HTTP 200 verified 2026-11-19). 249 commits solo, with CI/CD, a Prometheus/Grafana/Loki stack, and ADRs for the hard decisions.",
       "techStack": [
         "TypeScript",
         "NestJS",
@@ -71,6 +72,7 @@
       "architecture": "A Next.js app on Vercel owns auth, licensing, teams, the Google Ads API connection, and the automation engine over MongoDB with Mongoose. A scheduled sync job pulls search terms per connected account through the Google Ads API and normalizes them into the account's search-term history. The detection pass scores each new term against that account's saved preferences and campaign context, producing a negative candidate or discarding it. Depending on the account's mode, candidates are either applied immediately as campaign negatives through the same API or held in an approval queue in the dashboard, where a reviewer approves or dismisses each one. Every write is logged with its reason and a reversal record. The Chrome MV3 extension stays a thin client: a content script reads the Google Ads DOM, a service worker holds no secrets, and every license check round-trips to the server where the key is bound to a 32-byte device fingerprint.",
       "challenge": "Making automation safe enough to leave running. A wrong negative silently kills valid traffic, so the engine had to be conservative and reversible: preferences are explicit per account, every candidate carries the reason it was flagged, auto-mode has a reviewable trail with the ability to undo, and the approval queue exists precisely so a team can start there and graduate to automatic once they trust it. Licensing was the second hard problem — anything checked inside the extension can be patched out, so validation runs server-side with device binding and a switch-device flow. On the DOM side, Google Ads renders tables through Angular, so a MutationObserver keeps the capture layer attached as rows appear and disappear.",
       "outcome": "Live at app.keywordfix.io on Vercel (HTTP 200 verified 2026-11-19). The AI negative-keyword engine is built and running: connected accounts sync search terms on a schedule and apply negatives automatically or through the review queue. 159 commits, built solo from Jun 2025 to Jul 2026. Stripe subscriptions and coupons were built and later shelved to branches when the core workflow mattered more than billing.",
+      "resumeLine": "Live at app.keywordfix.io. 159 commits solo: Google Ads API sync, AI relevance scoring, automatic or reviewed negatives, licensing, teams, and admin.",
       "techStack": [
         "TypeScript",
         "Next.js",
@@ -117,6 +119,7 @@
       "architecture": "A NestJS backend with 17 modules and 13 TypeORM entities coordinates ingestion, embedding, and chat. Documents are chunked and embedded into Qdrant as dense and sparse vectors; hybrid retrieval fuses both with RRF, then a retrieval orchestrator rewrites the query, expands it when confidence is low, and deduplicates parent chunks before the prompt is assembled. BullMQ on Redis rate-limits training jobs, and a React dashboard plus an iframe widget sit in front.",
       "challenge": "Retrieval quality. Follow-up questions retrieve the wrong chunks because the embedded query has no history, and naive query expansion drowns the results in noise. The fix was LLM query rewriting for follow-ups, confidence-gated expansion that only fires when the first retrieval looks weak, and parent-chunk dedup — each stage designed to fail gracefully into the previous one.",
       "outcome": "Not deployed — a learning project, and I say so plainly. The backend's last commit was Sep 2026 with the strongest work unmerged on a branch; portfolio claims in the repo were checked against the actual code and corrected where they overstated things.",
+      "resumeLine": "Not deployed, built to learn RAG end to end. Hybrid dense/sparse retrieval with RRF, query rewriting, citations, and rate-limited background jobs.",
       "techStack": [
         "TypeScript",
         "NestJS",
@@ -158,6 +161,7 @@
       "architecture": "A single React Native app with Expo Router, Zustand for local state, and TanStack Query for the few network calls (prayer times, health data). Everything else is on-device: AsyncStorage for tracking data, expo-notifications for alarms, and an hourly background task that refills the exact-alarm buffer. No account system, no backend, no analytics.",
       "challenge": "Making the Azan ring after a phone reboot. The OS wipes scheduled notifications on restart, so the scheduler keeps a five-day buffer of exact alarms, detects reboots by diffing its saved schedule against the OS queue, refills from a background task every hour, and retries prayer-time fetches with backoff.",
       "outcome": "Feature-complete at version 4.1.2 with EAS dev, preview, and production build profiles ready, but never launched: Play Store submission is blocked on a privacy policy, versionCode, and store listing assets. Paused since May 2026.",
+      "resumeLine": "Feature-complete at v4.1.2 with EAS build profiles; reboot-safe Azan alarms, offline Quran audio, and on-device data only.",
       "techStack": [
         "TypeScript",
         "React Native",

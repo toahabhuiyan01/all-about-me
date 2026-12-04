@@ -15,6 +15,8 @@ export interface Project {
   architecture: string;
   challenge: string;
   outcome: string;
+  /** One-line result for the résumé, which is terser than the case study. */
+  resumeLine?: string;
   techStack: string[];
   links: { live?: string; repo?: string };
   image: string;

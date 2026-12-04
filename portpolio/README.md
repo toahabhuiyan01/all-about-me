@@ -45,7 +45,7 @@ portpolio/
 │   ├── content.ts            # Typed loaders + siteUrl() helper
 │   └── types.ts              # Profile / Project types
 └── public/
-    ├── resume.pdf            # Download button target (placeholder — replace it)
+    ├── resume.pdf            # Download button target (generated — see ../resume/)
     └── projects/*.svg        # Project previews (placeholders — replace with screenshots)
 ```
 
@@ -173,7 +173,9 @@ per IP.
 ## Customize before you ship
 
 - [ ] **Screenshots** — replace `public/projects/*.svg` with real 1280×720 WebP captures
-- [ ] **Resume** — replace `public/resume.pdf` (currently a generated placeholder page)
+- [x] **Resume** — `public/resume.pdf` is generated from this site's own content by
+      `../resume/scripts/build.sh`, so the download always matches the site. Rerun
+      that script after changing `content/profile.json` or `content/projects.json`.
 - [ ] **Copy** — review `content/profile.json`: pitch, about paragraphs, years of
       experience, `openTo` (remote / relocation / on-site), and availability line
 - [ ] **Metrics** — the experience bullets use real claims; add or adjust numbers
