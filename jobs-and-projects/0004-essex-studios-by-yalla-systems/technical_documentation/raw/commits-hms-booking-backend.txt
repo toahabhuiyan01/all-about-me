@@ -1,0 +1,237 @@
+12d7b422c1040cb6f8cf3fcd753c4b88a44c9e15|2026-11-07|test(booking-slots.service): add slot duration to HIS test mocks
+7347f7ebbadeee561e7b67e3f01dde7493ddf6d4|2026-11-07|refactor: use precomputed slot duration instead of re-inferring
+5e92aed78d974336879a525518e36316b1e38531|2026-11-07|fix(his-integration): correct duration handling and edge cases
+6bbc194d392b12cb3713dba88b7c4ad3c9133bf2|2026-11-04|feat(his-booking): add CP_Time with calculated appointment duration
+e0a99045e5dec1745e236e199d15598c886eecfa|2026-11-04|index on scrum-1707: 98241b7 feat(time, booking): add dynamic HIS slot duration logic
+4060b9683c9ebbf37e3533da4863f3dc8a28f0d2|2026-11-04|test(outbox-cron): add test for default account fallback
+5b99e37e8b92294ad0f06507a7099e8998256132|2026-11-04|feat(his): add default HIS account handling for guest bookings
+1adefb4eb28ac8b1e3929f629e474da7cd24bff0|2026-11-04|chore: use proUID on the patID and actlaulPatId, based on the required data.
+98241b719e7d8e1809cd0ea00526c77968d85629|2026-11-04|feat(time, booking): add dynamic HIS slot duration logic
+969628c5f2490ccee24522fe3589099183407249|2026-11-03|feat: add support for linking HIS patient profiles and track linked facilities
+b5979e95f24cbf053b887f3370dd7d38076a7441|2026-10-28|fix(manage-patient): update endpoint and payloads
+fc9ca88b6bd06bb8a9a45bb9128e7b0e8d577684|2026-10-28|feat(his, mailer): add patient phone update sync to HIS
+2c013e17473bb15ad7c17fb9353c57ce8c435bd6|2026-10-26|feat(auth, cache, types): add readonly JWT access control and session caching
+aef62247a8676f5ff833ff4af5538ea69f3482dc|2026-10-23|fix(his-booking): add phone to app name for default bookings
+9304fb5b871d9998152d1ff77254dfa38a5729ff|2026-10-20|feat(his): add HIS phone-already-registered fallback to default account
+d2a74d655a1b1f72cbb22a3227e98da262bee571|2026-10-19|fix: remove SuperAdminGuard from getAll route
+1ec368389782320d701762fa314b32aff82f1201|2026-10-18|fix(his-booking): correct phone number handling for HIS bookings
+05ea67ff73f317f1c84572d05a8042e8f3da08e3|2026-10-18|fix(his-booking): correct phone number handling for HIS bookings
+41bc9c8c1af90915b5febe1bec8297abeffe209e|2026-10-18|refactor(his-error): extract shared rejection util
+940b6dc57c0346616716241ace64c1d7cc0b67be|2026-10-18|feat(external-hospital): add scoped patient registration and error handling
+bf1dc847a02ecc383ac76a20efd31309abc450e1|2026-10-17|refactor: remove caching and notification logic
+bd26c5326a79b932ef4868b9e09a6a16f457e895|2026-10-17|chore: add utils/*.local.ts to .gitignore
+11b513a272ad7c9503cfef597a95746d5c82fc4e|2026-10-17|feat(his): add encrypted storage for HIS credentials
+e72ca85861e3a3cbb57fb993c65f429503cf94d7|2026-10-17|Refactor registrationPayload structure
+3ca3b8617c5495bbbeb2b550b1fedfa34b5ab816|2026-10-17|Implement error handling for credential caching
+3962f8c63fccfda2ddd5902ed3e66122a60a0b6c|2026-10-16|feat(his): improve token handling and fix name mapping
+93da01b1613f7f710690be29c32718d49399a266|2026-10-16|feat(his): add patient HIS registration and booking support
+74e18cab92401dfee164d0d32b7c4ae8a85bb850|2026-10-15|chore(external-data-fetch): remove caching logic from external data fetch service
+c14eb3b2cc484bda8ccdd73189696a8229e471d0|2026-10-12|Update match scoring descriptions in autofill service
+f38a385df237b1e2d71e7f50c87c158d803aae38|2026-10-12|test(autofill.service): add test for fuzzy search query deduplication
+b446005594605ed8101a57319da3d2baad5d1263|2026-10-12|perf(autofill): optimize matching and threshold
+b797bcfa377c4b8d3a6553fa7206bff17ee1a256|2026-10-12|feat(external-hospital-mapping): add fuzzy typo-tolerant matching for autofill suggestions
+5a7a1d462985d4f1c177ea858b80c3e0ee8fdf56|2026-10-11|Merge branch 'dev' into scrum-1491-fix-reschedule
+2138a13cb2b1c4de30709b67105e4f2d09e3d456|2026-10-10|feat(integration): add HIS profile details and proUID caching
+8e76c03166a0dac0f06ce40a0f2fc604e89a8964|2026-10-10|fix(booking-slots): always release old slots during rescheduling
+cd670457f0d52b52eecf54223c12bcea1c448842|2026-10-10|Update eventType in booking_outbox on down migration
+b36f32fba1eb7195b17ee1c7301744fbf8c6d072|2026-10-10|wipe: console log
+abb2fbe570747b124551f3b33debba9f06a96ea7|2026-10-08|feat(booking): add booking rescheduling workflow
+f8e52685a48bd3b299dd3dbc6ef05e53cc702119|2026-10-05|refactor(booking): move get events query dto to dedicated dto file
+4ca6ee1c45f89918d123971519d50b01299a18b0|2026-10-05|Refactor condition to check status length
+122da1bbceda11ed4e13ee2a67252306023be340|2026-10-03|refactor: remove rescheduled date/time assignments
+2aafa6b980de850fc0f5d54f2fe6c1952f3ecc4b|2026-09-30|feat(booking): add include/exclude status filters
+6006dba98fd944b7de63f79b50c01b52400be0dc|2026-09-26|Update comments for handleCron method
+2ff53bb39c206eb8b1c0834afe4ae91ea6100bd8|2026-09-26|refactor: remove unused unknownReason booking slot fields
+e3ba97f12563741757469d9a6845a42e6065a2f2|2026-09-23|feat: add booking reschedule event handling
+4d4e9861438fe93c737f473cd2a8c03b246bd257|2026-09-22|feat(booking): add completed booking status
+6c8c1098226e10b4b97445cf080135e2ebc478d7|2026-09-21|feat: add booking unknown reason and new status
+ab43c1de8c7a104153a87345d834154e95dae704|2026-09-21|fix(migration): update booking status enum migration
+78b9a17723d55130676c6c7211a535c1bf74b803|2026-09-20|refactor: update booking statuses and add new fields
+8c6f255407d6c294baab2223c3eace65030f8562|2026-09-12|chore: restrict the appointment only for the patients.
+73ddf4652a3c58e4fb62e99f2739062cdfacdb9b|2026-09-09|fix: test case.
+0385303b4879063aee1c1f44a9d0066f5d3b256c|2026-09-09|refactor(booking-slots): add transaction validation to reschedule bookings
+02a8d21526639202e0b152c54c843a8d5fac4375|2026-09-09|feat(booking): add reschedule booking functionality
+64388fbfd78c38eda48c29dfe2c7d101472f4dd0|2026-09-09|refactor: extract shared nurse filter logic
+3681b20bef5f4e1e5e3da38cb96a902ccae8825f|2026-09-08|feat(booking): add nurseIds filter for nurse service availability
+4b6d47b5f5bfa1c6e5b7cb54cbeb905ec4aa7fcd|2026-09-07|feat: add nurse id filter for booking slot queries
+43d8b487605116adf42b28e69206d1acecf17133|2026-09-07|feat(booking): add GET endpoint for booking slots by date
+a77f4e6ef008b638323c227301e0e075bebef4da|2026-08-25|refactor: cleanup old HIS types and dedup tokens
+a8443fe4e99645b0ef820ec5a3546b684146443a|2026-08-23|fix(integration): add config validation and cleanups
+786c2cbaf89ef8a5baa1c9a49e8f2bddf2eb10cb|2026-08-23|fix: lint
+f98c4f0fd233d8da6a97ae67fcecaa67ac475b59|2026-08-23|test: add integration tests and redis mock
+963928c05aedab78628b1758378ab5ae4df3ddb9|2026-08-23|feat(his-integration): enhance HIS auth with token refresh and encryption
+00a158b5a492a8919ff3e4c35d35c0b61f114223|2026-08-15|fix(availability): handle undefined translations and add tests
+77b9a570ebed4f67083046e178d961c4f2bc2568|2026-08-13|feat: add translation utils and update availability service
+c4c0923535be924290b2980e7ebdabbd68488291|2026-08-11|feat: add user delete event cache invalidation
+9477431df1eb1da8edafb7a91d5c11b60e117ba6|2026-07-25|feat: added custom validator for Record<string, string> validation.
+1b5f18e3c271690a3b85e97523e3e2ce4af9e2cb|2026-07-23|feat: add hospital mapping type and params support
+95c07f0818f7423de42db1c0041d20a602ae6785|2026-07-20|feat(his): add automatic HIS token refresh support
+2386ae033ae7da724d16568b752966251cc6f3b7|2026-07-13|refactor(user types): remove IPatientFullData and use IUser
+c293214420e2f61d70a2e92f7e1901d62a6186ce|2026-07-07|chore: fix typo and interface name.
+d29e9bca9d1852ac780925e569189b3f94196e2e|2026-07-07|fix: improve logging and fix multiple bugs
+d99e629208cebfedb813dfd82fc45459eb291be2|2026-07-06|fix(his): use hashed passwords for patient auth
+062dc74265708a05e18e027018b74c604e96341f|2026-07-06|chore: return loginResponse on the else block
+2701d2c2f2a47279c0c699c5b2bebdf68e5051a2|2026-07-06|feat(integration): add HIS integration module and service
+facea8c0f4b025e8132d801dd3ff7642fbbcf3f9|2026-07-06|feat(HIS): add HIS login/registration types and adapter utilities
+b5be939fcc6de71471830f5feb03e7b6952fb0bc|2026-07-06|feat: add patient data types and aggregator service method
+2d6fc0a84a8ea860dd1a17cdd5afd605d79381bb|2026-07-06|feat(his): add HIS configs and constants
+19edc0213f187b0d300b7a02dc96f8898ac1b4e3|2026-06-28|fix(booking): fix gender match check and add tests
+d0a9be5a8b85a46e725c2c421a3456d26a1aa777|2026-06-27|test(resource.availability.service): remove obsolete test and stray blank line
+bb9ad0a97b13cfa56c54a46cfa4a5a8dff57e132|2026-06-27|fix: stop using query sex for non-patient user sex
+8e06daaa2bd7492014905a32d45a0e27eeb39dde|2026-06-27|test(booking): add doctor service test support
+2c7f5874cf89fe321f69ea72436ce9f79f797dc7|2026-06-24|refactor: extract shared staff filtering utility
+48958199e74350adb56e2b636dccb8916368d69c|2026-06-23|test: extract test helpers and update service spec
+e9ff24b93c5e3b54a6f4e3382332e95b55a55892|2026-06-22|test(booking): add unit tests for booking and availability services
+12ea3fdb93963e0c3f225c14311eb2113255879e|2026-06-16|refactor: update gender restriction logic to prioritize patient data.
+b7ae42a5a9ac13c0087fe8e95218b83797f1d47e|2026-06-15|fix: test case for service metadata.
+81539b675df08684d3d002d73575609f5797ab78|2026-06-14|feat: add sex field to ResourceBookingDto and pass it to service booking payload
+e83323c8bd345785e377f0c2d7c7e0ce5cfc87c4|2026-06-14|feat: implement gender-based staff filtering for bookings
+5a093288dd953297f309e017d4a3c8455e6f8526|2026-06-07|refactor: move redis cleanup lock key to a shared constant and update identifier
+e84b774a8671448e07a6b25241c65b40c017bb57|2026-06-06|feat: implement distributed locking for redis-cleanup service to prevent concurrent cron execution
+c868848360721ebae08156aa13cf507eac2887a7|2026-06-06|refactor: update visibility of helper methods to private in Redis cleanup service
+731ab4ed772bb7032be2d03df01958344dccadfd|2026-06-06|test: add Redis cleanup tests, adjust cron, remove debug logs
+74dfc1e3217d994d86b5151ba2174ee30fe7c3da|2026-06-06|feat: add automated redis old data cleanup cron job
+4e03e00b533dd44bad8d5f0e4c34dac5c012d800|2026-05-11|fix: update booking update logic to handle empty string inputs and add validation constraints to guest DTO fields
+fffbaf13c568436c2a7c01bc5057cc643742eb31|2026-05-11|feat(booking): add guest data update support
+ebb32086a0e344dcdee28a58314948bb99f177ae|2026-04-13|fix: provide default empty array for machine group translations to prevent null pointer errors
+f6638529f8b4697edd6c54213069e548ab4bafc5|2026-04-13|feat(machine): add machine group to machine type and cache
+38f609f055472187114ecb8a50e55fa2c93da7ce|2026-03-02|feat: Add `translations` array to cached entities on fetch failure and refine `getUserName` fallback logic.
+a31d1341871f76c4ddac765f11afec606da3ae4a|2026-03-01|feat: Add optional `bio` field to `IHospital` and enhance hospital name and bio fallback logic in slot enrichment.
+2a34c5ad4413fae9d2ff66f28121a2956e5bd96e|2026-03-01|refactor: Centralize name and translation retrieval logic in `SlotEnrichmentService` and use `Date` objects for event slot times.
+504f11f04eff8fc0a3ec5ac5d3398cf3a063faef|2026-03-01|refactor: Refine `IServiceCache` translation types and remove `IRoomCache` translation property.
+5efc5f5d8cfb5411a2c7695f5ea8edd9b6dfda0d|2026-03-01|wipe: translations on room.
+314e6c93dd95843262c412b3913b187f495228b5|2026-03-01|chore
+6f3029d6f4878bf6f0ff978ff54b62c0b3cc4f30|2026-03-01|refactor: Introduce and apply specific interfaces for machines, services, hospitals, rooms, and users, enhancing type safety across aggregator and booking services.
+0f79f0d5d28cf7443153445cfda8a11c9aab70bf|2026-02-09|fix: allow avatar fields to be nullable
+76495e1ecca55850f7659e67daa50e3a6d68fa62|2026-02-08|feat: add doctor avatar to user type and booking service doctor caches.
+bb7b6cb749d79f2cacd72345d8222688a50f0be7|2026-02-02|fix: instead of reading feature flag by name do that with id
+cd1ab7a8e6c835508e2004cbdbaf308b08f49144|2026-02-02|fix: condition check for min booking check enforce
+38338a378cec06bd8c33dec7f77c414f4a1da6d5|2026-02-02|fix: min completed booking check condition
+5d7289e7933e3b30660828ccfb890b2de13e1b1f|2026-02-01|feat: default `enforceMinCompletedBookings` to true and add error handling for fetching feature flags.
+674459bff67093caabbc0bec1d2dbb245b2ac5b2|2026-02-01|fix: test case
+1b7545d20e880879a54c6e1682bc18646c06abb6|2026-02-01|feat: Introduce and integrate standardized error codes into booking policy exceptions.
+dfa76ffeae12f1cb5c00f2ba1f533c7afa756f50|2026-02-01|feat: Implement feature flagging to conditionally enforce minimum completed bookings in the booking policy.
+815257600c4737151a0af28addb9422ceda78b9e|2026-01-12|fix: errors on the test file for validate service data
+f59f9ba2955070a2dc29dc948ce04aa601f07bfb|2026-01-11|chore: publish event synchoronizely. and do query on the transection
+b97c57df32b70cf67644d081b63a31318a358138|2026-01-11|fix: typo
+a4fd0dff9874dfa9dcf753cad525b2a734f7268d|2026-01-10|fix: mock test case
+bc73ecc508bf1c6791f95f1d4f47e06779b746e3|2026-01-10|chore: proper type
+5a32b598997b135af03fdd9bce205d6d3567fdd1|2026-01-10|chore
+98eb56b7beffa82d594e9f8064929d6153fc9b4d|2026-01-10|add more test cases when admin cancells an appointment. and mixes when admin and user both cancells appointment.
+1ad31d55b7a9bd620b26548492f27240f08afe80|2026-01-10|feat: initiated proper booking policy test cases, ensure all the test case passed properly.
+eeb00a2e5840a0ff0a8eaf1c8269a1f21d48bc23|2026-01-10|feat: added proper workflow for PR testing.
+bcb2953d729a372ee2bbd188b145c68e33f29f4e|2026-01-10|feat: added jsdoc on booking-policy module.
+f17be6ad3194651867b0accd2a0e8f4fa44df251|2026-01-10|fix: typo
+aa7281a036fccb3150f39ad59cdf2b1d7e4a1c6b|2026-01-10|chore: when a booking cancelled that store which admin user cancelled the booking.
+afd167f25bf7b6869bbe08cfc377032f9471d795|2026-01-07|refactor: remove patient-related indexes from BookingSlot entity and its migration.
+8c145ff27ee45c2a41b1403d4e411e97f75a34c3|2026-01-05|feat: Introduce minimum completed bookings policy with event notification to auth service and update related validation logic.
+9a0121db3de58166350019f666836269b766bc35|2026-01-05|fix: Modify booking policy query to correctly account for null `canceledBy` values.
+54fa19cdca351a6ddc05c4b6aed68db4a49bc22c|2026-01-05|fix: names on query
+41628664374a08d2af673b103b881c1a803db633|2026-01-05|chore
+fdaacf5605ac6d4ee7ede131a9e2a84967e71159|2026-01-05|perf: add composite indexes to `BookingSlot` entity and migration for `patientId` with `status`, `createdBy`, `createdAt`, and `canceledBy`.
+b2b40c0d25f47e38d59ae424c377149622961c8e|2026-01-04|chore
+c8729da07e994127d7159d782693d2acc408630d|2026-01-04|feat: Implement booking policy to validate minimum completed bookings.
+ed61dfe01e196fa45cf69877f9ca96c009faf5f7|2025-12-21|feat: added hospital arabic name on booking response
+729e91bcf93f018aebb4612c5acb0317b35469a1|2025-12-18|feat: remove 'unpaid' status from payment status enum and add development Dockerfile
+3acc366024dee04b9f91c594a5350ed262af7d5d|2025-12-18|feat: update `booking_slot` payment status enum to include 'unknown' as default.
+a7a05e936fc2d1e96abd2643e6101c9340fbcbbd|2025-12-18|refactor: rename PaymentStatus.UNPAID to UNKNOWN and export enums from BookingSlot entity.
+31ce9478b741852f3088b88cf90491f95e62c9dc|2025-12-18|chore
+60a55fb34bdfa522ab9ff65ae8b77d45e8f6a59a|2025-12-18|chore
+712beb35bb133d554c7d878301933f25994d59ba|2025-12-17|feat: Centralize booking and patient enums, enhance guest booking with email and gender fields, and refine patient detail handling.
+9cd72616e45cfc41dcacb9e0dcef0c64898b9493|2025-12-13|feat: Add day of the week to enriched slots and include bio and city in hospital cache.
+01d182ea93bf52b3e0165bcf46bc59dfbfdc4e2f|2025-12-07|chore: update package lock file.
+30f0eefdd49f5c6eb4e3f94a376eb26baa84b234|2025-12-07|ci: streamline auto-version-bump workflow by removing `fetch-depth` and simplifying `ref` parameter.
+8cf5f3b6fc1030a649036b7d6f905cf40ae2395e|2025-12-06|ci: Remove pull_request trigger for dev branch from auto-version-bump workflow.
+c43ff25219a7a4546ff12f753c64966441319c73|2025-12-06|feat: add pull request template
+bd24dde1376148c0ea06037ec927264a8f7fb352|2025-12-06|ci: Add GitHub Actions workflow for automatic version bumping on the dev branch.
+dc6dba7a12526428b4142cef6c454b0e5db31df2|2025-12-02|chore
+d43a18ec7e4084622bc8efc2b1e34b7563c02693|2025-12-02|feat: add booking ID filtering and an option to return minimal booking data.
+c894bb23a0e49ce76c32ad774bea2f29cd05cfe7|2025-12-01|feat: consumer service now handles machine unavailability events.
+a79120161086ac81c0d8217fec528d2b31975fde|2025-11-29|refactor: rename `RoomUnavailabilityEventHandlerService` to `ResourceUnavailabilityEventHandlerService` to generalize unavailability handling.
+7d18608cb14b35cad3f0f98d35f14a4ff74bcb8e|2025-11-23|fix(message-broker): correct reason message for conflicting booking
+a370433d7154fe5f6e8d5fdd8db56fd2be206753|2025-11-23|fix(message-broker): make roomId optional and improve conflict reason message
+cd5962cf7b124eab725c6c8e41d4e80f163d7acd|2025-11-20|refactor(message-broker): remove redundant conditional redis hash fetch
+ffb17dcfe2e72d5445ef2d5cb82cdcfd0e844d41|2025-11-19|feat(message-broker): add machine unavailability event handling
+51b85590b8bfb504dd52c0c7b369c3cd21eb85a0|2025-11-16|ci(docker): simplify backend dev container command
+c7d4e291300824da39a1dd5b187ba05de6c2bc51|2025-11-16|docs: add database migrations section to readme
+06a8169f0a64c3b28a4962747c2f6f7591db5406|2025-11-15|feat(db): add database migration setup and initial entities
+8c8b70fcb688d2463dc9ab26aab537d17f729456|2025-11-11|wip: unnecessary auth service url
+fc9ee7034a23dfe108aa4020eb4921d1fd90b1b8|2025-11-10|feat(booking): add reason field to booking cancellation
+f8c4839fb123412c402a90964ba0d6b7db827af0|2025-11-10|feat(booking): add reason field for canceled bookings and improve conflict handling
+4872ca3d93fd889f47e5f9910628585d2014d0c6|2025-11-04|feat(message-broker): add room unavailability event handling
+cccbe0daae8726171c549076fb00eab5d8e8edfe|2025-10-30|fix(config): correct env var names for booking limits
+ca95ac8f5da777443fe5148bf8d49d2e85dee81f|2025-10-30|fix(config): update auth service url to use environment variable
+a52add1e8b03d9055f055b4dae532d3c6bd51338|2025-10-30|feat(booking): add configurable booking quota limits
+84dfb077ad4add574f568a466882e2c0deab4823|2025-10-29|fix(booking-policy): change date filter to use createdAt field
+ce1ebf1b2db344bc4fb5ab032e3e99f2161344dc|2025-10-27|chore
+12b61679bb0d70fe328084cd16947f010404da1b|2025-10-27|fix(booking-policy): remove email verification requirement for user to create a booking.
+60b9dacd1fe19b57edbca541bcf4a3075f00fd40|2025-10-25|perf(booking-policy): optimize monthly booking stats query
+93896004c52291886ec4d7fb600e6053cca8b1f4|2025-10-23|feat(booking): add image field to service data
+622d8d6938e00f1db3cb6ff35cc0352a0cdc38c0|2025-10-22|feat(booking): add thumbnail field to service data
+ea661538a61711b0541e38cef42b4403032aa5ab|2025-10-22|refactor: simplify booking policy counting logic and fix devMode transform
+0260f0e1ceaddd077c264f99e635a0a78b44570e|2025-10-22|feat(booking-policy): enhance boolean parsing and add swagger docs
+15b2fcde61b9336cd76e0cb85ad9ba6ab61316f6|2025-10-22|refactor(booking): make user optional in cancelBooking and simplify booking stats
+2ea2d56c347d50c9a5c8e1c937c62d56ec3c6592|2025-10-22|feat(booking): add dev mode flag and booking policy check
+f924d315bcaae79479260ea64561655c9e89964d|2025-10-22|refactor(booking-policy): restructure booking policy module and add quota checks
+76ba050798da35934dad9bbb9795d1882857cd7d|2025-10-21|feat(booking): track who canceled booking slot
+083f5b02e123ed2769a218fd23aada549b064cab|2025-10-21|refactor(cache): remove redundant caching for user details
+ed74942ea14f4801ac86cc018be246f1ebc61d47|2025-10-21|feat(booking-policy): add booking policy module with user verification
+fad842f3fe104b651e0fba6dcf0fbc5ce06c290a|2025-10-21|feat(booking): track booking creator by adding createdBy field
+3aa3b64fc87268f2329aced52c27873195ed0d07|2025-10-21|feat(auth): add user role enum and extend user types
+280c69c427656b5006eb9c294a117d31581ed3ea|2025-10-21|feat(cache): add credential verification event handling
+979c060a8fa0aa43f78d935a91c3058db3ba807a|2025-10-12|feat(rota): add AVAILABILITY_RESTORED event and handle it
+0931ab5b5fb1dee9f6bd2de89160533dc3b9094c|2025-10-12|refactor(message-broker): remove redundant userIdToUse variable and update comments
+639e258d648d7f95eaa1097ef63b41a75b2b38a1|2025-10-12|fix(config): use env variable for auth service url instead of hardcoded value
+4564453c8f026b69bdfe3f8e3013ff2ccceead23|2025-10-12|refactor(message-broker): remove debug console log statement
+7fb4b3ffb6c4efa45bb845da6c4b8435205c7fb6|2025-10-12|refactor(rota): consolidate availability handling and add redis cache
+5bd004c3a6ac416f531511203402df67af610b02|2025-10-11|feat(booking): add conflicted status and rota event handling
+4aa03d382f8509ce107dedb0a7acb6c8aee0bbcf|2025-10-09|feat(cache): add service metadata cache invalidation for future dates
+27718442ff9918acb0b36b87c3e261eca77f056b|2025-10-08|refactor(message-broker): simplify cache invalidation warning messages
+03674ad35c7c0713931737e429c42a499247a7f2|2025-10-06|refactor(cache-invalidation): simplify missing id warning messages
+44a5d9790b8bb8ae7a8ab982b20ef9d7e4b7c070|2025-10-06|refactor(cache-invalidation): simplify event data structure and handling
+f03f0b516d195331ffe0026d967ab2d74bbd13b3|2025-10-06|feat(message-broker): add cache invalidation service for domain events
+28ef77862d410f6e0f7e44ffafb3e1ec3a4edb21|2025-10-06|feat(events): add event enums for staff, machine, service, hospital and room
+db3bfade31641551d0d6c03a38167b9d0f220de1|2025-10-04|refactor(slot-enrichment): remove redundant serviceType variable and use service directly
+1d9ebcb1df3200d921d2c6861bb32b460a746cc8|2025-10-02|feat(booking): add hospital cache support for slot enrichment
+e2814a37c7e2256b43e9e96a4d26eebcf4cabc32|2025-10-02|fix(user-availability): correct time range calculations for unavailability
+ea49ae8aaae683be9fe469a5640dc5c16085c407|2025-10-02|refactor(booking): simplify slot enrichment service and date formatting
+ef92d8a2716180ee4ab07f5c5ce6daf02a6842a8|2025-10-02|feat(booking): add slot enrichment service to enhance booking data
+9628d4e52c9d562d9dbdf51b2550931fa6db66f3|2025-09-30|refactor(utils): extract availability types and add constant
+b84ac55b24571dba9354009e0eaa7653ea086a18|2025-09-30|fix(booking): return user gender when no day availability
+fc1b71ea58e8758611f4f24e59df6e9c94c7523e|2025-09-30|feat(availability): refactor user availability calculation
+ff424b2423f1df6b6c7e7d477642d76ef054d6a1|2025-09-30|fix(booking): relax patient details validation requirements
+216900cc66e8b21bebeacd1bce791290dc90dbe8|2025-09-18|feat(auth): add caching for service metadata by date
+579558e196e258218988fd8d34805966fd62d18a|2025-09-11|docs(auth.service): clarify comment about service user types
+e384afc6b54c3d4132bb96c3f3aa15ac79b0fdb4|2025-09-11|feat(booking): add support for plan B nurses in service metadata
+55c06fee9fd3b2106837b5a354ae572eebbd4cb0|2025-08-27|feat(booking): add service metadata caching and type safety
+880d622176eaa18daaabd2339f7c40c9e54c0e46|2025-08-13|ci: change deployment branch from deployment-ec2 to dev
+c610d1efdcab8530e731e315391a4bdcd57b03cb|2025-08-13|ci: add doppler service to docker-compose.dev.yml
+35dce821e5b7c3304da1e3e4083b8123305dcb36|2025-08-13|docs(swagger): improve swagger documentation for booking endpoints
+aad675370736ad6c257c7249e801478eaff90cbe|2025-08-13|ci(dev-deployment): stop existing containers before deployment
+3288af406e2d4375c5232da4a1f40c49267378d3|2025-08-12|wip: doppler config
+4a2630481812b1e3c40023f44aa3d9df9ab17456|2025-08-12|chore: test with test branch
+f39fc4ea29c0dc8079f77f6dd13e5625d4374f46|2025-08-12|ci: simplify dev deployment workflow by removing ssh-agent step
+cd9b2c9cb198acd3fefc3a076e62b26132015a19|2025-08-12|ci(dev-deployment): update ec2 deployment workflow to use ssh key
+05db4a76dd25db47684fa7b3816439ea6aa6a294|2025-08-12|ci(workflows): move dev deployment workflow to .github/workflows
+1f6a611476ed3238b1c6a04da791eb6a52fb9e7c|2025-08-12|chore
+98a6829cdea6b26d2398021e672a7e95db0859d5|2025-08-12|chore
+871baa85871677932eb2346c905f96c57172a5e0|2025-08-12|feat: make gender optional in UnavailabilityMetadata and add dev deployment
+f1fb544f909c58211e2ced61d36a5f313314d5f4|2025-08-06|feat(booking): add doctorId parameter to GET_SERVICE_INFO endpoint
+907a376a7c89c8731c10e4e489c3aafabd06048a|2025-08-06|feat(booking): add gender and machines metadata to service response
+a6faa6142b89eb4e63070043e1569ff61ff72272|2025-08-06|refactor(auth): improve error handling and availability logic
+b98ca5d2074a0be4ba80b1a23f769db499e0ebde|2025-08-05|refactor(auth): prioritise cache value for unavailability check
+1dfd138e624a6a5357ea6c24ccde6716111b4ccd|2025-08-04|feat(booking): add service metadata extraction and caching
+392b316d2007fc5a5fe593d64b96c7d8b2e98ba4|2025-08-04|chore: update @eslint/plugin-kit dependency to v0.3.4
+09decc53f2bc6ea86ccf61cf73dc341b107e8852|2025-08-04|feat(redis): add RedisStoreModule with services for key-value and hash operations
+85fe12ae2732a83112c461d2e4250e588758bacf|2025-07-27|fix(swagger): replace IsString with IsDateString for date validation
+860f21b9ed9580f2e3f1a332e8543efecf0fad2e|2025-07-27|chore: remove unused axios and date-fns dependencies
+40a8266c72877277b3ac7544ad6d20385fb4d126|2025-07-26|fix: change startTime type from Date to string for timezone consistency
+7c9c525eea8fb7aa3c3641a78ee984a87e1d8c55|2025-07-24|feat(timezone): add timezone support for slot generation
+03e2de86bdbef1077bc112a7ff772c23e3214929|2025-07-23|refactor(types): move Weekday enum to shared config file and improve type definitions
+18785f8096d3476ab4edd635f1227e10595ea60d|2025-07-23|fix(booking): correct typos in swagger function names and file path
+32bffdf2134b82b6ac96ff13c63e43b346632c40|2025-07-22|style(booking): remove eslint-disable comments from dto files
+2fecade5b4c2085bb4dbc3448054240c97731f3b|2025-07-22|feat(booking): implement booking system with slots management
+52f9c4deb0a46190d9faf0c028dde6b34e68aa1e|2025-07-21|style(types): fix missing newlines and trailing semicolons in type files
+5d92f076955c0b5fdc10b7ff081af03acbcc8d95|2025-07-20|build: add swagger, compression and helmet dependencies
+c637c367ba5a15ee33b35663512d18942897b446|2025-07-20|feat: add security, CORS, and API documentation setup
+e60749f660f126129d2e81fe9a88826a00b667dd|2025-07-20|feat(slots): add slots module with service, controller and entity

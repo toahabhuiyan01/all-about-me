@@ -1,0 +1,85 @@
+455c528819f943505bd3a7089e155e088ddafb25|2026-11-04|On scrum-1707: his-slot-duration-console-log
+6847176062fcc13f7fee4689cecfbb1a3d8097d6|2026-11-04|Merge branch 'dev' into scrum-1712
+9953ce8d4b7e87d80508632a3435cd9a241b580c|2026-10-27|Merge pull request #271 from YallaSystems/stage
+68c58c760e88512e083e0b55e04379788a710d90|2026-10-25|Merge pull request #247 from YallaSystems/scrum-1627
+25fc6fd9948b2f02f4b33490bcfd9fa728117e39|2026-10-23|Merge pull request #267 from YallaSystems/dev
+5c7aefdfc7fea79d4ed4bbe410ee10dd810af23d|2026-10-23|Merge pull request #266 from YallaSystems/patient-phone-on-default-user-appointment
+66996c36ed31cae0ab1fa3b5df9f7d5ae80c90a5|2026-10-20|Merge pull request #263 from YallaSystems/dev
+e83ea37f8ae73c6421aa786de30718ca2c34a777|2026-10-20|Merge branch 'stage' into dev
+444afb44530d671cc131e08a8ceff54b40d2c054|2026-10-20|Merge pull request #261 from YallaSystems/scrum-1662
+cc7e1cf881c669165affdceff2a9576d95f76070|2026-10-20|Merge pull request #262 from YallaSystems/scrum-1661
+942e8d15caae4d069871cca9537e49d6f374ff10|2026-10-19|Merge pull request #260 from YallaSystems/stage-patient-actual-phone
+3326b4f7a68f9d8507ba699e455cc87be7d871f4|2026-10-19|Merge pull request #259 from YallaSystems/patient-actual-phone-while-appointment-creation
+6cc78001fc3c52fb054c82b1f8b7ce08cb45e7df|2026-10-18|Merge pull request #258 from YallaSystems/dev
+965554da22d2582973fd37f2021924db4ecad37a|2026-10-18|Merge pull request #257 from YallaSystems/scrum-1658
+f5f4094ce49d904a2011e0e2af63ce7348b49337|2026-10-17|Merge pull request #252 from YallaSystems/scrum-1648
+7a56c2a61d8edcefbfa7b3ddf76f7d6b2dc5b937|2026-10-17|Merge branch 'dev' into scrum-1648
+082f9479a752e14892084a22135ab072b647edd7|2026-10-17|Merge pull request #249 from YallaSystems/fix-his
+907dc6e2b88fa340415cf915da1210f4580f2168|2026-10-16|Merge branch 'dev' into scrum-1648
+7753a1be85e6f730d5127025fb283e0e798417f1|2026-10-11|Merge pull request #241 from YallaSystems/scrum-1491-fix-reschedule
+40c12922ecced581ac54d91c5ff84cb82eed619f|2026-10-11|Merge branch 'dev' into scrum-1491-fix-reschedule
+c7a990f1b77e377276b4918ee6be7e68fcf7a358|2026-10-10|Merge branch 'scrum-1491-fix-reschedule' of github.com:YallaSystems/hms-booking-backend into scrum-1491-fix-reschedule
+f3e368dc450dbc4d0832c581af71bc93ba7ee0b7|2026-10-06|Merge pull request #238 from YallaSystems/scrum-1598
+0844a810d1e15c4a82dac249858073f4eddf0e00|2026-10-05|Merge branch 'scrum-1598' of github.com:YallaSystems/hms-booking-backend into scrum-1598
+434bbf1e55deb255af7e9fa47872d216bb0bf8ba|2026-10-03|Merge branch 'dev' into scrum-1491
+23bfad90fdc59c4d232964275194b3792c52804c|2026-10-03|Merge pull request #226 from YallaSystems/scrum-1499
+ae7b5a414b0880013d4d96f4afc7ab4126d6b5fd|2026-09-13|Merge pull request #220 from YallaSystems/scrum-1497
+c82aa3909629616fb332cbbf25a6691cc34bddda|2026-09-12|Merge branch 'dev' into scrum-1497
+863faff4eb02df0a03bb729aa62ab10c50877795|2026-09-12|Merge pull request #219 from YallaSystems/scrum-1494
+77c533fd61b97b6f7ffb37063035218cd5f76a67|2026-08-25|Merge pull request #214 from YallaSystems/scrum-1368-revamp
+6630d702ba0536028034b43f57f23dff7aef5c00|2026-08-16|Merge pull request #209 from YallaSystems/scrum-1431
+6b5f1e1d4195d1423617346e43d925ba4026cbb9|2026-08-12|Merge pull request #208 from YallaSystems/scrum-1428
+67c6b2931b73781894de7be6ecffb2f4329c37c2|2026-07-26|Merge pull request #206 from YallaSystems/scrum-1390-his-hospital
+ae95433cb4e2051c18b282ab4267a285c98907c4|2026-07-13|Merge pull request #202 from YallaSystems/scrum-1317
+34a74a43f10e4d089e5f88831775ae6da21708b3|2026-07-13|Merge branch 'dev' into scrum-1317
+dc8a145ce630e50f0974d492287f7d0426581c63|2026-07-01|Merge pull request #197 from YallaSystems/scrum-1310
+8b23e83e70dd4a45bef3cfd038e8205558f8850d|2026-06-27|Merge pull request #195 from YallaSystems/scrum-1305
+a4aca56817f1ae5c028c525b988307e29805cb46|2026-06-21|Merge pull request #190 from YallaSystems/scrum-1175
+ce1405544bf0afb3e262c05c5e606d3e6baf5ba5|2026-06-20|Merge branch 'dev' into scrum-1175
+f651d7e9c4b23c13b8ee5859a222e733e72b3acb|2026-06-07|Merge pull request #186 from YallaSystems/scrum-1250
+ac880ec8f72125522395afbe89a163699cb74c6a|2026-05-12|Merge pull request #177 from YallaSystems/feat-scrum-1216
+d923ef0cec3c9e7ccae48db0f99bf2633aa55339|2026-05-11|Merge branch 'dev' into scrum-1216
+2521401e445e68235219d75a5b6a6b79850c99b9|2026-04-13|Merge pull request #155 from YallaSystems/scrum-1123
+df6e3ba32e6404ec3a694a042a77e749a7be92d4|2026-03-09|Merge pull request #147 from YallaSystems/stage
+321b82712cef42c9930fc118f2241ea4a1ab641d|2026-03-02|Merge pull request #145 from YallaSystems/fix-user-name
+489bd57afcaa777e4ec5c70098da33dd815b144d|2026-03-02|Merge pull request #144 from YallaSystems/scrum-1008
+d6e893fa47c2cada8aad1c47e43381b83e62a155|2026-02-09|Merge pull request #138 from YallaSystems/scrum-972
+f0b8aa093415c228190aaebbfb9d856301261955|2026-02-02|Merge pull request #136 from YallaSystems/scrum-956
+e012993fe433ff3db908a64a83e631592dee0519|2026-01-14|Merge pull request #128 from YallaSystems/scrum-888
+0ce3a6c847e130849bdc65b39bf3487d80ba838c|2026-01-10|Merge branch 'dev' into scrum-888
+465be4a1972b67c0d870289752478fcefb09389a|2025-12-24|Merge pull request #118 from YallaSystems/scrum-832
+3fa425f8d6e5f2b442f2d3514fe872252e77060a|2025-12-23|Merge branch 'dev' into scrum-832
+b966e9341b8a0aa19d778dac8f3d5c86a224ce99|2025-12-18|Merge branch 'dev' into scrum-832
+add6a562428e3718a321d66bfe49062c21ea9dc3|2025-12-18|Merge pull request #119 from YallaSystems/fix-migration
+be4d0d05a7c3be749a5ba53128bf1446f3eec25e|2025-12-18|Merge branch 'dev' into scrum-832
+f5ac3799733649ba16eac01ee2e6d63b4bd0406d|2025-12-17|Merge branch 'dev' into scrum-832
+c5aff66e8ee986affe15fb540b26a7b3c168e6ed|2025-12-14|Merge pull request #115 from YallaSystems/scrum-818
+c140a37c6fa48ee9fb145daee07062e33dd78eae|2025-12-10|Merge pull request #111 from YallaSystems/audit-fix
+252c95f7b6b88c82eaddf69fef8ea798a90f7f5d|2025-12-06|Merge branch 'scrum-779' of github.com:YallaSystems/hms-booking-backend into scrum-779
+65382e2b367aacbabf5ce32df4b8db70360a0731|2025-11-29|Merge pull request #93 from YallaSystems/scrum-375-machine-rota
+8e3825c8d06aaaf5e64309f0ef716bfa5c92b109|2025-11-17|Merge pull request #90 from YallaSystems/scrum-407-db-migrations
+dae966ec3958aa36e09cd6f8d7e546d72de5cd60|2025-11-17|Merge branch 'dev' into scrum-407-db-migrations
+b7ba6cdb81374b0b534c23cb36a83b8910ede75c|2025-11-16|Merge pull request #78 from YallaSystems/scrum-374
+a57d4ed3b63fba5a8bc9515771bf4649228d6323|2025-11-10|Merge branch 'dev' into scrum-374
+679098b8af3cb0b0f4e803e8a57800beb1c71a91|2025-11-10|Merge branch 'dev' into scrum-374
+017a57ae1d331bb67858eb2d94d9759f972d73a0|2025-11-10|Merge branch 'dev' into scrum-374
+945c14adb0e2e1b5214f06d4199d8e400432447f|2025-10-30|Merge pull request #65 from YallaSystems/revamp-booking-policy-limit
+5303a2801f75b64434a0c2d56c6db65b7ce8fea9|2025-10-29|Merge pull request #63 from YallaSystems/booking-eligibility-fix
+1c6dd0c277dfb0eab73a48a6ba0f77588d069a6d|2025-10-26|Merge pull request #55 from YallaSystems/scrum-559-booking-policy
+d9b13e86c79afef4c9ed9ad4d4f11210b616cd03|2025-10-26|Merge branch 'dev' into scrum-559-booking-policy
+e1bb461cfff94d30bd081de94f8f9c810ab52455|2025-10-25|Merge pull request #56 from YallaSystems/thumbnail-on-apointments-service
+9f41bc0c8edc4bcd680fcce3a4b9c97e92d3ddd5|2025-10-13|Merge pull request #49 from YallaSystems/524-rota-create-update
+477298176f04030623ef763f667de9592eae64f1|2025-10-13|Merge branch 'dev' into 524-rota-create-update
+806d895c2aca6934f8ef53ccced2ad43535992f5|2025-10-11|Merge pull request #48 from YallaSystems/scrum-521-receive-events-and-invalidate-cache
+695edd65c753413ccd1fde2c09ccf7c6749c236f|2025-10-11|Merge branch 'dev' into scrum-521-receive-events-and-invalidate-cache
+9903e401fe5b66aa0ec8d06e9cb9121ad181f180|2025-10-04|Merge pull request #45 from YallaSystems/scrum-511-service-data-on-booking
+b51acbe7a2f8d2f76c78a0c7960da70fed494421|2025-10-02|Merge pull request #44 from YallaSystems/unavailability-map-start-end-time-till-the-rota-start-end-time
+3018cd87fbd54100a7ab24ac65b1b991ad957f2e|2025-10-02|Merge branch 'dev' into scrum-230-service-data-read-from-cache
+de8848e622993ef2d39f8a2da45cacab50e44c51|2025-10-01|Merge pull request #41 from YallaSystems/doctor-nurse-availability-from-rota
+ac465c3cadad8359831276a0860ccbbd8c7b29b1|2025-09-30|Merge pull request #39 from YallaSystems/scrum-495-patient-email-last-name
+b23f8cfa983de397d751129a937accf5540930b9|2025-09-14|Merge pull request #17 from YallaSystems/scrum-230-cache-metadata
+68d6583612217ddc05437b322ddecea0aa3fef31|2025-09-14|Merge pull request #22 from YallaSystems/scrum-385-planb-nurse
+d97c52eec1a9bab8588b8b98144e17904ec275d8|2025-09-10|Merge branch 'dev' into scrum-230-cache-metadata
+ed8154e12bd144df61e1fe52856f0c7a3f5162c0|2025-08-06|Merge pull request #5 from YallaSystems/scrum-169-redis-setup
+3a6872f9975150b7848df3c65ae03840c347de57|2025-08-06|Merge pull request #6 from YallaSystems/scrum-164-service-data-fetch
+deaf89fd07d64404c67ac5b2d453d68c66b5ff0c|2025-07-21|Merge pull request #1 from YallaSystems/SCRUM-70-implement-booking-crud

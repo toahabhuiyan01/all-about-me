@@ -1,0 +1,10 @@
+8ecf25b27df2c42cc13f213994dcb8cd0518123e|2026-04-01|feat: add GitHub Actions workflow for automated production deployment to EC2
+37b893dbda29450a0df65496646657229fc00c1d|2025-09-20|build: add class-validator dependency for input validation
+f9f8c0472feb8390919db15a83b8412312d49f8a|2025-09-18|feat(notification): add rooms preference to notification settings
+6fc95da2033aa9ead730b0f052196e8b825c898b|2025-09-18|refactor: remove versioning from bootstrap function
+eeaeefe58a323724fd8c56b953aed7cf2b556a50|2025-09-18|refactor(notification): simplify notification preference update logic
+6e98c1fd1ce3159624442c288076c3ea1913015d|2025-09-18|feat(notification): add notification preference module
+11fcbc3b9fb8a9f52de5340bb2c0abc0f5f2d9c2|2025-09-17|index on scrum-71-send-email-sms-kafka: fa038c4 refactor(message-broker): improve error handling and message validation
+fa038c41cef9e7780c537925608f528a7a174309|2025-08-07|refactor(message-broker): improve error handling and message validation
+dfc153691c85a638af22e233f4458da699c8bf37|2025-08-06|feat(message-broker): add message broker module with kafka consumer
+d704fc95b55c4fcc1170442a9acdd464f6162691|2025-08-06|feat: add message broker and redis store modules with types

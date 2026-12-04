@@ -1,0 +1,31 @@
+a679d69b08c3d2a3074a10bb80592661a3b56243|2026-10-22|refactor: replace useSessionData and update auth token handling
+246e476390940f792082bc5c384668e68c053183|2026-10-21|chore: as we store the refresh token on the store after the successful login, so it will be there, and even if it is not there we used to still logout the user finally.
+aea6d6c4e72ecf8cadda8f84941db36bc140ff57|2026-10-21|refactor(auth): remove appsessiondata feature flag checks
+2c22ee2bf1e0043b1d9f361b966b1ea5cb5c503b|2026-09-30|refactor: centralize feature flag checking logic
+8210c28b21ca681aeb49c4ce79da91dd27696eac|2026-09-30|fix(useMyUpcomingBookings): update query key to use stable STATUS value
+0c40eaf051df1c6318179e71f1c81de6a74dd09e|2026-09-30|refactor(appointments): pass noShow props to card
+c2c005cd72927ba0a609d9d10ab381150f575323|2026-09-27|fix(appointment): add feature flag loading guards
+81479c0f88f9c203ad2a9a30fde209e89e5bd17d|2026-09-24|feat(appointments): add no-show appointment status
+1a9c4eb38244f1448b315a366c2de18713588a79|2026-09-21|ci(ios): add google services plist fetch and write
+1aad6c0a40a1bc963e93134dd75d4434b0be418a|2026-09-20|chore(hospital queries): set staleTime and gcTime to 0
+3a898fc563af8ee3f6eef899f171bd05f7f8c823|2026-07-18|index on fix-syntex: 8c127679 refactor(fastlane): improve Teams adaptive card notifications
+8c127679e5d784c2918586b9e5c4cb87170f6b65|2026-07-18|refactor(fastlane): improve Teams adaptive card notifications
+038ec262dcd431b550fa04a56724ea754327e11a|2026-07-18|fix(fastlane): correct msTeams key to msteams
+5fa7253e91468d50514e517941040b8ab537c766|2026-07-13|wipe: unused variable.
+ca0495d20b7855cc1806559913ea2a95945c52d1|2026-07-12|ci(fastlane): use adaptive cards for dcd e2e teams notifications
+f63eb392a85382bd14f03ca4384e8d6e765f94c2|2026-07-13|wipe: unused variable.
+7f752249e33ed43377c3abfdb99c259dcccfa310|2026-07-12|ci(fastlane): use adaptive cards for dcd e2e teams notifications
+4e6b620cc88d2e27d42d8e9c1cc760079036d30e|2026-02-24|chore: remove @YallaSystems/hms-shared-app dependency
+352093b51b61103bed1e22213edd886804d713f0|2026-02-23|chore
+afc2df4ea65ef4d5f1d58f504a10a44087f6a7f1|2026-02-23|fix(auth): handle logout with refresh token when session data is disabled
+455ec35fcd44210077180cb07bea71ef8718ed33|2026-02-23|feat(auth): simplify logout API and enhance token refresh security
+f045bd20a8c6ccb0ba120e3a3c5ce00cb5e7c0de|2025-07-27|Update .env.example: remove sheet range
+47e155d27e3f1ba86c76f3c270cefb7b8688e891|2025-07-27|Update .env.example: remove sheet range
+a44cea58f86e611747aec171ead7c047ec6a2a88|2025-07-27|fix(locale-scrapper): hardcode sheet range to 'Sheet1!A:C'
+ae933165cc810f11e734b496341ea817cc18b09d|2025-07-27|fix(locale-scrapper): hardcode sheet range to 'Sheet1!A:C'
+31ff1bccd8aafa238051bd02f42a188840dfa4b7|2025-07-27|fix: correct env variable name from LOCAL to LOCALE
+84655ba340f25a944b936a789cd3dec68f7cc620|2025-07-27|fix: correct env variable name from LOCAL to LOCALE
+d0676656f669d877c3d6cd8d0cf3ae9d983b090b|2025-07-27|refactor(locale-scrapper): move hardcoded config to environment variables
+fbef2619538308e24c715c9e54b1f18c198884f9|2025-07-27|refactor(locale-scrapper): move hardcoded config to environment variables
+32546df5b7b4f411aac946da201f61204cfcb733|2025-07-20|feat: localization update from google sheet.
+4f0e7219daec0a4337fd84e76b26e4efc4349fd3|2025-07-20|feat: localization update from google sheet.

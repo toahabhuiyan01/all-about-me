@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-label="KeywordFix preview: search terms sync from the Google Ads API, an AI pass scores them, and flagged queries become negatives automatically or after review">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#12294a"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#004f90"/>
+      <stop offset="1" stop-color="#7db9f5"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#3b5578"/>
+    </marker>
+  </defs>
+
+  <rect width="1280" height="720" fill="url(#bg)"/>
+
+  <text x="72" y="92" font-family="ui-monospace, SFMono-Regular, monospace" font-size="15" letter-spacing="2.5" fill="#7db9f5">KEYWORDFIX / AI NEGATIVE ENGINE</text>
+  <text x="72" y="150" font-family="ui-sans-serif, system-ui, sans-serif" font-size="44" font-weight="700" fill="#e6edf7">Search terms in. Wasted spend out.</text>
+
+  <rect x="72" y="216" width="300" height="150" rx="10" fill="#0f1729" stroke="#1e293b" stroke-width="2"/>
+  <text x="96" y="250" font-family="ui-monospace, monospace" font-size="12" letter-spacing="2" fill="#64748b">01 / SOURCE</text>
+  <text x="96" y="284" font-family="ui-sans-serif, system-ui, sans-serif" font-size="21" font-weight="600" fill="#e6edf7">Google Ads API</text>
+  <text x="96" y="314" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" fill="#94a3b8">Periodic search-term sync</text>
+  <text x="96" y="338" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" fill="#94a3b8">per connected account</text>
+
+  <line x1="384" y1="291" x2="446" y2="291" stroke="#3b5578" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <rect x="458" y="216" width="330" height="150" rx="10" fill="#0f1729" stroke="#1e293b" stroke-width="2"/>
+  <text x="482" y="250" font-family="ui-monospace, monospace" font-size="12" letter-spacing="2" fill="#64748b">02 / DETECT</text>
+  <text x="482" y="284" font-family="ui-sans-serif, system-ui, sans-serif" font-size="21" font-weight="600" fill="#e6edf7">AI relevance pass</text>
+  <text x="482" y="314" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" fill="#94a3b8">Scores each term against</text>
+  <text x="482" y="338" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" fill="#94a3b8">per-account preferences</text>
+
+  <line x1="800" y1="291" x2="862" y2="291" stroke="#3b5578" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <rect x="874" y="216" width="334" height="150" rx="10" fill="#0f1729" stroke="#1e293b" stroke-width="2"/>
+  <text x="898" y="250" font-family="ui-monospace, monospace" font-size="12" letter-spacing="2" fill="#64748b">03 / APPLY</text>
+  <text x="898" y="284" font-family="ui-sans-serif, system-ui, sans-serif" font-size="21" font-weight="600" fill="#e6edf7">Add as negative</text>
+  <text x="898" y="314" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" fill="#94a3b8">Automatic, or queued for</text>
+  <text x="898" y="338" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" fill="#94a3b8">one-click review</text>
+
+  <path d="M1041 378 L1041 412 L560 412 L560 448" fill="none" stroke="#1e293b" stroke-width="2" stroke-dasharray="6 6"/>
+  <path d="M1041 378 L1041 412 L960 412 L960 448" fill="none" stroke="#1e293b" stroke-width="2" stroke-dasharray="6 6"/>
+
+  <rect x="404" y="452" width="312" height="112" rx="10" fill="#0f1729" stroke="#7db9f5" stroke-width="2"/>
+  <circle cx="436" cy="492" r="7" fill="#7db9f5"/>
+  <text x="458" y="498" font-family="ui-sans-serif, system-ui, sans-serif" font-size="18" font-weight="600" fill="#e6edf7">Automatic mode</text>
+  <text x="436" y="530" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" fill="#94a3b8">Applied immediately, with an undo trail</text>
+
+  <rect x="736" y="452" width="312" height="112" rx="10" fill="#0f1729" stroke="#1e293b" stroke-width="2"/>
+  <circle cx="768" cy="492" r="7" fill="#334155"/>
+  <text x="790" y="498" font-family="ui-sans-serif, system-ui, sans-serif" font-size="18" font-weight="600" fill="#e6edf7">Approval queue</text>
+  <text x="768" y="530" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" fill="#94a3b8">Flagged terms wait for one-click review</text>
+
+  <rect x="72" y="608" width="1136" height="48" rx="8" fill="#0b1220"/>
+  <text x="96" y="638" font-family="ui-monospace, monospace" font-size="13" letter-spacing="1.5" fill="#64748b">EVERY DECISION LOGGED: TERM / MATCHED PREFERENCE / REASON / RESULTING NEGATIVE</text>
+
+  <rect x="1108" y="76" width="100" height="6" rx="3" fill="url(#accent)"/>
+</svg>

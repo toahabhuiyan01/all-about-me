@@ -1,0 +1,853 @@
+384232cb693c4c4d918f3b756c225a8d93f84ea9|2026-11-03|test(auth e2e): add tests for preserved session expiresAt post refresh
+125e8a5467100b36d74ddf17d004aa3e98ba28c7|2026-11-03|refactor: remove tiered refresh token expiry logic
+6f066bb3f5663bf6a3bdbc22274c068760fde6b7|2026-10-27|refactor(session-cleanup): optimize cleanup logic and adjust cron schedule
+15264985cc5b75bfb22536cef1b2f9b8751ca272|2026-10-26|feat(session-cleanup): add session delete event publishing during cleanup
+4fdf8e6c007267dbbe4a33bbc63015f79cd7beac|2026-10-26|fix: config snapshot test
+399774efced5564104ed3071351740fac8470ebb|2026-10-26|feat(auth): add read-only user access restrictions
+50c674d8c2752823f7686177f5389677a30c02b2|2026-10-25|refactor(profile): remove previousPhoneNumber from audit logs
+f541861d54937f3bd25599e68ee59d3212c16e35|2026-10-24|Improve user edit validation logic
+8910a9579befef853d1ea288131ab05516ada19f|2026-10-24|Fix conditional check for phoneNumber update
+f5e6cd49ce84e14e6de0ee90d5890c1fc2cc5826|2026-10-22|feat(profile): add admin-only update restrictions
+96e6b74808671707d052cbd39e59f93d9f7d758c|2026-10-20|wipe: console log
+d455b4753b7a48be2682f33f9ba58db4abd9732c|2026-10-20|feat(config, session): add env config and refactor session expiry
+103d544487a44e42cec039f92df75cbd9c87bfb9|2026-10-17|fix: update ServiceIdType Other enum value to 'OTHER'
+2adc644268156190a81b180d350eba272d930b10|2026-10-13|fix(services): allow planBNurseIds for other services
+b682873f72e4a25de34782c839ceb450bb40352e|2026-10-13|feat: add other service stats and fix migration
+464bc9d53469fb26bd1b6753847c3df89363e955|2026-10-13|Update error message for Other service validation
+f4df324fde149ef294995e185c5d7c4a46903a43|2026-10-13|feat: add other service type support
+b8ec4b8d9a8a9cd208b64eab879c9b23db9e697a|2026-10-05|feat(bookmark): add hospitalId filter for bookmark queries
+1f6460a8c3f7bd5ba5862dec47eb7eed83091168|2026-09-29|feat(session): add get current session endpoint
+5f9fc6308d31e70d3343a1b92d77091bab5937f1|2026-09-28|feat(session): add expiresAt field to session response
+2c26aca7fa049d61e49b062e801c3007dbb224cb|2026-09-28|Handle optional replaceWithMachineGroupId in delete
+e54278378354cc7d948d1f41725aafcd5c86db9b|2026-09-26|wipe: unused import
+7b8dae93ce949fa8b3e9548dacfdf69ae86bdd46|2026-09-26|feat(machine-group): add optional machine transfer on group deletion
+7934eae12d1a6bd2af81de3395979ebbadd3d2ff|2026-09-08|fix: use left joins for nurse/planBNurse filters
+579c5460164c3aea904f4723ac20ba3b85b138ce|2026-09-05|fix(bookmark): correct bookmark deletion to check machine group
+7b2826b959071a3785b2d7142095bdd28ca39389|2026-09-05|style: group @nestjs/swagger imports together
+deaebca1fb789b8182dcf721ac586d9ad9cb9e6a|2026-09-05|docs(bookmark): update remove bookmark docs
+d2c02a345410aa35a82f19c00bf43db7d1780a21|2026-09-03|chore: skip migrations while doing test on the CI.
+3b8bbb6652ef1fc035dc18f98036d76fe51b8db8|2026-09-03|chore: add dev migration skip and update CI env
+b2396967b972487dd1d6ae9b867fabb90ab7a1a4|2026-09-03|feat: add inactiveInApp and patient app visibility filters
+b2b4e7a1301affbfbd3bb71341dbbdf840dbbd5c|2026-09-02|feat(bookmarks): add support for storing params with bookmarks
+8275c5b4c0ecd7576e07e74481b3932c7041c226|2026-08-31|feat(feature-flags): increase desc length to 500
+454a89708deb48ad000eacd2720ff9a1c1d32b2e|2026-08-25|chore: added hospital on bookmark module
+f5cc84d3d56252069677f978d8e7225cfde4fcf1|2026-08-25|fix(rota/dto): remove IsNotPastDate validator
+ff629824d9fe136e3e8245cc32958cc47f97e1fd|2026-08-25|refactor(bookmark): remove hospital service dependency
+a381c84c3284d057849586235a75384c3abb79c2|2026-08-25|fix(rota dto): replace IsString with IsDateString
+c96dd430570b6bffe260bd194eea90664435e7bd|2026-08-25|chore: test for a date-only string
+41b55232aa17e33d0be55b9009d98d3f4eb7e949|2026-08-25|chore: Proper text for it block.
+04802f6d694f5aaee92eaebc8f60adc5ec8fb9ba|2026-08-25|Potential fix for pull request finding
+64d902733126f9ca2b0e4532e9f598690f2d7834|2026-08-25|fix: correct swagger examples and bookmark fetch
+1b80f056df18cb8b6e76e1f7b0e15119d5b6034c|2026-08-24|wipe: HIS onboarding step on user entity.
+29df7a8a3ad1b102bd77e415ec7b92ffbb00a51b|2026-08-24|refactor(user-events): remove unused REGISTERED_ON_HIS event and handler
+218f449a1f13de158896848853f793b0f9dba9d2|2026-08-24|feat: add service bookmark support and enrichment
+7caee46a75a403e7fc0a2781f4e429a53a96437b|2026-08-24|test(medical-member-rota): adjust test start dates
+9a000744881d8155b530d3a6232901f73295b91c|2026-08-24|test: add e2e tests for past date checks
+25d106dc9b7a9376553675ea2d318805a58dd8c5|2026-08-24|feat: add isNotPastDate validator and apply to rota DTOs
+d730f52a8d960209dade22ec493775df20a852dd|2026-08-23|feat(utils, auth): add platform role lookup util and use in social login service
+d930bdf12af3b4d0a662870041f693ab74af6194|2026-08-18|perf(auth/social-login): eager load user translations to reduce db queries
+1db471bb65dc8eb1bab138dd5893e51e1f68b10f|2026-08-18|feat(auth): add platform-role access validation for social login
+b4b1b5fc20fd845ffce134b250959bea05cbedb2|2026-08-16|chore: remove 30 days forward
+4daee37ad73434e5af20fe7700590bf43f5b67a2|2026-08-16|chore: temporarily set JWT expiry to 5m and update utils
+c37f72d158ec28da96ec872f6aa1b2ceb2086fa4|2026-08-16|index on dev: 95a6a5d Merge pull request #381 from YallaSystems/scrum-1431
+0b3633ec3fe3eb205af1ad23fc387196f64dac52|2026-08-15|docs(dto): rephrase includeStaff field comments
+def47cd865d97776e57286b746a16e09bec6111e|2026-08-13|feat(services): add flag to include staff machines
+8c16dd843e4a9a4d9448559540e790ab3278003d|2026-08-12|fix(update-staff.dto): update status validation to remove deletion.
+5c6e7622d77e4c0135b0f272c39804d71a483936|2026-08-12|refactor: rename staff anonymize method & update user schema
+31cca65965fd8bc7d9a2a9a2ad2a7f3f8cdc9cb5|2026-08-11|fix: test cases.
+f4e27411afbeae74fc69669b8931ece0c40d2b6e|2026-08-11|feat(users): add deleted user soft delete support
+55e196af7dd7f804c8617689e4fed3cd550b043a|2026-08-11|feat: add staff anonymization logic
+12d0a9cdb8a612c1edd271f427806a8a0831c75c|2026-08-10|refactor(service): improve DTOs, test utils and e2e tests
+a7c5735848b76345327eeda6f91ad5a20b177df6|2026-08-10|feat: set non-privileged session expiry to 30 days
+e3ed9c5598113164adca60516af91c55657279c7|2026-08-10|test: add service e2e tests and update test data
+e29f214e142d6786b17ea06161cce3866bb5ac8d|2026-08-10|feat(service): add service management and e2e test suite
+fcd550b6a74cbd4a08662e0e620fe818583fa1ec|2026-08-08|refactor(rota): remove manual date range check
+b1861ea6348a377905e54044a55b175ae2ae3921|2026-08-08|fix(rota): add required validation for rota date range
+216a0b15e44186d0fc400ab4a3e812591b4dbb0c|2026-08-06|fix(rota): correct and simplify authorization check logic
+bea2c3fdd02b5e2333a1045c6c37100815ac965e|2026-08-05|test(session-e2e): refactor tests to extract login helper
+c3f8cbdb5608a89101ba9a6b7662c10e2c8bc45c|2026-08-05|test(e2e): add rota endpoint and medical rota tests
+f94ba437e2bb6cc7b1a9e79b2bf577c0eaaa8fcd|2026-08-04|test: update session e2e test details
+8e69306b5a5556e9432ee44506cb161fca0b8fe9|2026-08-03|test(session): add e2e tests for expired session cleanup
+f9a066dccc2c3663d1ff826a5afe8fd7429c721b|2026-08-03|test(session e2e): add negative test cases for session APIs
+aee906d89fd6c88de1531c5559ef4fc6ce570489|2026-08-03|test(session e2e): add super admin session e2e tests
+567d703950053472353a57d585f830a95b801fdb|2026-08-03|test(session): add tests for specific and bulk session deletion
+f892f8220e12fc3334204e0b5171a3f77fef7693|2026-08-03|test(session): add e2e tests for session management
+0ffa5d8706cd38146a9924ec2af22c7f5259f339|2026-08-02|test(appointment-rules): improve e2e test assertions
+986dda81ca8cef1d3c4b9f8a011fd1ac27700438|2026-08-02|test(appointment-rules): add full e2e test suite
+00b70503fac8682bc4fba2e8215c2cab3369490b|2026-08-02|fix(PromoInstruction): set foreign key delete action to cascade
+fffb18542c683de5e286cb9a19759102224dced2|2026-07-13|wipe: comments
+bbc520dfffd876f042af8a8c919e9904667a45de|2026-07-13|fix(teams): use adaptive cards for notifications
+ff5716f99c34afb0d8bf28b219122946f45fbfcb|2026-07-13|wipe: comments
+a55e43db65df5658fbfba5d0a31bde77432094f9|2026-07-13|fix(teams): use adaptive cards for notifications
+b3c511a2634785fbfca3411ac6662f42fec11896|2026-07-13|wipe: comments
+4618417656acdfa908f1e04a377ed4fb434a5601|2026-07-13|wipe: unused import
+ab76c003ddf3535e8802a36f83faf4f560d02db7|2026-07-13|chore: remove patient metadata endpoint and related code
+cc9cf846649f4dee29a4368050d6c9dfbafd0a28|2026-07-13|fix(teams): use adaptive cards for notifications
+bd05a66442951084f43c8a563c849b57e481981f|2026-07-11|refactor(profile): remove password handling from profile updates
+752413903570c76d81463238dc2843d6726bc69a|2026-07-11|refactor(session-utils): remove unused imports and unused logger property
+fe976ed2d13fd352b72cbbdfd5bb680edcef3cdd|2026-07-11|refactor: remove get6AM and use ConfigService
+1b19743b9f96883173534a94e796e00c9d3b1352|2026-07-08|chore: added constants for relationship touples instead of hard coded string.
+dcfe7dd1f4b9348a1665f13b72e054bd5f61e3d4|2026-07-08|feat(session): add hospital auth for session apis
+856223fc115e9f155a0fbd84fdca59ef21908503|2026-07-07|fix: test case for config file
+e48ea792ff3fc40064c9a47cf4e6602bd8bf88d1|2026-07-07|feat(session): add configurable session expiry days via env var
+a7e7d3ba200f2bc8a73da642216deb33054c0114|2026-07-06|refactor(profile): clean up docs and align error messages
+19b13e96c1e11e3c52759e006ad3a5abc0716acf|2026-07-01|feat: add registeredOnHIS and patient metadata api
+ae91764e53fc9b47b2ab8d7b24b348bfcc664621|2026-07-01|feat(service): add gender-based access controls
+21e383b45b19ccdfb2d36cc882789ed237203644|2026-06-24|feat(feature-flag): export FeatureFlagService for external use
+5c5f868c5e73bfcab0daa25acc26ae7c7a7a0d57|2026-06-24|refactor: extract getServiceGender to shared utility
+54a5254d931b82a774af9ce4a79dad0757d73e96|2026-06-24|feat(services): set service gender on staff update
+2454b074349c305557e2ee7394d49f4fadeb2ddf|2026-06-24|wipe: selectionBase based test cases wipe.
+3b260267d6382e900c1f58c933226a4ae18bc6a3|2026-06-24|feat(service): add gender restriction support for services
+8b3fca4a810d621eabc8fc1b2786deeedf9d3ada|2026-06-20|chore: make the gender restriction as true by default.
+4a7481d937cb24dfae1627432f301209bdd06b0f|2026-06-16|feat: add enforce-gender-restriction feature flag to database migrations
+0a27f9552baf1e9d5af0f3ed7b02193150849665|2026-06-14|test: include sex field in test token generation and user data setup
+92f9c0f9b027e41baefeaae8476264315b72d789|2026-06-14|test: add sex field to mock user objects in ServicesService tests
+6b64f098fd02612a6b962fc6c2c935a74b58cdf6|2026-06-13|feat: include user sex in JWT payload and type definitions
+e2a713fa9a57359e79564ddf66fc3bb7e3587aea|2026-06-11|refactor: simplify gender sensitivity check and defer nurse update event after cache invalidation
+a4f8c205cbd58c84fe9fde3a198c201676258d7f|2026-06-11|test: include isGenderSensitive property in machine group e2e test payload
+eee4b0d1127d753be4244b04276f666a545e0782|2026-06-11|test: add isGenderSensitive field to service test mock data
+f5be4b17e2b5ab67279e5fbdd7eb998bb034f844|2026-06-11|feat: trigger service event updates when nurse sex is modified
+9a06f7267850445f965c58c102ca131b7727bd46|2026-06-11|feat: add isGenderSensitive field to Service entity and DTO with migration to update default value to false
+05bce76b729e13daa4ea9dd10b6bb5bd161dd830|2026-06-10|fix: update resource dependency service to use Promise.allSettled for robust event broadcasting
+1e961c2dc9a76984ab8fdb420bef4e81618ac675|2026-06-09|refactor: remove redundant comment from adjustNurseOnNurseMachineUpdate method
+dad488342d308d8b98ab43576144a48f047d05bc|2026-06-08|refactor: optimize nurse-based resource filtering using subqueries and simplify dependency adjustment calls
+6ab45bfe358ef2a3da1ccb6a978bde6f8df66a19|2026-06-08|refactor: replace machine deletion logic with nurse-machine update handler and optimize service retrieval queries
+30e72482bfd6dbedc7d87923f5d3d0ad44a701db|2026-06-08|refactor: update nurse resource adjustment to handle specific machine deletions and optimize user machine relation loading
+e47d2235b87baeeadb8839e80c741f07abc46850|2026-06-08|feat: add ResourceDependencyService and integrate into RoomsModule
+1c7005e32359a0cc78c6b00afa8c5943cd49251a|2026-06-08|refactor: update nurse filtering logic to strictly validate machine dependencies in resource-dependency service
+d00206f0cd4650a131e227baf2d9a14cca057ccf|2026-06-08|fix: join planBNurses alias correctly to resolve SQL reference errors in resource dependency query
+d42c168b3a1ba12e76293d1117f3c478f9dde93f|2026-06-08|feat: trigger service resource updates for nurses when assigned machines are removed
+4b705a82ab981260f709b5a95044dc2b304dbdda|2026-06-08|feat: introduce ResourceDependencyService to trigger service update events upon resource deletion
+0dbaf908c487397fd4fd7108a7ea6ed364b323f5|2026-06-02|test(rota): add unit test suite for rota service
+92dcd266e800ab8cbdb1731f586334b11f4d032c|2026-05-26|fix(rota): adjust week number calculation to use week start date
+41eb88f46ceefbf2e1d766a5a40ed5058aea3d7d|2026-05-23|style: reformat StaffDoctorMetadataDto property list for better readability
+bd904b14cf0daab6ca95165ed9a7d4497b5fb4da|2026-05-23|refactor: streamline staff DTOs by using PickType from DoctorDto and standardizing user translations
+cbcc423ee6972b55d4ecfe808955144323d1ae3f|2026-05-20|test: add comprehensive e2e test case for staff summary statistics with active and inactive roles
+2d3bb2129c398015c58cc43a1ad0c374ce3af5b0|2026-05-20|refactor: update DTO type definitions and improve test stability with enhanced mock cleanup and utility functions
+2afe13d4c14e4d675ae4894a1d8c108636c0329d|2026-05-20|feat: document staff module test suite and implement staff availability filtering logic
+218d290fd6bce241fd6add9b6f98f8d4adaa249d|2026-05-19|refactor: introduce BaseStaffDto to standardize staff response fields and fix minor DTO property types and labels
+b5f74cd74f2e5a9e802e624eafce2cb652a06f74|2026-05-19|test(staff): add comprehensive e2e coverage for staff operations
+349ddadc53f18161c92a86f2c830491f676f282d|2026-05-19|test(test/utils): add staff util and e2e cleanup
+4281e49226217ba45a05e28ba52c73a6722fd85d|2026-05-19|test(room utils): add test room creation and cleanup utilities
+35a9257e5b0d62020e4cb479b513ee0d29106b10|2026-05-19|test(machine): add utils for machine test setup and cleanup
+5b33718bf9e60cad5ac7c496debd1ef79aa37d0d|2026-05-19|fix(staff service): add param type and improve error handling
+2170d1dbc001624e0480fccfd22a7ce8110cd567|2026-05-19|feat(staff): add staff metadata fields and response DTOs
+1d259540a0c47abae45aec9436ec1ce678259ae2|2026-05-19|refactor(rooms/dto): rename RoomResponseWithMessage to ResponseWithMessage
+51263a041f36152d26d3d2b7f605262ca7cf1a5a|2026-05-17|feat(availability): add custom date range filtering
+e9b68263f08b204c9d365469f188109a985fdb21|2026-05-13|refactor(staff): deduplicate staff machine event publishing
+ffeb26c1f8e8ac8352768d6886298be2e578ca32|2026-05-13|refactor(staff): deduplicate staff machine event publishing
+75d8b7f37eef60adc2250fcc9176155e03270a2d|2026-05-12|chore
+168573174bf7cceccc189134fbf6d00238cd3c90|2026-05-12|feat: restore brand column in MachineGroup entity and update module imports in OpenFGA script
+c3b96b9196ac437e43f53f49bbf61af0466b4514|2026-05-10|feat: add MaxLength validation to name and brand fields in MachineGroupTranslationDto
+d97471b10996a615bce3cb5b991072c8ea6d16b5|2026-05-10|fix: restore brand data in migration rollback and skip empty translation updates in machine group service
+99cdd53abb6cb2d8ee749e54161260ff6fb68c77|2026-05-10|refactor: migrate machine group brand field to localized translations and update DTO structure
+42d33e821f3dbcf054946b08303efbf6cf76f8bb|2026-05-10|refactor: move brand attribute into translations object within E2E test payloads
+8a3ee1b9aa51f8d14f8fb1699a1979e39d45a75c|2026-05-10|test: move brand property into translations and update DTO assertion logic in machine-group e2e tests
+1580477e1620036ddf8e42a23ca2a7612645d8f8|2026-05-09|refactor(machine-group): move brand field to translations
+af4b3fee8eeddc351dfa4c13b07c310819d6f0ad|2026-05-09|refactor(db): move machine group brand to translation table
+c922fb98f5c50f999f64c4f04f4648d832ee2954|2026-05-05|refactor: update phone column type to character varying and set as nullable in Hospital entity
+747a49db5309fd9d1d57ae786ccb9dab8916d4c8|2026-05-05|test: add E2E test coverage for hospital creation constraints and check-hospital endpoint functionality
+c0a050c166cfbd77e2e728152cad0daf79d31f53|2026-05-05|refactor: update hospital existence check to return boolean and apply phone sanitization
+8d6635bee07e106444e3a84f05e5e5839908ef3a|2026-05-04|feat(hospital): add hospital uniqueness check endpoint and enforce phone uniqueness
+b719a77e85c04f8e2d132c72e6af83e23a622116|2026-05-03|wip: health check of openfga
+49ab125f3ecd384835ef6ab05cfc85b3555ab033|2026-05-03|chore: pin openfga image version and add health check configuration to CI workflow
+22eb9dea3dbb5c0a5f3c9354c22cbf3413d9ac9b|2026-05-03|chore: openfga script command changed.
+d1ad5c9296b981146f7d82194c53bfd489c3bf36|2026-05-03|ci: configure ephemeral postgres, redis, and openfga services for workflow testing
+e2223b6192fad11272cb1313588de06bc8579ed8|2026-05-03|feat: scope machine validation and association by hospitalId
+463cff611538c6e970d47cef5058d2410b08b6db|2026-05-03|chore: remove selectionBase column and associated enum from service table
+3dc507321db5230947845bf0a7bdda85c59f25e1|2026-05-02|refactor(service): remove selectionBase field and simplify nurse-machine association logic
+da8be08424d0c59f48351dc14f0c4ca3326f9c19|2026-04-28|chore: isMovable fix.
+bc3750813d38f950b22b6b0e42e4ec0cd85e2524|2026-04-27|feat: enforce single-room constraint for non-movable machines and include machineRooms in responses
+f743e9c86a449752f69fcc5b7ec807c7b65dcea5|2026-04-27|refactor: remove redundant machine lookup in delete method
+54b7475add126008ed4aaca0d37582aa8a0d27d7|2026-04-26|feat: add translations to machine DTO, make machine fields optional, and allow custom forbidden error messages in authorization service
+a0e18d5822e11314bb5e532897b8c43365dfcd94|2026-04-26|test: add comprehensive e2e tests for machine endpoints
+638fba0d7a9b43161bd76f1bcdd0f41d92a3e4b4|2026-04-26|feat: We've added FGA for machine module.
+9cacb36fe762046ff5ca11e7850f81846f8e9be2|2026-04-26|chore: on the controller we've added UUID parser.
+86307c86b391ca2f7fb83831c70ab9a50ab7953f|2026-04-26|feat: Introduced new dto for machine response so that we can cast that data properly on the test files.
+8f36eb8f76ebf5e4458933ef7948991beaa5ca55|2026-04-26|fix: when hospital delets than we need to make sure that all the machines are related to that hospital.
+be8165b50b3dbb45100b723d20fd2446e601187c|2026-04-25|feat: include planBNurses mapping in service translation response
+0d1ac9fe7ace76e69f8b4d228a5777d8bb37e4f9|2026-04-25|refactor: remove redundant console logs from profile and machine service error handlers
+6a7cc40265d4c2f37b95fabe7dca1a85170e9b03|2026-04-25|feat: include nested translations in machine and user profile queries and add error logging
+146da6d48de4a658e1a8bfaa73ed215d0088b701|2026-04-25|refactor: remove redundant console logs from profile and machine service error handlers
+3d26c01c48dfccc61f972b00608da022c4476765|2026-04-25|feat: include nested translations in machine and user profile queries and add error logging
+8fedff189aa22f83768e98a9de7f178233fae611|2026-04-25|test: add E2E verification tests for entity field parity upon creation
+5d0f6464d72d0a0ed7e00ffc8f135ae5cae2a8ea|2026-04-25|Machine details and user details data missing fix (#328)
+4351917388af524cb852e0b167d58ebe0deb4945|2026-04-25|refactor: remove redundant console logs from profile and machine service error handlers
+195b533caaf71f0d24cac1e3784607ae3d383f19|2026-04-25|feat: include nested translations in machine and user profile queries and add error logging
+d21258202585bafa04241337c9623f4dd87a1b08|2026-04-22|feat: add error handling and NotFoundResponse to machine group deletion logic
+7201454c016d2fad34d525ff0d127592bb13eef5|2026-04-21|feat: enforce department association for machine groups and update test suite coverage
+5ae529630327c1e46f32a334af6f067c43a08fed|2026-04-21|fix: update machine group search to return empty result instead of 404 when hospital is not found
+401036bd96ed2d7e38deaecaabbd1776a47a59f3|2026-04-21|test: add e2e tests for machine group endpoints
+b7991c1badef2b6f1000fc8b471246fc7a37ccc2|2026-04-21|fix(machine-group): add validation for hospital and machine group existence
+563dafcb5369da70ed851e6b53f163b28f7478ea|2026-04-21|feat(machine-group): add optional brand and image fields to DTO
+4dd4413e47e11c47879819dd9e87041b674c59de|2026-04-21|fix(entities): change hospital foreign key to cascade on delete
+6e385f83401cf455e2d437d36ad5e388b9cabf5e|2026-04-20|feat: implement super admin retrieval endpoint with DTO and E2E test coverage
+3e1206b6cdb8db7e0eb16a2c835d6955fb1196ba|2026-04-19|feat: add endpoint to retrieve list of super admins for authorized users
+3ced8dcdd8454ae1da500c8c6163a3b1639037ca|2026-04-19|refactor: move global jest timeout configuration to the e2e test utility initialization
+897d01216bbbf3d99abdd0be4dc2b030f259d36e|2026-04-19|test: increase duration thresholds in room e2e tests to prevent flakiness
+1179695e307b9791e8f1b34e9a057288c821b3f4|2026-04-19|Merge branch 'dev' into scrum-1129
+7b6c9500988bcb7b01f87b54c0a2e7a8fc74ef1c|2026-04-18|refactor: optimize batch authorization checks using Promise.all in rooms service
+5536e1c40bd15cfad61ee8281b9551ad5a9f0dd8|2026-04-18|feat: include translation mappings and fields in machine group, machine, and staff service responses
+8fc4f30f326fdbe0b5820d774cc1e7b19574ab8b|2026-04-18|feat: implement authorization checks for room endpoints and validate hospital existence on room creation
+f2b5da914c15aaee69bc1686f8904dbabe0b1984|2026-04-18|test: remove global timeout and update test case descriptions and expectations in rooms.e2e-spec.ts
+b3eae40c32745f2271a507e926d613f8bcd2ed86|2026-04-18|refactor: standardize user data handling, improve department caching, and refine error messaging and null safety across services
+757f01f2459cbb195c39987bd2219495cb710619|2026-04-15|fix: allow clearing room name by removing null validation and updating conditional check
+6be270baa83ddebce5531c864773813e3e7f1e3f|2026-04-15|feat: add active and inactive room counts to RoomListResponse and stabilize e2e room tests
+622a509316011457c3436938d4d7c9f1455e6c2b|2026-04-15|feat(rooms): add v2 rooms endpoints with pagination and summary
+5cda1ce5e793d2d97c68af130c3e87bd34ab2c4d|2026-04-15|feat(rooms): add comprehensive CRUD endpoints and e2e tests
+d035a22727f5bb67cd9f0ef82ff09db975d93167|2026-04-14|test: append random alphanumeric string to hospital names to ensure uniqueness
+a307e536beaa75bf7cdcb371999e85dd00020876|2026-04-14|feat: add unique constraint for hospital names in translations and update exception filter
+cd000899866609312d6a1e1e7310f64b8eb99e1b|2026-04-14|test: refactor service update and retrieval tests to use QueryBuilder instead of findOne mock
+0087872a9f5f54724c5f367a5e340bf1edb973c2|2026-04-14|fix: add default empty strings to migration columns, improve department logging, and update service unit tests
+e4d874bc5c9a782f22a853ca3ca65e9d1b587925|2026-04-13|feat: include user translations in service queries and restrict hospital translation lookups to English
+addc0b02541f3df68c44d9399b8523b077ed311c|2026-04-13|fix: duplicate delete endpoint.
+9f8a68eeab1fa922fa2f5f34a31f4961b8f564d9|2026-04-13|refactor: rename session DTO file and reorganize session controller endpoints
+dbec01ba14c95e9380ebe8946d5e937ef6ef7245|2026-04-13|refactor: update deleteUserSession to use query parameters via DeleteUserSessionDto
+5134f851e466e1f82bd7fc6e1114f44a6120d6d1|2026-04-13|refactor(session): update session deletion to accept userId parameter
+a4295eba3f326d91d02a091facc71f6776ad2baf|2026-04-12|docs: update session get-user API description to specify Super Admin access requirement
+733215ba9333d5c4756511147a2331a1c5f055bf|2026-04-12|refactor: rename admin session endpoint to user session and update associated DTOs and decorators
+4710ec8c3edbf3f506e237b2e1be69276da1c9a4|2026-04-11|feat(session): add admin endpoint to retrieve user sessions
+250bec91a3ad21d7d1f1ffd69beaa53559f2765e|2026-04-11|refactor: remove language-based filtering across services and DTOs to simplify data retrieval
+45bd32ded88cce526c33b76920d708f5eae83ca8|2026-04-08|fix: add user existence check in profile service, update hospital translation test, and simplify hospital query ordering
+e8ea540ec2cce2f5bb2ca01ac78387b0b0706b05|2026-04-08|refactor: migrate user and entity data to translation-based structure
+1a41510d0b7df3c5c52b3c5c8d2d29c941877ffe|2026-04-08|feat: add translation mappers for entities and remove debug log
+ea29465740eee8c7e2882b17a6f94e9733e6247b|2026-04-08|refactor(entities): remove redundant columns from multiple entities
+1b540d8696e80c0e508aa4b60c19eccecc89e278|2026-04-04|feat: add optional image field to machine group type and service mapping
+575cfb02c09a3cb4a0d4804b402f306410e30bef|2026-04-04|wip: redundant IsNotEmpty from dto.
+63a310df652cdb2423dcfda3a6a13eb65ddf13b1|2026-04-04|wip: console log
+5c4253cf92cce901857c53c4f3329d40891d38e5|2026-04-04|feat: add custom error messages for department unique constraint violations in exception filter
+0ee6fa87787340352306449f1fb9c9a6b2eab345|2026-04-01|fix: parse composite key detail in exception filter and add unit test coverage
+e2d5a67ed59744afa3cb37eea295390742745f5a|2026-03-31|feat: inject aggregator service to append total working hours to doctor staff records in findAllV2
+8dcc709651ff48e86fcbc0c57c0210c43b9ede4e|2026-03-31|refactor: standardize unavailability summary API routes, update Swagger schema examples, and fix naming convention for isUnavailableAllDay utility
+7117a1c1ed29da88b770ce1e3fe48aec2b851e2b|2026-03-31|feat(unavailability): add resource availability summary endpoints
+ec4245ff4f327532ef56efcb010d3181f63a8e20|2026-03-30|refactor: update exception filter to include duplicate values in conflict messages and handle generic database errors
+aca95b12ccc8e7476b957b9c35383c74e340a5ed|2026-03-30|wip: console log
+40b6def04e99385fc350254838cb7b1315c4034a|2026-03-30|refactor: integrate handleException utility into department service and extend error handling for unique constraints
+f19f3375dd80b4de6a8fdf8d0b0e2a91c15bec76|2026-03-30|refactor: replace BadRequestException with ConflictException for duplicate hospital entries
+7e058da60dd2cff255d871dc47e31a3187a1e815|2026-03-30|test: update hospital bio test to expect script tags to be stored as plain text
+0e42fb419cf61b3848d90f6dcd9a6f61a76ccd52|2026-03-30|refactor: centralize Jest configuration and update E2E test data registry and error handling expectations
+2fafdf11cd79fb67ab32f94dc3438cd910c706c0|2026-03-30|chore
+95127f58fb226a2f2d50d95d52c557c53a571a0a|2026-03-30|test: add FGA_RELATIONS_BY_ROLE to fgaConstants test suite
+fff016c4cc60498b4f7351cb49b1b0085ec01489|2026-03-29|feat: add image field update support and improve error logging in machine group service
+739dcd50c42033ca4364e1003f3d40cc7a578dd9|2026-03-29|feat: add optional image field to machine group DTO and machien group service operations
+f23aa99043e62a2cf6df6fc3898cd56deef21d91|2026-03-29|chore: make changes on the DTO to allow images for machine group and updated the metadata on request.
+42396a9f64d2d916bdbdae081d1413939dc3b6dd|2026-03-29|feat: added image property on entity and added migrations.
+1d202d13bc4387f7fc7c44ef628af6c9e49bd2eb|2026-03-28|refactor: introduce QueryRangeAvailabilitySummary enum and restrict availability summary range to day or week
+ac601f5243552cd06f27f8ac387c682f87a69a21|2026-03-28|refactor: expand availability summary to support flexible query ranges and rename related DTOs and decorators
+c8bc62ccf5afeb4ca814f8d1c330ac32e884f77a|2026-03-28|refactor: move staff summary DTOs to a dedicated file and update department controller tag
+5510f609bb35dd01e60e5c42c84118da9a5d3933|2026-03-28|refactor: add error handling and logging to ServicesQueryService and remove debug console log
+fcba147b6cf9e4ab89437d7a88c38849448a0608|2026-03-18|chore: added min length on department and staff v2 get dto.
+798c693dae9d3fcf3f582930698b29a80905e65d|2026-03-18|feat(staff): add v2 staff API with summary endpoint and role-based filtering
+fcdd833c0be0c7bc1dd060b2210412a203ca52b9|2026-03-18|feat(department): add version 2 API endpoint with pagination and search
+53437d347448953c8cdb45c86634cd2e6c4ca025|2026-03-18|fix: reduce search query minimum length from 3 to 1
+a7d33dfc831cd98d12f9d099973fc88fa5ba3f13|2026-03-18|feat: add search and filter to multiple v2 endpoints
+243b109e4a1e50b5294e11d4bf562f527da0d3ac|2026-03-16|refactor: Standardize pagination by renaming `totalCount` to `total` and explicitly typing with `PaginationMetaDto`, and simplify validation by removing `transform: true` from `ValidationPipe` and `class-validator` decorators.
+9506b7eafe927736f3444e88a3b293a3ff17f54d|2026-03-16|feat: Order machine groups and services by creation date descending, enable global DTO transformation, and add Swagger API properties to pagination metadata.
+965c15db2e52f64e1922f8223796c1e2fcd8b4eb|2026-03-15|feat: add pagination meta DTO type definition
+4ce07a06e789a7d7434f1651f022f0d74abfc5d6|2026-03-15|feat(service): add v2 service listing endpoint with pagination
+bf946fe86b57e33ed41797e07649a8bb1b857716|2026-03-15|feat(rooms): add v2 endpoints for room summary and paginated list
+9900ab2dd7a3c13807b22bfa508310e9b2963127|2026-03-15|feat(machine-group): add v2 controller with pagination support
+9f768fdf6d12fc7851ca8aad8020b9e4e63e96ba|2026-03-15|feat(machine): add v2 endpoints for machine summary and paginated list
+9f7c9459b28a8198b029c4f06505149e02f38bdd|2026-03-08|feat: add GitHub Actions workflow for production deployment
+41312c487045e34264a484775594960735b4a3dd|2026-02-28|fix: description of translations.
+e756d80ea00598d1735652fa38c8233fbb1cd274|2026-02-28|feat: allow updating service translations in UpdateServiceDto by adding a new `translations` property and omitting it from the base DTO.
+a3ffaae4cb1dd285840502813675c6b4e50b9241|2026-02-26|test(auth): fix session data generation in delete sessions test
+8b4f9d71c608390b25513e5f8823a6694ab56855|2026-02-26|fix(session): rename limitSession to bypassSessionLimit for clarity
+12d22af6818aa0e5745027b3f4644c6e8f7c5ff6|2026-02-24|docs: update feature flag documentation with clearer structure
+5027d5e96142d75a50bd03810336859c68626d03|2026-02-23|chore: migrations run before tests.
+32c2a7fc0c7193b2c4b8b835157dda226f8a2bf2|2026-02-23|feat(session): add optional session limit bypass for development
+16e0ea9c8162351aa5a3597c62663740ad81acc3|2026-02-23|test(e2e): add comprehensive hospital endpoints tests
+fd6efef16cf3a0780e7076405934ffe58781411e|2026-02-22|fix(hospital): enforce unique email and license constraints in hospital creation
+78179c906d7b48c25d4a0110733295e7f6ed9da6|2026-02-22|test(hospital): add e2e tests and utils for hospital creation
+4b9c21cb5370f44c391d12a476d021cdf9abac55|2026-02-22|Revert "Refactor Session Management to Support Multi-Device Sessions"
+8ad34db21317f7663413aab260ab6b409024f583|2026-02-22|docs: add rationale for feature flags in documentation
+3a4ded32a352111eb67cec6a6836c52e489bece4|2026-02-22|docs: add feature flag documentation
+88146f68b9b9a53ff362aaf9efc643d117a24e8a|2026-02-21|docs(session): add comments explaining refresh token expiration logic
+9cb0eaf2bf542510e3b493bf844e6f8a1f8918b6|2026-02-21|chore
+6a15b308b4d6adb1c3ca1fe1bcacc907f9e1f447|2026-02-19|feat(session): implement session management with device limits and security improvements
+32cc270620f7833252564ac0ac274c125baed914|2026-02-18|fix: use enum on the device type
+2b414e134492cc2e74ab38799817445941f83bca|2026-02-17|feat(session): extend SessionDeviceType enum with new device types
+79a2d43e222e95e9af526434618ae870544b5481|2026-02-17|feat(auth-session): centralize session device types with enum
+ecf565c928f5741dd8134d3790c6ebd4c85e8995|2026-02-17|fix: test case for config
+a0d2e3ccc7b403ee257fc113ba4dad93b3d5807f|2026-02-17|feat(session): cache session activity in Redis for TTL differentiation
+6a9fe8446c0633ac5708538e40a93b4d13da803e|2026-02-17|test(services): add deviceIdentifier to test user objects
+03ef1973d9c8eed4bf6c7ef375912c82420c6e49|2026-02-17|feat(auth): include sessionId in JWT payload
+23063862b367fad7fdbd34fd901e5a0035a0730b|2026-02-17|feat(session): add device identifier to JWT payload and session management
+69645c94046d03d20db81b4d7ab00a5849838d2e|2026-02-17|fix: phone number generation util.
+185357d4c5b22757c894addc2f674f58022b6905|2026-02-16|test(auth): add e2e tests for session management
+0bebd38b0870e3f368663856c51a401c15fb1158|2026-02-16|test: add session data generation and validation pipe to e2e tests
+7f2e634a2658666546aded9d4bed2b6fd2aba492|2026-02-16|refactor(auth): consolidate session deletion logic
+5ad76d0392bb365f40ceba2fe979826ecd7ffa9a|2026-02-16|fix(auth): enforce required fields in DTOs for validation
+63cd9359c6da18ea8dc6479f5ca33ec7ab0bbcc2|2026-02-16|feat(auth): integrate session management service
+41dabb17129b23dc703a63ba07119466d4026585|2026-02-16|feat(auth): add session data to login DTOs
+bb00e792c570d1e4f465353682838146448d28a9|2026-02-15|feat(auth-session): add session management and cleanup services
+0e686cfac9a74de7c0551f88fe938a8dd78667fa|2026-02-15|feat(utils): add date helper functions and tests
+b72e2ac186c19640d3bf5e699afab92ade7bb177|2026-02-15|feat(auth): add session data to login and registration DTOs
+f608d1c797d21c1d72d40d727f31856e0b93d7b8|2026-02-15|perf(entities): add index to expiresAt column for faster session cleanup
+5f3467ddfb76ae08076daf3055b6bca096539067|2026-02-14|perf(entities): add database index to session deviceIdentifier
+8fb760ce23a5fedd486a8d05ffeac884a11116ca|2026-02-14|feat(auth-session): replace ip address with dedicated session entity
+a48d960e7823d56a585efaeabfbdf299257faba9|2026-02-14|feat(auth-session): add session management module
+e184b052e6099f83b52f9027447b82eef94ac902|2026-02-14|feat(auth-session): add DTOs and Swagger decorators for session management
+f1bc641f915d028bd00011fa13218ce300444281|2026-02-14|feat(auth): add session entity and user relation
+862777bf70144413feaa16cab73e1b568e2e9a5b|2026-02-14|fix(dto): handle undefined/null in appointment rules boolean transform
+edd4bfb5913de98ea5093b95547bb9ad6e19e991|2026-02-11|fix(appointment-rules): make instruction required and improve validation messages
+cfdf7c70b145318fb4f6210a0f7b659153e7b9ad|2026-02-11|feat(appointment-rules): add query filters and validation per language
+bd43c8e23c62fcdbcfca128d4e849f8727c489a9|2026-02-11|refactor(appointment-rules): consolidate instruction DTOs and add query filter
+a604af150feda1cbf81375189232d63ed2706e9b|2026-02-10|refactor(entities): restructure PromoInstruction for language support
+64e44fe9716500006b627223afb59d4dc1739192|2026-02-09|chore
+433032f5c9300e91ecb1048c5f70589840a69bb4|2026-02-09|chore
+fe0e5e95ee198b01e4c570f7d5606730ba18bf31|2026-02-08|test(e2e): refactor profile tests and increase timeout
+181e0453269ca42c173b65e1781fa9c9cbd1f7d8|2026-02-08|test: fix flaky e2e tests and improve cleanup logic
+cd88ea47446cc724cd5a72bbfc18e97c897f51a3|2026-02-08|Remove explicit column selection from department query.
+cedfc2a1dcd3574fa51ca84a587d428aa254f1e7|2026-02-08|feat: added whole department on the staff group by department.
+737b92042c8860815d999aa6260b05f9b977ce82|2026-02-08|feat: Enhance machine group queries with machine translations and staff grouping with department translations.
+77d54c561c292cdd9035da982b6d5af135d50dcd|2026-02-08|test: Add mock for `generateServiceId` to `ServicesUtilsService` in tests.
+69c70f889f9d5693b695cede1e89b161baeaa8a7|2026-02-07|refactor: Externalize service ID generation to a utility service and secure the GET services endpoint with authentication.
+b7b8d3070b715bb648987070c5a4d7aa273b3ea3|2026-02-07|feat: translation on doctor API
+be08dcf2d3f9dc46f138f6c105ff52f9b0df6a9d|2026-02-07|chore
+ac36f803bf83ead0d6dc7151916a927a877a8918|2026-02-07|chore: import type on for department translation
+d0bde57e06461246c66a1282a191fc1ebaf672e6|2026-02-07|chore: join doctor translation only if joined.
+f61fabf374278c4f239560f751c420545b55ee68|2026-02-07|wip: unnecessary data source in constructor
+1f2ead2a63b035a5009400b0571b53b58b028a8a|2026-02-07|feat: department translation on staff API
+16932e5bb5cca617dc1d9de5a5c24d2923560355|2026-02-07|feat: readd existing names.
+e92ff21c071b3d754f41cf04d9db88efaf39dfdc|2026-02-07|fix: test case
+ce0023826a6c991dae218e2f5b3e7fd71ee48ecd|2026-02-03|chore: added translation with the machine group join.
+27b73150cfadd77f91affe35327bcdc2890a33a7|2026-02-03|refactor(services): split user fields and join translations
+ff47237a7f593b5b4f415f325707ef277d7170c3|2026-02-03|refactor(service): split services service into operations, query and utils modules
+5939c758c0f980a720a89486a5b7498c3c6b5ebe|2026-02-03|refactor(machine-group): replace department name with translations array
+4d842ef16b2d19f0e4a95f07247fc1e3f63f4f6e|2026-02-02|feat: add E2E tests for department CRUD operations and refine error propagation in the department service.
+ca8b31c0d5e8cafedea3b6b160768ac9546c5c8d|2026-02-02|test: Add e2e test to verify OTP resend limit after 3 attempts.
+1f9f85623541c766416eebe4547367f53e2e0129|2026-02-02|feat: add e2e test to prevent sending multiple OTPs of the same type within one minute
+f260ff38e54300558fabd92a321cf0a9730daa7c|2026-02-01|feat: Implement upsert logic for initial feature flag data insertion.
+ed4734d48b4197a23de74f9b22024158f4776cc4|2026-01-31|fix: Initialize feature flag values as boolean `false` and remove the redundant `enabled` property.
+622bd7f0432b67be62fc4ebb66528fa32cec2f0e|2026-01-31|chore: make the feature flag operations protected by role. only super admins can do create update and delete feature flags.
+957783242cb3f6175543dd69695bd9b9feaa959c|2026-01-31|feat: add initial migration to insert default feature flags for Google Sign-In, Apple Sign-In, and enforcing minimum completed bookings.
+c70b6faa15545379f15c77c4d3c9d5f2eab8d0ba|2026-01-31|refactor: introduce dedicated OTP storage and retrieval methods in TestDataRegistry and update test usage.
+632a0de00072a48e82977fa8bd6d132f269db4b0|2026-01-31|test: remove super-admin login e2e test file
+a0bb142835bc24087fcb42f7083b64bcae90513d|2026-01-31|chore
+4839d5150c0e92aea122e689d4c113a5ab0bd7f9|2026-01-31|chore
+1ef1667565833431c686bf6566685e5a6af091e9|2026-01-31|feat: Implement user profile management with password reset, updates, deletion, and email/phone verification, alongside new E2E tests and improved error handling for user not found cases.
+4d4da4736e8e07a093accfb77733960de0648cb4|2026-01-31|chore
+1638e2d3a27e5eae2c890cab416aad02dad4a2e5|2026-01-28|feat: Introduce user profile E2E tests and refactor test data management with a new registry and dynamic user generation.
+9032c7f0b880983c709e7df7abdc3d0691cd9020|2026-01-28|feat: added order on promo instruction
+2d6ff89b882eb35980739f956e39fab41048c3bf|2026-01-28|chore
+8d1347f38cc43a79b930305d1444530f1156ab8f|2026-01-28|feat: remove refresh tokens after test cases passed.
+48a0c7bd1c48c6875b25a7384ea4d96aa17e3996|2026-01-28|chore: standard redis cleanup
+4a2a5c7aa680211958549a483614cf960afe06da|2026-01-28|feat: Implement and test passwordless login functionality using OTP verification.
+2da7742990cecb7b1ba4a8ae2fab4f1c6739568f|2026-01-28|chore
+fed7f6eda560a4605dc95635fefb425ac9838e36|2026-01-28|test: add e2e test case for rejecting invalid refresh tokens when refreshing access tokens.
+2b997b9cbad6e2173357d571b6c68fb532836dca|2026-01-27|log the console log conditionally.
+4c504b85e8d68bec65ba8b1f19397ce85128d904|2026-01-27|chore
+5142ff3d3ddb4b154a17143362a9354ca764e652|2026-01-27|fix: redis port
+cc698e266014f728ab11e30e2427d286c348c850|2026-01-27|chore: Add Redis client teardown in E2E tests and fix typo in auth test description.
+060ea77ce2c1623e4954f39785a02e70f7f53b23|2026-01-27|feat: added test cases for forgot password and logout.
+c2d95ba5a13bac862ec6a8dc56d6b5e6d0754d49|2026-01-27|feat: Add E2E tests for super admin login with 2FA, refactoring test utilities and constants.
+121d662df707844a1a3bbcd0c0c6c2b84d169628|2026-01-27|feat: Enhance E2E tests with dedicated user constants, post-test cleanup, and CI integration.
+fe0ce5a6fd3a4701f64582bd7c0a57971a18cde4|2026-01-27|feat: make promo instruction fields nullable and add validation to require at least one instruction.
+e74b4d7ca1a459a8dce3cdecab49ddd310ebb27c|2026-01-27|fix: Add transformer to the `priority` column to correctly handle numeric type conversion.
+f08c4e58ed99c0ccfbeb6e3fce168b51cbda97b0|2026-01-27|feat: Add e2e test for login with non-existent email and refactor `http.Server` type assertions.
+87ff073b1eb5cdd5b3e0bcf401c89e840fd9c88f|2026-01-27|test: add e2e tests for auth registration and login functionality.
+b462b976213afbcd751c4f0cc96f7bbd6626ac94|2026-01-26|feat: Introduce a utility for e2e test environment setup.
+2339754544a83024379f88ce69287e965d34d4a9|2026-01-26|feat: import mapper. and added urls.
+3701978cbfe8f99096794992a36612c1b190635f|2026-01-26|feat: mock 3rd party modules.
+1db9a1b28842edd888b1ee507267e832e79a9d94|2026-01-26|feat: read openfga url from the env
+49aad8c403012c17eee02880b9142c12a6762b60|2026-01-26|feat: Allow `PromoInstruction` priority to be null and update appointment rules to set priority to null for removed items.
+b46b297106bdaeb45941e94ae723db2ba5872603|2026-01-26|wip: unnecessary field from dto.
+7011f607dc7d4a3e61dab339176d6ad2628255ef|2026-01-25|chore
+bdeb18757d6fb5f92ced1c207c487a84a301fb29|2026-01-25|chore
+5880163887cc3c287b415e7feef61fc3eb1169bb|2026-01-25|feat: Add DTOs and update the machine group response schema to support grouping by department.
+3fd41a1165558dea8498eefdee5bd5ad6ebaa105|2026-01-25|refactor: update machine DTO to mark translations as optional and remove a debug console log from the service.
+a7ad55aebbf72bf37a40985b022577fdb8f2c135|2026-01-25|chore
+8055efad2cb0cf142e4ba977bbc886bf2d6d1027|2026-01-25|chore: Adjust unavailability update response to include `affectedDays` and refine logging levels.
+ef42d0990e9d1753c0ef379e909ae03674e46cf6|2026-01-25|chore
+851408c5fe1102c5cc67ba0a5fcd7694740bdf6f|2026-01-25|refactor: Rename appointment rule methods to `findInstructions` and `upsertInstructions`, enhance error handling in the service, and update DTO property decorators.
+1ac79ecbfb60e4213d59d6b3bf67eb0f36cbbd9f|2026-01-25|refactor: relocate machine group DTOs to a dedicated folder and enhance service error handling with logging.
+f1182cde12eb1c631d94a6692324fcc73f859861|2026-01-25|feat: make proper changes on the service file.
+21c8157bb9d1c32065c64dfcd898dcaf70d20fbb|2026-01-25|feat: make proper changes on the dto and swagger.
+c20c2db5141291d9294548972d4d14552d111d88|2026-01-25|feat: make changes on the entity, introduced a new entity for promo instructions.
+65c0483f6624b93e10366691530bbf565895ae8d|2026-01-24|fix: test cases  of services.
+bd5457d649e25fba2806b1325bc75eae3ccc3a29|2026-01-24|feat: add optional translations field to UpdateMachineDto for updating machine translations.
+685642d12d360cd714253ff64f938d14ac09dfd5|2026-01-24|refactor: wrap create and update machine group operations in TypeORM transactions.
+3aba7c8c40a5937d0a5049937e89ff4fb2cc5a52|2026-01-24|chore: updated types and removed data from create dto and updated the service file.
+bd40721d29500ab65596ba90d9c932abb024c631|2026-01-24|chore: updated the entity removed unique constraints from the migration file
+4bc35139feca6e35a46317dcb4762b3474bfb763|2026-01-24|feat: Add appointment instruction limits, API versioning, and refine error handling for appointment rules.
+bf5099c42fc035dc9848da99773a8eaa54cdc245|2026-01-24|feat: Return early from unavailability update if no days are provided. added logs.
+02917e9adb07dc345dc4f82f40b4f15a02101247|2026-01-24|fix: typo
+dc463860199b438e637b95b10c3441aa523d481f|2026-01-24|feat: Introduce configurable appointment instruction limits with validation, make appointment rule priority optional, and refine unavailability update logic.
+b4c635c5fae5f469937f8a02f7f132b2d28350a4|2026-01-24|test: update mock auth service method from `checkPermission` to `checkWritePermission`
+24569c3a19700a0e9247667a4f1b34ef344b7406|2026-01-22|feat: added appointment rules module. added routes and service files, implemented proper permission.
+c91373e0f6ef214308cf80fe23308f7ac93052f7|2026-01-22|chore: rename function to check permission.
+f35b2b29f091e58cb9d3f199e7cfb2a996e79bbd|2026-01-22|feat: make changes on the dto and the swagger documentations.
+9103b7df22d1d4cb07b56997d516540778f8996d|2026-01-22|feat: made changes on entity and added migrations.
+8cab3f6174e70bdf38cc554e8f6066d2d2d2e96f|2026-01-21|feat: introduced migration to move old data to new translation table.
+efa5c9336c398dcebbcb60601ea0d126009effc7|2026-01-21|chore
+065686b5ae81382c11bf86b657d65364da1296ba|2026-01-21|refactor: Move role-based access checks outside try/catch blocks in banner service and make banner translation title mandatory.
+a98636e8a09c1a014d14485d553a74034ce3279f|2026-01-21|wip: unnecessary migrations.
+4be81a67b859e71e3174479182f9c233f2b7d257|2026-01-21|feat: make proper changes on the machine group service.
+78521dd0fdfc736824759e2493d38015e38c1fa9|2026-01-21|feat: make changes to the service file for machine, added proper transection based create and update.
+900ca6fbfe5f1713e8129335e9f37e0b3315d927|2026-01-21|feat: updated the dto's and swagger documentations.
+786ab51ffbf505dc5f44d3d4e6b06699ea2b9b75|2026-01-21|feat: added entities types and migrations for entity changes.
+6a8ee9c1dec86c5a6e38ea14c0bd05963e8acdc1|2026-01-19|feat: migrate old data to translation table.
+54b50b93cdf66bcfc80c8c1b7da41a7f63e7244c|2026-01-19|feat: only super admin can do the CUD operations
+b1d30edafc4625770ed017d953f42e52f63088e8|2026-01-18|feat: Add multi-language support for banners with transactional create/update operations.
+f0c8f1e57320b8832ea5155dde38a8499ccd8b3e|2026-01-18|feat: updated the DTO with the translations
+107c1ceb92e3fd6892a0f08cb360894aef71cf91|2026-01-18|feat: added entities and migrations for banner translation
+a2d54420d6fde7901dec6bff0f9c65ab6aab95dd|2026-01-18|chore
+232687df1d4fd33d84a33909e317c498b3563933|2026-01-13|feat: made proper changes to the service file for language support
+921dbff71266581096fe027319cbe808213456fb|2026-01-13|feat: updated DTO's and swagger documentations.
+4e1170c18f2eec66930ab8d3aa4b2411cc5b6e42|2026-01-13|feat: added migration to move old data to english translation table
+68d6742d60079c0972cd84da5e710c120a6eec02|2026-01-13|feat: migration for the translation table.
+52dbbc833e9c22153cea5a9fca89fc5de4618c37|2026-01-13|feat: introduced the proper entities.
+fe2f82b839df3939665ccc3710c117f474ea6bc4|2026-01-13|fix: handled if name is not provided when update. and other errors if department not found.
+6691552a14fafff5b465e58cf6660e7235817ddd|2026-01-12|wip: unnecessary source log
+e97e349755f51c11b91568b36a941fba2f784c7f|2026-01-12|chore
+ea9d066323391f974b5efa0eca20a4c631214d11|2026-01-11|feat: added proper changes on the service file for CRUD operations.
+e6cd54ec89870eb0f229a34f922b60e154a562ba|2026-01-11|feat: write migration to move older data to transection table.
+4612978fa2df3143bcd2b87477d1106ad25d9507|2026-01-11|chore: updated the dto
+cdc066f7da6e79ad0a48af9359a99a862fa54056|2026-01-11|feat: added proper dto for department translation
+5374b61529ff3c142e58c3c38e1f621ea3431144|2026-01-11|feat: added migrations for department
+2bec918b6eccdeea4e7582706213aedd63713591|2026-01-11|feat: added proper translation entity for department.
+f6f9879fc415f42503947f092147e357308fd6f1|2026-01-08|refactor: improve user event handling with logging and early exit.
+f99f7f8db904858c8beca081240a3eb48722cc13|2026-01-07|chore: Add error handling to user event processing.
+c5d3f1e7c19e4b10aa35541f3dabfecfc48a42a3|2026-01-06|feat: Introduce logging to platform checking logic and middleware for enhanced observability.
+58c3d583fadf3a3469c8383e10f02674cff5640d|2026-01-06|chore: admin regex checker on the top
+55b767a978e1370d4ea497a3839ecf48f83161ef|2026-01-05|chore
+a3595cc0f3bf27b31b7ece13f165953e12070b5f|2026-01-05|feat: Implement user event handling for `COMPLETED_MIN_BOOKINGS`, updating user onboarding steps via message broker integration.
+91a8b389a2aacae5b788fa862fe08d59dbb2af43|2026-01-05|feat: Add `completedMinBookings` to onboarding steps and deduplicate nurses in service booking.
+c5a9958d2f47f5027f08462047816325080ae49b|2026-01-04|feat: Enforce unique translations per language, require translation arrays, and enhance error handling for hospital operations.
+2da062cdfa9291564c5f3c853fb1f32d2b66d014|2026-01-04|wip: console log
+82b73313cc699a025f44c71005a74474cfaccf2d|2026-01-04|feat: Implement V2 endpoints for top-rated and nearby hospitals, enhance V2 hospital filtering with localization, and update owner password validation.
+11e0ceb6835f850565fc7f10c5a3e59fdb27e64d|2026-01-04|feat: refine client platform detection by restricting valid header values, prioritizing origin, and updating API detection for dev environments.
+f99117e3b70436d8f9a66d451f979b257715ffc5|2026-01-04|feat: prevent doctors and nurses from logging in.
+06b3cef987573e84820541821384793e45107c79|2026-01-03|wip: console log
+abb22d793b1e7acf4711c93bbc0056ab5279af57|2026-01-03|feat: enhance API platform detection in middleware and correct `platform-checker` filename typo
+863cda7f3e209f302790cef9af71789d5c9acf01|2026-01-03|test: update platform detection expectations from generic mobile to specific Android and iOS
+62e874dce801d9e24f186ee65adbfeec1d248cd6|2026-01-03|fix: test case.
+1acbecb772a1ef8302a9e4e767bb6eda7f86243f|2026-01-03|feat: Differentiate between Android and iOS platforms by replacing the generic mobile platform enum and detection logic.
+103758f6f98c4d7e752251e931a8b52d385f58a1|2026-01-03|refactor: add type annotation to ValidateIf decorator callback parameter
+6668510f043d19bf477b757443c36bbc5cd31f97|2026-01-03|refactor: Remove owner property and its import from HospitalResponseDto.
+3eb1955dd2284a31263f4c8c388e2545575c359c|2026-01-03|chore: test case added for password validation.
+30cb2bd89d5ea8da87966c56d3760bf9a1dc90b7|2026-01-03|feat: require platform parameter for OTP sending and user login operations.
+72794ecb6dc75b1daeb56a8ad6f1a8f99bd76e0c|2026-01-03|feat: migrate existing hospital name, address, and bio to the hospital_translations table for English
+6a70c5c6c8e6620a08af9448255af562c7e57b6e|2026-01-03|feat: Introduce Hospital V2 API with multi-language support for hospital and owner data.
+69cdb33c678c7bc7c7885c196b7f0eead182c55c|2025-12-31|feat: Enhance PostgreSQL unique constraint error handling with detailed messages and add comprehensive unit tests.
+246b020d4958f073e2781902327f1a4180b928f0|2025-12-31|feat: Strengthen platform validation by requiring platform, handling unknown types, and adding tests for platform middleware and checker.
+6fe0df6b9ed7e0417e86f646e7f0b336847d0edb|2025-12-31|feat: Add `MaxLength(128)` to `IsStrongPassword` decorator and change `LoginDto` password validation from `IsStrongPassword` to `IsString`.
+884e0485b7acd8c238b0f00f5c19c59c7ed947df|2025-12-30|feat: Introduce exception filter to handle PostgreSQL unique constraint violations and apply it in staff service.
+20041641f6a6e4b7ee329ee6246e0483716b524a|2025-12-30|fix: logic
+d2159afa218140c05a482129863fa3e58383ed6b|2025-12-30|chore: make a reusable function for plarform checker.
+357e3582554450a9db7b2830bd29e8b3439c998f|2025-12-29|chore: replace all password inputs on dto with the current StrongPasswrod decorator.
+e45543d15e8aa056c187d836bbea74961ca6407b|2025-12-29|feat: created a reusable password validator decorator with proper validations.
+2f2e09df749893e6449f77ce0b01188b8124f6be|2025-12-29|chore: added platform check and added proper validation on routes.
+7aa1dafb331de75b03c94725bd07875a066aa0ac|2025-12-28|feat: Add client platform detection middleware and decorator.
+96fe39b7aee1e8c7e50c32a76715c1ad66900819|2025-12-27|chore: added migrations
+d93ab5f754c9b630942acfe8fc4ff1df9905176f|2025-12-27|feat: make doctor and hospital licenses unique
+07ddce948bbe52bcf89e86834995deff83648803|2025-12-27|feat: make address field optional in CreateHospitalDto
+4eecab0092a5ce2483fedd0252e500a2e7b6e341|2025-12-24|feat: add `hasService` and `rotaLastDate` to user onboarding steps based on existing service and availability data
+1c8dbbc81806b825e103b148de5965b873b12209|2025-12-23|refactor: streamline rota last date update logic and document private reEvaluateDoctorService.
+4dcfc58a20ab0a0086c3aa854d99df2bae8b459b|2025-12-23|chore: Remove unnecessary cautionary messages from email templates.
+16ce1180eadc16c1e7aa2d0b2faa0efb8e2ac76c|2025-12-23|refactor: centralize user metadata cache key and TTL management
+d66f9b6563aa920813de68f9725e5e00f93fbdd9|2025-12-23|chore
+8fffe096428241f1b6c643190b5ddb440e6ac8c4|2025-12-22|refactor: Replace `rotaCreated` and `serviceCreated` onboarding flags with `hasService` and implement its dynamic management.
+0440933b007f44c802a496b093af05ef9d47d8c4|2025-12-22|feat: Add `rotaLastDate` to user onboarding steps and update it when a rota is created.
+4bb3eb7bcf17c163b8ea895a37f61207a0482b77|2025-12-22|ci: remove auto version bump workflow
+b69c55ac7ecd358f35422835b586b2959b351d6a|2025-12-21|feat: Add Arabic name, address, and city fields to hospital and user entities with corresponding DTOs and migration.
+174f6c22b2b6c5042a050367f39f9e81d0db243e|2025-12-21|chore: Update branding from 'Yalla Systems' to 'Yalla' across email templates and mailer service.
+d15dd10be22a05b77cdafdd1871635d9020e6608|2025-12-21|feat: Add a common footer to all email templates and dynamically include OTP in email subjects.
+632577850152578828cca8d88e6537704702abcd|2025-12-18|chore
+d60a223a37308cfa7d04f17e0f63f0c895df6a9a|2025-12-17|feat: add two-factor authentication email template and integrate it into OTP service
+0e2d017084b81376d9261dd6ce799f61c4dbd4fe|2025-12-13|chore
+a68e1d47483a16e797fe3b2759ea657a71948524|2025-12-13|chore: replaced shortBio with bio.
+fad09bb5278a5784fa93c3a2e202988eec381a4c|2025-12-13|feat: restrict department update and delete operations to Super Admins
+86d8eab1e5764c8b872e0ce4fb4a202c85e6e789|2025-12-13|feat: Add bio field to Doctor and Hospital entities, make Hospital address nullable, and update related DTOs and service logic.
+00343b323c706a281039bd549647d3d88214cb66|2025-12-09|feat: add TZ environment variable to docker-compose configurations
+3e1b62f4e32b4003266e26e1a0ad5d13e7805335|2025-12-07|chore: added comment on delete user
+d534ee902b61b85adba8956f53bb33561044defb|2025-12-07|chore: update package-lock.json with audit fix
+2ad5d432b8cf2be67fc5e1d13e70270cf1cefb1d|2025-12-07|chore
+7fecd5772bcbd69648d066cdf6971f1ffdcd7fda|2025-12-04|feat: prevent privileged users from deleting their accounts by adding a role check in the delete user method.
+7b32d92f614a089d2ce2b0d3339ffd05512f26a8|2025-12-04|feat: disallow OWNER role registration
+77e3f37a382d14a59446ae1ff8be973d1d0c8375|2025-12-03|fix: Improve error logging for user deletion failures by including the error object.
+a47184bcae9f6d0061c937df7244ecf0d2c0c95c|2025-12-03|feat: prevent super admin role from being registered.
+e9bef6260b14f7fa7906fc47d62bba9d7c2230b3|2025-12-02|wip: version bump test on PR.
+d64803d65380ca18628a4eb92621249e3721a82f|2025-12-02|bump to safe version
+f4e8c9307c13d59ede159e4b44fb6df343e8bebf|2025-12-02|change version
+d56575424034cfb78b88ecd32b2654bde7a1b620|2025-12-02|test: if version bump works.
+98fc6caf0e0c44b86d57ca49b810c2d98898ac91|2025-12-02|feat: Enhance auto-version-bump workflow by using a new token, specifying checkout ref, and pushing to the current branch.
+6506120556b2b903fbde73b5e949d2c43798067f|2025-12-01|fix: Change rota setup sorting order from descending to ascending by start date.
+787b0ffb5f943a5545d8f732a491dbebb4478ee2|2025-12-01|refactor: explicitly set Redis TTL for rate limit records, temporarily disable OTP record deletion, and ignore Dockerfile.dev.
+4473240d884c7421bf3b69724adb6f5299355931|2025-11-29|refactor: rename SelectionBase enum to ServiceSelectionBase for clarity.
+db35eb1437ffedef6085eabd4a3d0e2385f1818b|2025-11-29|feat: Enhance service association logic by correctly setting and persisting `selectionBase` for nurse services and providing more specific error messages.
+595a17b02bf00de09265e909938dfb5b7237ebe3|2025-11-29|fix: conflictPath fix
+329f74a2f550d1bffedacb11eb63d2d4f1a3c194|2025-11-27|refactor: clarify parameter descriptions and comments for staff and machine association logic
+01cb273409664ce894ecd73ec01746eab2d2ec70|2025-11-27|docs: Add comments explaining machine and nurse selection validation logic.
+62dbe48af9bcac0b5e42924abe448118f9ade73c|2025-11-27|test: add ServicesService unit tests for `createService` selection base logic and configure Jest module paths.
+9201bf1fadb0135344e62e95c0cfec1a61cf5e56|2025-11-27|fix: restrict `selectionBase` assignment and updates to `Nurse` service type only
+49121c460ce0de7a332eadb877aaf95a49278bf3|2025-11-27|wip: console.log
+18c0d313fa9019c028937cdd7df33a8a60cefb87|2025-11-27|refactor: update user ID selection to nurse ID, add staff ID validation, and clarify machine not found error message.
+8d3ce9f023bd7eda8524c81789d5a657bffb335c|2025-11-26|feat: Add `selectionBase` enum column to the `service` table.
+c784b454ec56d06aba9396f71a2c21dc6a7e5e52|2025-11-25|feat: Implement service selection base for services and add nurse inclusion to machine listings.
+fb73a447226642fee993828ae8eeab7370019e31|2025-11-23|refactor(tests): consolidate availability overwrite test files
+b4e5857ea2fbfd35bf751e29ac2dc1f6817a5895|2025-11-23|feat(availability): add time range comparison for overwrite detection
+795173dbb70c57cf786249adf67206e744ab8530|2025-11-23|refactor(unavailability): consolidate room and machine rota services
+46375daae77acc002797d807e77ff0bcb223cd54|2025-11-22|refactor(openfga): improve type safety and error handling in setup script
+204099d90cf630f573ab33db26ad22f64f9241e6|2025-11-19|feat(machine-rota): add machine rota support with unavailability tracking
+e13b4715789ac4539b84f3024bd47c8177d5cbd8|2025-11-19|fix(room-rota): handle single week case in time frame merging
+c3c3bc1f8f530e929eebe1dd8e3e88bc1360e08a|2025-11-19|refactor: rename 'effectedDays' to 'affectedDays' and fix date comparison
+c5428c421e98c4d792bb1818f8c205b78b8761a5|2025-11-18|refactor: improve date validation and remove debug logs
+34294730d802b74f66cd7c2a8fc32c304a38534a|2025-11-18|refactor(unavailability-schedule): replace custom date utils with date-fns and improve week handling
+a6b1a60851ef1b18b747dc28d1ec196af24b0431|2025-11-18|refactor(schedule): simplify mergeStartWeek and mergeEndWeek logic
+170217adc0f5af2f89121ce1a7328966cbfc0ca4|2025-11-18|refactor(unavailability): remove delete functionality and consolidate services
+03aec7417fc049b79af3b570b718bd00811784b4|2025-11-18|refactor(unavailability): restructure room rota DTOs and service logic
+80555ba889ecd2ac01cacf52a38717e306eccac7|2025-11-18|feat(utils): add weekly schedule merging and splitting utilities
+0063b4c5b85a889b0c4bb700e6e91810ecd970d0|2025-11-16|refactor(entities): make roomId nullable and update relation in RotaSetup
+be852b9f62859c63693d95cb3fb1b452a5d566bc|2025-11-16|refactor(docker): simplify api service command in docker-compose.dev.yml
+6aeef7079ff27dde48c18da0f53247bf0b91f088|2025-11-16|feat(migrations): add machine rota schedule migration
+291bb6aac393a48f23cc36c3f14685f7e972ea35|2025-11-16|chore: bump version to 0.3.13
+b2a6a30d0156751ab9811c03c56d507d21ddabab|2025-11-16|docs: add database migrations section to README
+36c2bfe2c82daaa3193c7b401d02e3ddbdacf6be|2025-11-15|feat(db): add initial database schema and migration setup
+6adba9d9c52e60c23e1b561c855a8935a2f8e13d|2025-11-13|refactor(service): simplify room detachment logic and update comments
+6d05c0aa84d99bb80d11dae4e0e39c3aaeb74463|2025-11-12|fix(entities): correct type and relationship in Room and ServiceRoom
+9ec0014a188922fd13fbec45a7a5c3ec3ae707b2|2025-11-12|feat(entities): add new entity classes to exports
+98faae89dcde4e25d1f3d00d956da6fdd19d7d24|2025-11-12|fix(services): add doctor service type check for room validation
+ea5431c111727a83fb0ae40a46638aac81efa1a7|2025-11-12|fix(hospital): correct decorator name from IsGoogleMapsShortUrl to IsGoogleMapLink
+374bf18ae208be353e17c1d7eaa0c2b0cc5540f4|2025-11-12|feat(decorators): improve google map link validation
+bb5e29b1f3fb2acd66bd00c2e41bf09a21ddc887|2025-11-12|fix(unavailability-schedule): prevent pushing undefined timeRangesOverride
+02a34bea886bd9583c6d917d5a49ff7b4c57532b|2025-11-12|chore
+01217e5feb5f8077b8fde2c8d08a0de521a84370|2025-11-12|refactor(availability): rename UserAvailability to Availability and update all references
+2a4d266a089bcb79098deb4eec68ac71f109e8fd|2025-11-12|fix(rota): add undefined check for timeRangesForDay
+c2915a2139a12ac2c8e90939adcdc2aaa5c06c6a|2025-11-11|feat(service): add room assignment functionality to services
+10bc83a149f0f361d791d25c63238ae5fa5887b0|2025-11-11|feat(entities): add ServiceRoom entity and relationships
+af85ed34070b04ef240847c674d95afc02a3e296|2025-11-11|refactor(entities): rename RoomRotaSetup to RotaSetup for consistency
+647a173413e37ce6e4c11c0ef4bb12004790733e|2025-11-11|chore
+e17214c9450f8bc129f8a3069e6d361855bc1d96|2025-11-11|feat(hospital): add google map link field with validation
+d3a19817fdaaf11cf71a69a10452546ad0807354|2025-11-10|refactor(entities): remove unique index constraint from roomId
+656e54b72cfa14a0736596d9edad1a4e133713cf|2025-11-10|fix: make copyToWeeks nullable in RoomRotaSetup
+960a6549ff6ad91e751ce2e16f3abe2b41c92d14|2025-11-10|feat(room-rota): add copyToWeeks and note fields to room rota
+c99ce6ba954b05fa4c0033f6b65b0e6b3d609343|2025-11-10|feat(unavailability): add room rota setup and management endpoints
+5d4496ce7b262c36f73a53711c32622f8a238ff1|2025-11-10|feat(unavailability): add get endpoint and simplify upsert logic
+24a957158ed9de094daad0e8218405b131e4ca00|2025-11-08|chore: bump version to 0.2.10
+879452c45b6e51bc953dbedba33fcd7f27606def|2025-11-08|refactor(rota): remove redundant schedule creation check
+0bc77f9d5ddae72be6d05cc972b913433159b7f0|2025-11-06|feat(hospital): add optional license field to hospital entity and dto
+d55e451deaba2c64e2c9bc8c91409dd172932c3c|2025-11-06|fix(department): handle redis cache errors gracefully
+ca089d1989d16edd0785e51d487c4c0a00a69bd1|2025-11-06|feat(staff): add license field to doctor data in staff service
+9e62f4a38839c6c1bf407866462634dc7bf95b32|2025-11-06|feat(staff): add license field to doctor staff profile
+54ea234f64fb21055a1ae848a3de1bb564a8d655|2025-11-06|chore: bump version to 0.2.9
+9110cdd5dcfba41452c19ca9aa3f6a53883cb746|2025-11-06|chore: bump version to 0.1.9
+07c9d2d68fb60eaf1a423c5559b9656bbe9439a3|2025-11-06|fix(cache): reduce ttl and invalidate cache on service deletion
+a7d9565bc78bf6e826bcf1f53c48da35393b836a|2025-11-05|feat(department): add cached endpoint for departments by hospital service
+eee282d4169396057f077e25a358d3d73c2b4ed5|2025-11-05|refactor(api): update route paths to include 'room' segment for clarity
+ac2a8df0b6f62c746039a487be07905437073994|2025-11-05|feat(rota): add logging for schedule creation and overwrites
+3887a707d20d4dfbfb0d21af59363b98edf88080|2025-11-04|feat(unavailability): add support for recurring schedules and simplify date handling
+543a0510fb2f72ac7bfffb432ee36c0032d7997f|2025-11-04|feat(unavailability): add delete endpoint and fix hospitalId typo
+728a665ade036262539b526a385d832db773cd6d|2025-11-03|refactor(events): rename room unavailability event enum values
+ae30ef9379d53b75cbebad6663608cdad0178b0b|2025-11-03|feat(unavailability): add room availability support and integrate rota module
+4ef547707ed808a98e49bf5b34fbdeaae54346df|2025-11-03|feat(unavailability): add delete functionality and improve validation
+78d595544095851fc7ebf66bd296bf575f686caf|2025-11-03|fix: build
+f2325ac08b5947e5aaafe97936331b2bd693b171|2025-11-03|chore: bump version to 0.1.9
+31a94295f2d61bd4a4ac2c7cf139cde6f6ef5497|2025-11-03|feat(unavailability): add unavailability module with upsert functionality
+b9ff8c374230f2332b206018b1ed6d962452d3b4|2025-11-03|feat(unavailability): add DTOs for room unavailability queries and upsert operations
+ad9253849fa52892be8dd1975647c235c679d9cf|2025-11-03|feat(availability): add support for room unavailability management
+b84db9c930379bfe640b51a42a3ab10fdae32391|2025-11-03|feat(types): add new unavailability types and events
+8222308e91c8d45e7de433fe160f41f82e648a2b|2025-11-03|feat(entities): add room availability relation to UserAvailability
+a7aa0c8be9694f152fc7c621bb90a2f3c5deac05|2025-10-30|feat(authorization): add FgaAuthorizationService to handle hospital edit permissions
+8eab4519fdb8fa4815b8f8decb0b0a87a5049f98|2025-10-30|chore
+e0bac0a95231da8c180a5cdf6b11571d58bd18fb|2025-10-30|chore: bump version from 0.1.5 to 0.1.7
+439be826e9146dd0cb89f89308e43ad4f2127c0c|2025-10-30|feat(department): add Hospital entity to department module and service
+12c0b642f37e6477f47659484e800dfa356d682e|2025-10-30|feat(department): add hospitalId field and FGA authorization
+2ad40b2e5061f3aa3d7b7c1b5c71b521a57257bf|2025-10-30|feat(authorization): add FgaAuthorizationService to handle hospital edit permissions
+b8e8d2b0d091333871e5c212b902cb090ea1b897|2025-10-30|feat(entities): add hospital-department relationship
+9bdc5feb9811394332c3399fb6ada6ca32762bcb|2025-10-29|test: remove redundant parameter in getTtlUntil6AM test
+bfe0bfdf0f08d79ea397bc4a549a775bdf627982|2025-10-29|chore: bump version to 0.1.6
+e7bcdba52f76c50b3ee68b33f587e94d46ecaf25|2025-10-28|chore: bump version to 0.1.6
+c6857bb6228564675e6d9d6e4d50dd60ea5a1847|2025-10-28|feat(auth): enhance token generation with TTL management
+8a89493773d14991c126538c47b5c574d4ba2445|2025-10-27|chore: bump version to 0.1.2
+54d120f3e88b97a4bfb552413065179500b5f9ae|2025-10-27|style(auth): disable eslint rules for twilio verification code
+9350352cb227060eb43c61556544dacede89889f|2025-10-27|feat(otp): add email validation for password reset OTP
+87437d1c93df8b47fc1ce090894f2efe2fbcfe03|2025-10-26|chore
+a07136e534e3bdd5248e6afa3203ac97bf4e2a0d|2025-10-26|chore: bump version to 0.0.2
+29035f1b7c666973456fb1b259abf79ea585302a|2025-10-26|refactor: standardize docker-compose port quoting and remove TZ
+95195a0ae5f4710578d6ba7f3d0c722e24621906|2025-10-26|feat(rota): add returnMyData flag to weekly summary endpoint
+75554bad57a7799f793dc3a3e14752ab66802b3e|2025-10-25|chore(docker): add TZ environment variable for openfga service
+4a6bc0b6b21e91b98c3390e65f153fba1287e10b|2025-10-25|refactor(auth): rename 2fa-roles to privileged-roles and update references
+c883c9c592b32794c21005a9099aa4b5515f0fbc|2025-10-25|feat(auth): implement privileged user check for refresh token expiry
+5781b96c4a3cc6a1fca23afa6e0268cdde95a711|2025-10-25|feat(utils): add function to calculate TTL until 6 AM
+9829752d774016c9a4095088e9adee64d4255632|2025-10-25|feat(machine-group): add brand field to machine group type and service
+3161ecf1673b8b7e14b01af705813215774b7b67|2025-10-24|feat(validators): add support for heic/heif image sequences
+f7637c2989d71eaa3ce3c10b69b0c298a4ac0ca5|2025-10-24|refactor(config): remove acceptableFileTypes from aws s3 config
+4780374076326275cd37c04b921525eb2983e03f|2025-10-23|test(config): expand acceptable file types for s3 in config test
+cbef161475b101f541d7b187b967766e46b0701b|2025-10-23|feat(dms): support more image types in file upload
+4ca3eb59ffeeb10220207b5b1e5b21144f50af04|2025-10-22|feat(machine-group): add brand field to machine group creation and update
+bfd8dc8c765c63b030eed04e5ebef9b892d0960f|2025-10-22|refactor(machine-group): make brand field optional in create dto
+0191e7b6833725102470a5b066635cf759e28eb2|2025-10-22|feat(machine-group): add brand field to machine group entity and dto
+7d3be8adb573ae2dccaa0601432b9c1ff825a3c7|2025-10-22|fix(verification): add cache cleanup after credential updates
+94de8b7b846a7d9f5b5e814cee9e125d97d15137|2025-10-21|feat(verification): add event publishing for credential updates
+049a214a022eb35a405f8424361750678320a49b|2025-10-21|feat(staff): include departmentId in staff service response
+b309d93e3570885e247971f2251bd0079a3412d4|2025-10-19|feat(auth): add masked identifier message to OTP response
+2d41adf76a03b64513c681f7df788b0cb0878092|2025-10-19|fix: test case
+942f7738ed841b32361b4ab9e18c4328ed0fe71a|2025-10-19|feat(auth): implement 2FA for privileged roles
+e517c2b517442f80e8c9bd04520092766a4a082f|2025-10-19|fix: avatar update
+777f6d23f3286244eb02e5f331de7d42385480c8|2025-10-18|fix: test cases
+fbff5a6f9efd30fdbb974bbd54de9322157b819a|2025-10-18|feat(dms): add staff avatar upload support and webp format
+5283a208670797daebdf33934aa653fb7ac9360e|2025-10-18|fix(dms): correct query parameter in S3 file URL from versionId to version
+2f821dd80f01245cbca7da5576709c8b6a2771f2|2025-10-18|fix(dms): add versionId query param to s3 file url to prevent caching
+e233034fc38ee2a14df983c456ee9d821705c1b7|2025-10-18|refactor(hospital): remove Service from TypeOrmModule imports
+eb40021a5352e8fafbdc436d76cdf160cf266809|2025-10-18|feat(hospital): add department filter to top-rated hospitals API
+efd63e5a5060fa42804c08179e6c3f03a84fadec|2025-10-18|feat(doctor): add user sex to doctor profile fields refactor(services): simplify onboarding step update logic
+dc93c357eb26aaf3389d6a95aa278bfd7cedb3c4|2025-10-15|feat(service): add service creation onboarding step for doctors
+94df73af3b27dab887892e88618d419d17c79921|2025-10-15|feat(machine): add returnRoomInfo option to machine query
+1cf5daf625be55e17962ca9807b5ff2120553f52|2025-10-13|refactor(services-booking): remove skipUpdateIfNoValuesChanged option and add UserAvailability to TypeOrmModule
+46eabf4793fba62dc1d3acd9053062e80b5a9e8c|2025-10-13|feat(booking): ensure user availabilities exist for service dates
+879ddec87e7a43705a83a44cb9a519cc51ec2a36|2025-10-12|fix: correct event type for availability restored
+95886c8e7f5cc3dda4235677067282200a3d4345|2025-10-12|fix(hospital): skip permission check for super admin users
+2082983433a09c838b9ca40f34ed53300d7292ea|2025-10-12|chore
+6680990f3957f813cabc6e0fe29d201edbc8f480|2025-10-12|feat(unavailability): add availability restoration when deleting unavailability
+973e552658225ef52ce96826b9eca7aa0f3cbd63|2025-10-12|feat(authorization): add role-based permission check for unavailability deletion
+547c01c2c305943817ce92e554c49bfd1feb27c7|2025-10-11|fix(rota): add role-based permission check for unavailability
+f54fbe2adca5aff8917c9de61418ef1659637d2a|2025-10-11|fix: return empty object when staffIds is empty in availability summary
+5636bc077fe2052af83d2b87db588682d7bf3ea3|2025-10-10|refactor(availability): extract common availability operations to utility module
+bf4fdf021f2616684a2b91dbef7f01acfc362082|2025-10-10|feat(rota): add event publishing for overwritten availability
+663c6ff5edad3aad3e7be640598d777f8e562b60|2025-10-09|feat(rota): add deep comparison utility for time frames
+6016815394ffd7a326aa5df88adaf0be2b25cc23|2025-10-09|feat(rota): add event publishing for overwritten availability schedules
+ba21172485f74f98218c5895c813d5de0b10b6c9|2025-10-09|fix(services): add invalidateMetadata flag when IDs are present
+515c594e2f43ddff853b5225c9ff307611d25220|2025-10-08|feat(service): add filtering by doctorId and nurseId to service stats
+2399a59f6a3564c42658caddeb83c10a349028c2|2025-10-08|fix(doctor): modify query to filter by user department and include department data
+af4d55732354963ab9791efa35d51c231b2505a7|2025-10-08|refactor(services): extract machine group selection logic into separate method
+2e5e15bde20716d303e762af6a4a902256a9a29d|2025-10-08|feat(services): add includeMachineGroup flag to service queries
+00147900a8a25aa88644deb0ceac181df11dd496|2025-10-07|feat(message-broker): integrate message broker module across services
+0faae7a8201e69f9c14b2954f9eba4d99f3ed677|2025-10-06|fix: add error handling for event publishing in machine and hospital services
+5aff55b7544d4dc959741d9629875077798e6f39|2025-10-06|feat(events): add event enums and publish events for entity changes
+e5f7f3926a295d353d824bd7160cad95b1f12617|2025-10-06|feat(hospital): add event publishing for hospital updates and deletions
+0d0db06f345a046a6a3c1b9168a94cb18391be78|2025-10-04|fix(services): check for undefined values in service update condition
+8bd6005a4d807e34b3e663843ea03fe9e512269c|2025-10-04|fix(services): ensure service ID uniqueness when updating service
+442e31e2dc6aa38d353c39f1916d272c67f32884|2025-10-04|fix(service-create.dto): change description validation from min length to string type
+7cee3025448382be370f29eb42d836f3dd9ef9e5|2025-09-30|refactor(staff): remove unused DTO files for unavailability and operating time frames
+b95dc9ba0f9b02a1bc52990277f5d9459da95b9f|2025-09-30|refactor(staff): remove operating time frames and unavailable days functionality
+52c148d2b0f236410e2a2e9bfc63dcb67f078978|2025-09-30|refactor(patient): move ApiProperty decorator above optional email field
+98009bb9e2f0785bd1dbf79f4f9c2a3c4e79b370|2025-09-29|feat(services): handle duplicate serviceIds by adding roman numeral suffix
+a014f609d0dce929172778d7c665ffa3855bb497|2025-09-29|fix(service.types): correct nurse service ID from MAC to NURS
+c9c33af5ef3dfbd2435502b2c9e6cdccb9e41304|2025-09-28|feat(service): add ServiceIdType enum and use it for service ID generation
+2f1422fee687ced7d71e0673e356b65e21fb4860|2025-09-28|refactor(services): shorten staff type abbreviations and simplify nurse assignment
+d85cf19c780f5f435175b06b247345c5a1b809be|2025-09-28|fix(services): handle empty lastName in service ID generation
+cffa5de1bed0b8d39b5fd7dffa904af13b8b55e6|2025-09-28|feat(service): make serviceId optional and add auto-generation
+b84bbeab3806758d139805e831afcebc22adea6f|2025-09-28|fix(dto): make service field optional in CreateMachineDto (#153)
+868686676f3e01305c84f870c2fd3854427269d8|2025-09-28|fix(dto): make service field optional in CreateMachineDto
+81153b23db86bd772552bfb6067052c707a1e562|2025-09-28|refactor(machine-group): replace query params with dto for machine group filtering
+7013ae2df45b4fa7f4f04fac9664ba61d59dbdd9|2025-09-27|feat(auth): add extended identifier check endpoint
+8a82196e0de3fdb05f6f3452763e1ca7d398abeb|2025-09-26|fix(machine-group): handle ungrouped items case and improve error message
+8e17210d0bdde08560c91a596ac9e6b01154cc53|2025-09-26|refactor(services): improve query builder logic and fix filtering issues
+69f5cc34a92ca4e780ec1e1f236321a1bf060277|2025-09-25|refactor(machine-group): replace inline type with MachineGroupByDepartment
+ebbc979e7cce37cd7a6a66bf26f8ddf3a0bae9cf|2025-09-24|feat(machine-group): add department grouping to machine groups endpoint
+404f6c21133c200ebe9c132356c857ff66dd2dc4|2025-09-23|fix(getDateRange): use parseISO and add date validation
+d746ab7d9213b9d2cd35aab9d120e8d741831812|2025-09-23|feat(availability): add date range query support and update availability filter
+d3da31986450eb99df9a02e1528cd656ef270865|2025-09-23|feat(availability): add startDate and endDate filters to availability query
+142b3e0847420410cbb9a5ecbfc441377f482500|2025-09-22|feat: add MAINTENANCE status to MachineStatus enum
+c904634e2097049a14b5d707d21798915a0ed7f3|2025-09-21|chore
+3ee0cd8cc41d66a72f408014bd284bb14938cea3|2025-09-21|feat(machine): add machine group support for machines and services
+1f11d4a238fc9ed6eb61934c1e8bbdbb8445beee|2025-09-21|chore: added department on profile get
+f3e68138d45ee86b27b03b5fbe0b2d90b5633330|2025-09-21|feat(profile): include department relation in user retrieval
+8666c8e3c6f18412cd07135abbe572a12008f0eb|2025-09-21|fix(profile): include machines relation in user profile query
+07a28690fa0a1360bf9169bcf7e5c678287b2958|2025-09-20|fix(machine-group): make departmentId required and remove unique constraint from name
+2e242295a24e6afb50ac671ccc9105009be2369a|2025-09-20|refactor(machine-group): improve module setup and query conditions
+c0513c7567ae9c84691378d0f90e6d60b7e37058|2025-09-20|feat(machine-group): add machine group module with CRUD operations
+f13bafe26bcc8bb0034c1c72cbb36ae440e5b95f|2025-09-17|refactor(entities): remove unique constraint from serviceId and add composite unique constraint
+d2c37555d8672243e1e8fc33fa449bad55e6ed98|2025-09-17|fix(services): add missing serviceId update in service modification
+f1a321e1c4c6c92acd63444a2440362cacbbd548|2025-09-15|refactor(swagger): rename service stat fields for clarity
+21104b705a1f00055f78f089af14ed1347ee092a|2025-09-15|refactor(services): simplify hospitalId parameter and update swagger docs
+7e0faabef3f05de603e5606f15d5cc7884873cc2|2025-09-15|feat(service): add service statistics endpoint for hospitals
+d7070a9220ef15963ae1dcdc022314f7f02310a5|2025-09-15|refactor(staff): move machine association before user save
+87111f4d90b1bc95099e71ff1b88e7cd35c6019e|2025-09-14|refactor(service): rename serviceStatus to status for consistency
+8710107c9db3bb5c2885b7c1d07b3b2df98723b6|2025-09-14|feat(service): add serviceType filter to services query
+ed63258deb3e327870b0c5f008c1ba8bb69afe06|2025-09-14|fix(staff): improve machine validation error and fix cache invalidation timing
+4c075e39996972113fa6c1ce8b71def0a3117f96|2025-09-14|feat(staff): add machine association to staff members
+714cabbf6373ae6ba081465b70c3c38d337af7f7|2025-09-14|refactor(entities): make serviceId column unique in Service entity
+b6247c339cde60a8e4165195b4b9f370c2172b5a|2025-09-14|chore
+8ccb607426891ac6e4912d4f7ab15470f6d1f87a|2025-09-14|feat(service): add machine association and service type/status fields
+cde6afd967eab39089a78e636df0f6157a7b09b1|2025-09-11|chore
+3c30f33397496f5ad1bb32a494f0fc025d6f79d7|2025-09-10|feat(service): add plan B nurses support for services
+0c390beca3c497d6f21fe0e4f576e3b3c962899c|2025-09-10|chore
+c54382b141d203ea385c5af0f73542b74539b5d2|2025-09-10|feat(onboarding): add onboarding steps tracking for rota creation
+085de70b2a89748fb1b3209cb85fb008958cccf1|2025-09-07|refactor(entities): make machine and room relations nullable
+854e7ff4429cfe9a78efbb5042a9459a1d6eec88|2025-09-07|refactor(machine): make maxDailyCapacity optional and remove nullable hospital relation
+5006e7ca2a420394974843d959ebbfc0133580ff|2025-09-06|chore
+747448c6aa14954b4883f977685c5e439a42d3bf|2025-09-06|feat(machine): add optional returnRoomOnly query to machine endpoint
+b34b194040dd686d76bc2f3526953447e8b3cdf7|2025-09-06|fix: include timeRangesOverride in grouped leaves initialization
+cc1540980539f379c6a4bb2eb64abd80a5beafce|2025-09-06|fix: protection for unnecessary data input
+62f8948b16f0a740ed568eea69a4c084b599725e|2025-09-06|refactor(machine): replace findOne with query builder for better performance
+55f659e061fdb6550b2d62a49c898d885b0eeac4|2025-09-06|refactor(entities): simplify entity relationships and constraints
+7a3813a969cea8819134915889670b7243baa10f|2025-09-06|chore
+3c07d3fbf16ce1d3560e5e04332c132a2404b9a4|2025-09-04|feat(machine): enhance machine entity with room assignments and nurses
+e459ce2e0bf726bc2a96b222de82236f77377cea|2025-09-03|perf(utils): use Set to avoid duplicate days in defaultTimeFrame
+47787ed75234bbf6ec8c982ab9d8880b3d26e24c|2025-09-01|fix: allow confirm otp endpoint with public access
+bb9b6af107159f4d5dcd64eff28708c1cb7c7ac9|2025-09-01|fix(profile): include phoneNumber in user service query fields
+89ac19a9e9d6355feccb3b19403035851c5ee71a|2025-08-31|test(dateUtils): add comprehensive test suite for UTC date handling functions
+34f5fb13a336d53826f2f9b34893ccb6e719d962|2025-08-31|refactor(dateUtils): remove getQatarDayIndex and use native getDay
+264e8e03bb57adcc4e3d5f2b28f130b099db63a6|2025-08-31|fix(rota): correct typo in get-unavailability filename and expand decorator
+048ee6813c6fe748c2e45029cf6b8fb79e8682a6|2025-08-31|refactor(date): centralize date handling with UTC utilities
+adc400a6c0478a52344bf4290738f5d8c1256b6f|2025-08-31|chore
+2992562a6f6fd057a3b3dedb7805be985c17729b|2025-08-31|perf(convertTypesAndGroupLeaveTypes): optimize date span building with day mapping
+882510583d8446b0ff2cb4cae07cb81d07b722f7|2025-08-31|feat(rota): add weekly summary endpoint with grouping and normalization
+c5d15e55470133c664682fcb81c73f641c50ec22|2025-08-30|chore
+b4806275ba8be826c7c2e297a571657cec8d0ea0|2025-08-30|feat(availability): add optional notes field to unavailability entry
+876af3d198a4fc9d24f1fdcac199500510158488|2025-08-30|refactor(rota): rename effectedDays to affectedDays and update decorators
+8c0d06cd76968dc0610d299b076ce271b34f074b|2025-08-30|feat(unavailability): add delete unavailability endpoint
+3cd8a4cebfe4b1ff401d82919e017fff4ca90d1d|2025-08-30|feat(unavailability): standardize time range types and add unavailability endpoints
+6d1b4d5669c2a41c8018d44bbfe5f02b55421fde|2025-08-30|feat(unavailability): implement unavailability feature with dto and services
+7c0f248a1e82ce3f29252a19516a06cd22579538|2025-08-30|fix(validate-timeframe): remove empty array validation and update tests
+e4e2591dcd33b75b8e77c11fae86a55fe872c35a|2025-08-30|refactor(availability): rename AvailableDay to UserAvailability and add unavailability support
+f297c722221d226cd8a857a0d3002708da5dc72f|2025-08-30|chore: rota creation.
+89605c000f4a33665d013ac39d147a4ec47ac3bc|2025-08-30|feat(swagger): add copyToWeeks field to create rota decorator
+7fbf2f712d484a8d683cf0dafa65e3cf838e468e|2025-08-28|feat(rota): enhance rota and availability functionality
+197548b2d5e612150b822aa442965d345e18d8a8|2025-08-28|feat(validation): add ValidateTimeFrames decorator for time range validation
+35c868654bcaf6f548a3910acf4cb633b10dc3c1|2025-08-28|feat(rota): implement availability management and admin endpoints
+4df67e8f0dd50502eddba986444d6e42146efa59|2025-08-27|feat(rota): add rota module with scheduling functionality
+c13f3ce257348963d8f863232cc5c249e192b547|2025-08-27|chore
+ba9a449f5cb30a5233579af4a3d371af84b95c54|2025-08-25|chore: return status of a user profile
+f0cf94a7941c16f5ca45aac98397fd4c59597a91|2025-08-24|chore: make image optional for hospital
+4acbb144943f1e0db4167b310b38ad3ff2c8d505|2025-08-20|feat(auth): replace email check with identifier check supporting phone numbers
+3f78d8e2d99d28b94ad719218f7fe7f9a3a72e0c|2025-08-20|feat(dms): add role-based access control for file uploads
+e45a2e98dae649d75dfee8d8616771879103faaf|2025-08-20|feat(dms): add metadata support for file uploads
+e07ea44ecdf38dca42f1f9f55504e5cea6897d99|2025-08-20|fix(auth): validate email or phone number in OTP confirmation
+050ee44b64fb5d8642f28241959212efb6ddb8b2|2025-08-20|chore
+de4e50fd6ab096b7cf126d2cd33292b67afc0f51|2025-08-20|chore
+267438b198e5492c14c2b19e7a62a371f970f60b|2025-08-20|feat(auth): add OTP confirmation endpoint for password reset
+b7766d23190a9c3fa4bfbb4ef605cbfddfbcf6e3|2025-08-20|fix: test case fail for config
+6b7a8acb2e7fb069ea6cf05dc6aeda42e3873b63|2025-08-18|chore: added department and sex on user metadata.
+dcc226def2e96bcf5207a4f6ce82da834e13cb8d|2025-08-18|feat(profile): add departmentId and sex to user query fields
+308345d7b235e73c96e3a9ba574413a00a577ac8|2025-08-18|feat(staff): add departmentId and specialization fields
+abbbd6828682c0511dc27631e066e2762ff65fd6|2025-08-17|feat(profile): add doctor relation to user metadata
+4f13a6079159a62da1296d25ebc7c403c6441099|2025-08-16|refactor(user): move department relation from doctor to user
+0f4ba614a432e8a96f3ebfac34aa74b241f4ad9b|2025-08-12|refactor(feature-flag): remove id from patch endpoint to use body id
+c6d87ab58adba74d85b3d936efbc1ee57daa1f99|2025-08-12|refactor(feature-flag): add API versioning to feature flag controller
+e444f83055b8f10ce831e1581e2b1159afe26e4a|2025-08-12|chore
+df7a148edfa8d320aae33f3f157af2b9ca5dd17f|2025-08-11|refactor(feature-flag): replace status field with value field
+299da898e0de32d90b6f467cde45bcf756791e47|2025-08-11|feat(feature-flag): add value field to feature flag entity
+9e9572bc24572933de01a23a1297fa2d2ddb3854|2025-08-10|feat(validation): add SanitizedPhoneNumber decorator for phone validation
+162cc825663b7b5ac9429d5ae94fcd40bc639c03|2025-08-10|refactor(feature-flag): improve parent validation and circular dependency check
+0eebfe77fca0c83f833a0a30a4482fe735205560|2025-08-10|feat(feature-flag): split upsert dto into separate create and update dtos
+54bad0c6e39e6e68bbf0c2339a82eb6406fdd60c|2025-08-10|feat(feature-flag): add user authentication to feature flag operations
+0d7730f051be01cb1787fc45397448c1002a8190|2025-08-10|refactor(feature-flag): optimize circular dependency check by updating flags in place
+0a93b040ae9df2bad7d67180acb07ec47117440a|2025-08-10|feat(feature-flag): add circular dependency check and cascade delete
+61d13a1ab2853a014eec22456c6de8ddfa9b7965|2025-08-10|feat(feature-flag): add redis caching for feature flags
+300a2b0fdb2190194687505d9c85086bb61dd89d|2025-08-10|feat(feature-flag): consolidate dto and add swagger documentation
+d641b54a1c5171df47c1a778c1606879ee701452|2025-08-10|feat(feature-flag): add feature flag module with CRUD operations
+6fd535c03a856659d3b8aa7928af4418bd733d5a|2025-08-10|fix(entities): improve entity relationships and make machines optional in Service
+6028a1a1ce34741f5e2c2755ece7789097c3088b|2025-08-09|feat(auth): add phone number transformation utility
+497485d047adca072e213d3de26d4fcefc1b3cb1|2025-08-09|feat(service): add service booking endpoint with related data (#74)
+2e41f81f333a7d22c5679a2e3fc17141ff050efb|2025-08-07|refactor(services-booking): simplify machines join query by removing status filter.
+283cc560563826f763553b0944191a7bb8d79ee7|2025-08-07|refactor: remove mailer module and related services
+5a58ffbe35464139bc1507505978b1f77c1b5ea5|2025-08-06|feat(message-broker): replace mailer with message broker for notifications
+62f31b1b95f47cf2725a694d7a4981c7b309688d|2025-08-06|fix(services): correct staff data selection logic when filtering by doctorId or nurseId
+a40739108d25fa050a270f3771f3704012b7bf7d|2025-08-06|feat(service-booking): add optional doctorId filter to service booking
+0d1bed17e9f2be2b7037bad2491ac06e52f79e55|2025-08-06|refactor(services-booking): improve error handling and logging in service
+33819ab3067747f0a547edecd2a7d4df998c5f34|2025-08-04|refactor(unavailability): move service unavailability to staff module
+03026ae6e5148c24fa8d8bb7b3f0ee1883a44f0c|2025-08-04|fix(services): correct parameter in removeServiceRelationship call
+fad5a8eba8ad62fcc313a2474bcb7660ce7b8ca1|2025-08-04|refactor(auth): add error handling for email existence check
+75784d1a6338e2e4d14e3b4e93660ff8a8e11b19|2025-08-04|docs(auth): update swagger example and add method documentation
+943650dab4cad9cc6c6a2b855e62b99cad68a665|2025-08-04|feat(auth): add email existence check endpoint
+f7600982bfd891beb52ad2cecab24ee27f5eeb85|2025-08-04|refactor(services-booking): filter active machines and add query comments
+f8321223174e8cfbc7530f0b71d855af2b983fb4|2025-08-03|feat(service): add service booking endpoint with related data
+d362976ed35586930dcbf27de380d5c6ac81b61b|2025-08-03|refactor(openfga): simplify authorization model handling by always uploading schema (#73)
+fd164d7c3e9a18533002a154861ecab97998cccf|2025-08-03|refactor(openfga): simplify authorization model handling by always uploading schema
+7f8ca44f86d8bd4e1ad4d543123cb32c75362ff5|2025-08-02|fix(staff): update fga relationship deletion to use role-based mapping
+18f1c8cb0cbccbecc0579dd6a680db7748b61faa|2025-08-02|Add set password functionality for social login users (#60)
+49f33131cb780002c35c4815dc0c4d09b82bb909|2025-08-02|Doctor operations (#51)
+7a71bf2053d8524a78f483e8fcd07746783b3ce2|2025-08-02|Doctor and Nurse availability (#54)
+dc41a4194f6bac44e6837f31dbc7fc5fa18461b3|2025-08-02|Doctor or nurse unavailability (#55)
+a993248073e04356c2614b7a008ebdada4bb1c54|2025-08-02|Service CRUD for nurse and doctor (#58)
+3b0e79356c1d1e44dbd1b97fb0af707b07240070|2025-07-31|refactor(docs): replace custom api-reference with @essex/stoplight-docs
+502513e833e112b42628eed1b57ffda8a753ed68|2025-07-31|refactor: remove debug log and update api reference title
+ccb9d04a7778a31a78110e72489cc8fb5aa5f0f8|2025-07-31|feat(swagger): add api reference endpoint and clean up swagger decorators
+9fb57e1fbef8a4932465eee742ff7f4c9e66488f|2025-07-31|feat(api-docs): add scalar api reference for interactive documentation
+0db104ab087d5a0210ca79dc5953bb7f3400a24f|2025-07-31|fix(department): handle NotFoundException in delete department service
+3be9e4fcbc6e8b2186d27235cc2d1f001c4a1c06|2025-07-31|fix(auth): propagate specific http exceptions in auth services
+199e228901ffadd7d15d9b0b25d1fa179762bfcf|2025-07-31|chore: update @eslint/plugin-kit dependency to v0.3.4
+d04887af9777e16ea62358d5c6c1600d76078fa9|2025-07-31|refactor: remove the social login provider check.
+4d2feceba59498899e7b977d96145a24e3a0da8c|2025-07-30|feat(otp): add set password email template support
+73ee20767d546af86fdf4bf6b00af67604397fca|2025-07-30|chore
+83d77a7cfc08a02d456c12e5eddb83695cf53e37|2025-07-30|refactor(auth): remove IsOptional decorator and reorder set-password endpoint
+abb30449bce77c7f4406d1625b37ed79010d3571|2025-07-30|feat(auth): add set password functionality for social login users
+7e02b734ffe8e7a92faaeb76d5e69156b0f025e6|2025-07-30|chore
+deba0cd5760378378c30c2a548dfeb7fc022a83c|2025-07-30|fix(service): correct validation and error messages for service operations
+88897ba8700de25eead84a6aaa2e694013ec3114|2025-07-30|refactor(service): simplify service update response and logic
+b11e3f234bae2cb09eef04f66b83254db3bb36eb|2025-07-29|feat(services): enhance service management with staff associations
+eb8279756421f157cad561df0d80f49c6f2377d5|2025-07-29|feat(entities): add service-user relationship and enhance service model
+2661752c0a4534c3624f4ec773c212469300362f|2025-07-28|fix(staff): ensure proper doctor-user reference synchronization
+09ac5735563f83098557be9eb73743b3d49ce8de|2025-07-28|chore
+1852fb930fd9cf6a0bfe04a6862db3d1a6e1c799|2025-07-28|feat(staff): add admin endpoints for managing unavailability days
+2b388b4e3ffb82f62c1c43290c2e6859f55d058a|2025-07-28|feat(authorization): add can_edit_admin permission and refactor auth checks
+eabadfb195e03cc9603d56c08d85d05ba88ff36b|2025-07-28|feat(staff): add unavailability management for staff members
+f79038452541b2203c7b146d1e8d03af76fa3892|2025-07-28|refactor(staff): move role relation mapping to constants file
+9edfd12b73308485c7254a229ab90c3c74445b76|2025-07-28|docs(swagger): add example for doctor profile update in swagger docs
+950562c81d3c1c8879b6088beafd8cd3cb33e755|2025-07-27|fix(operating-time-frame): validate time format strictly and throw error
+87a215a8a87eafada5fb4dcf91128c4a8503d254|2025-07-27|feat(staff): add operating time frames management for doctors and nurses
+96f85abe610ca470edc9a75780af76511a5b548a|2025-07-26|feat(entities): add gender sensitivity flag to Service and restructure operating time frames
+371798f6f35886ddeabe02f800da5700f9395789|2025-07-24|feat(staff): add department association for doctors
+a1e55c1be9e4b6635afe24209df9569aafc44f2f|2025-07-24|refactor(doctor): simplify query builder conditions and fix pagination
+7534fcdb08f75a122b1c4ab2a9321a0587e1a653|2025-07-24|refactor(swagger): remove unused imports in doctor decorators
+c72075c6b86a5c9437c3eac1199681e9f1e38e63|2025-07-24|refactor(doctor): optimize query builder by removing unnecessary join and reordering operations
+d0a3240154926d4c45bb03827320edfbd4905f88|2025-07-24|feat(doctor): implement doctor module with CRUD operations
+7a2892cc8e3676636a97294b0ee93cfc06c15dc3|2025-07-23|feat: add 'doctor' field to UserService and make columns nullable in Doctor and UnavailableDay entities
+68a23edcf9e1c0277911cb8a62ad35598744fd83|2025-07-23|feat: add relations to user profile query
+fb1e332018280a82a9920ea4a00175e8c0e8b568|2025-07-23|feat(doctor): add doctor module with entity and relations
+f8021039f3da6e005649f04a7f5e981f7e3a9773|2025-07-23|chore: update dependencies in package-lock.json
+e4aac8e596fc3b182fc45a235da414601c6ad5cc|2025-07-23|feat(entities): add Hospital entity with relationships
+74d4fb6e50600a02335e51f38c020b199394a862|2025-07-23|chore
+a92b764fdf4daf86c23b2f45f3c32d56e218dcc1|2025-07-23|fix: rename the hospital file name
+b0e885b4e3a06d82fde2a1baeb0f6d14940c0d58|2025-07-23|fix: lint
+556352ef140ca46c62ff9bf9ea54e629c1532d9a|2025-07-20|feat(availability): add optional date filter for unavailability query
+0ac150bc0c2d48f3b149a30bb8533380eaaeb5be|2025-07-19|refactor(dto): remove swagger decorators and use mapped-types
+087a8be9b4afa80a764cdcd75c6103773e80e136|2025-07-19|refactor(service): restructure dtos and optimize service queries
+854d90f48cc289df6c84b867ea6c7fbf60dca63e|2025-07-17|refactor(service): improve code clarity and swagger docs
+316c0208e0cb6769524f680c75a43c443d652fd7|2025-07-17|fix(validation): replace @Min with @MinLength for string validation
+d3eb56d2aba2e9d98c43d10313b1c6265d61607f|2025-07-17|refactor(auth): simplify permission checks and improve error handling
+f2c59c352301410e6e8dea694e7042a28398e354|2025-07-16|feat(service): implement fga authorization for service operations
+5e1436d7edd8043301bc5aeff59de94567dc3fe3|2025-07-15|feat(service): add unavailability management for services
+421b6f027097cad09450a76893d87e5f13e802c1|2025-07-15|refactor(service): replace findOne with findOneOrFail for hospital and department
+ca1837dcd318b2d3c29e462ae24dae7153b2c86f|2025-07-15|fix: lint
+0f496a205f9dc5c71526a74cd430fc0e61646c89|2025-07-15|feat(service): add auth decorator to service controller and update DTOs
+3ad98eb4694dcf22fc9a3a5dfde31f6bc8664857|2025-07-15|refactor(department): improve log message formatting for department deletion
+a1d17f777c4c08fee5548d136c61bda69aca7920|2025-07-15|feat(service): implement service module with CRUD operations
+70f623b38fb936f2752ae33c61a9a6b832a0deda|2025-07-15|feat(department): add swagger docs and user tracking for delete endpoint - Add NotFoundException check when deleting department - Log department deletion with user info
+32728d09eeb1e7c3635c4fd5c7ed09f2f9bc3ef4|2025-07-14|docs(auth): clarify optional fields in social login dto
+22e6233018516b0c9a6105ba6af426118e26a149|2025-07-14|feat(department): add audit tracking and auth to department operations
+b75ed0187c2e9c79eb4cad4897aae33694c4e0fa|2025-07-13|refactor(auth): remove debug log and clarify social login dto descriptions
+1795f8a3cfd0cbad0290084c03874802076e40ac|2025-07-13|feat(department): add department module with CRUD operations
+33187b86998038c3924b2afc7887016f92f4313f|2025-07-10|chore
+2a53e9391f86d79745d3e36bd036c39259067d95|2025-07-10|chore
+66529dac978fd432e1aa2cdb59a53fc07868ec66|2025-07-10|feat(profile): add phone and email verification with OTP
+95ce0c5d1cad16c3316ddf07d9e1ec2c5cc3062c|2025-07-09|refactor(auth): improve OTP service logging and cleanup
+e295eed8f529f08cff0d31911ff3c9d6f9b66080|2025-07-09|refactor(auth): replace custom phone validator with class-validator's IsPhoneNumber as both uses libphonenumber-js.
+60e06ba8eaa94e5abaa164a0374c119301bfc16f|2025-07-09|feat(auth): add phone number support for authentication flows
+c21ddfe2a18c73187ae4fc44eb461a5d703aab76|2025-07-08|chore
+5545ad4c7e4ac627e121835ebd8f258c2fd789cb|2025-07-08|docs: update readme with content
+78afb235dccbc897d3d122f40236428d524e5099|2025-07-08|feat(auth): improve social login with provider tracking and validation
+62473547d8da5c8b70e515bb59fc3a021a1e2cc4|2025-07-08|feat(auth): implement apple social login with redirect flow
+f192e97b4c25aed6e4adeae0b94cc57151c70052|2025-07-06|refactor: simplify file key generation and clean up code
+58395043ee9dd08e7340b7b842159d6e30a21cac|2025-07-06|feat(dms): add configurable acceptable file types for uploads
+010fcee8d5aeab8a5e681115a9afe87396c14016|2025-07-06|chore: add openapi-typescript-codegen for api client generation
+747f71ef2147461f692cbb3190ce6329a63daf9e|2025-07-06|refactor(dms): extract swagger decorator for file upload endpoint
+f5c6a87cef57014824aac255526e90e94f1bbc8e|2025-07-06|feat(dms): add document management system module with S3 file upload
+2d5cab7e2b58a467d8a977725e7f153d16b119df|2025-07-06|feat(auth): add social login support for google and apple
+149aa640f36e87d4f36eca1d982c29c373a69d43|2025-07-05|chore: move ApiBearerAuth to the swagger decorator.
+972bae0879c31b34f398fd798d9a9ec6bd488794|2025-07-03|fix: correct typo in variable name and update swagger docs
+28bffae7f3a25b5aa507f1e366c49e9fda62681a|2025-07-03|fix: lint
+7d39469993a4cb085b9825cfaa418861af8f2ad7|2025-07-03|chore: setup the health check test
+ceba3635c7eb3eb84b98f561fa0ba29cc8c01d20|2025-07-03|wip: manually auth check.
+e12f589107f1209508a0cb82588d38d366c45c6f|2025-07-02|docs(auth): update swagger docs for logout endpoint
+7f072c865dd2adca982fc98feabea1edfbaf6d41|2025-07-02|feat(profile): add user profile management module
+9b739c0d22c58f76d2c826a5eb293130ba6be3b8|2025-07-02|refactor(auth): simplify password reset log message
+08d4846551552a6ee26cd01aa95cc0ca83477800|2025-07-01|refactor(otp): extract ttl calculation to separate utility file
+c60110574d351589408a4f3ba89702030f3984cf|2025-07-01|feat(auth): implement forgot password with OTP verification
+c591e4eae64d752188dbddff964d12ac373a6b29|2025-06-30|feat(auth): implement login and token refresh functionality
+eb5f6d384fd6c47fd674dd5d12692b89f71b2f6a|2025-06-30|refactor(auth): extract OTP logic to separate service and add DTOs
+fe2122ad4b6053a1d4d9d9186e31fbf62b984734|2025-06-30|refactor(auth): restructure user registration flow and dto naming
+11e919ab4bdbda172924d0c021d815eb42a4e22a|2025-06-30|refactor(otp): consolidate otp types and improve guard logic
+7b485f0bfcd53fbf8882f79dde5d3e3c8a279450|2025-06-30|chore: route map change based on version
+a7c7e0a22d78d4824d775c64ca6774242ca0e170|2025-06-30|chore: token response format
+06bf547297b86642b508dd3621ff38a474d80d3a|2025-06-30|wip: fallback value of config
+257203e9e2452a6a9d35e11a3c80d60eb758633f|2025-06-30|refactor(auth): replace jwt refresh tokens with uuid tokens stored in redis
+94bed5e18da3c3e6ce9e9479657cd55208ea763b|2025-06-30|feat(auth): implement user registration with JWT tokens
+e7ca3e4d878572d8f11a92b58eda892a8bad2a7e|2025-06-29|feat(auth): refactor OTP system to use Redis and modularize types
+8d60a6ca52c691ba8e929c9e19053f1f9755f149|2025-06-29|feat(auth): implement OTP authentication system
+968acaa36a38b63c60cefb83222f868c4a6d7e9a|2025-06-28|feat(health): add health service and refactor health controller
+b674d23a71463fead3e0364a6d89e1a990d9ece3|2025-06-28|feat(health): add health check endpoint with terminus

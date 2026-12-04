@@ -1,0 +1,4 @@
+62a243786c4a498f19af3f9c5e9af0614269eaba|2026-03-31|Merge pull request #20 from YallaSystems/stage
+1fa9f9a9b01af8c65f314b2e3496a12b8d02b255|2025-09-20|Merge pull request #6 from YallaSystems/package
+f536d02881c9d047e258e4e6e5fe922e85bb2dfd|2025-09-20|Merge pull request #5 from YallaSystems/scrum-417-notification-preference
+2cf9c295dcdc2fd06ec3d3489a6de7ed425a1e29|2025-09-17|On scrum-71-send-email-sms-kafka: notification-preference

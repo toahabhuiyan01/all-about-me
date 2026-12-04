@@ -1,0 +1,55 @@
+e0ab949a2a451ae547062fa0de5bd262d7ee3d83|2026-07-11|fix(reviews): add secondary order by id for stable pagination
+fe7c7ac2ffec9c340430f41353780057f011c1be|2026-06-20|refactor: centralize role-based write authorization logic into canWriteReview helper method
+b020ec1609b10bd8053e43184b3ef01d8348759e|2026-06-17|feat: grant hospital owners permission to update, delete, and view statistics for reviews
+b4ca143650391cf76740a5d3dfe855fae68e6f11|2026-06-17|feat: authorize owners to update and delete reviews in reviews service
+0c4d584c83ab42246b835a5ae4629b4da767c76f|2026-03-01|feat: Add GitHub Actions workflow for EC2 staging deployment.
+9495557e5042462c31a3ea19fa35dec656ecbe8d|2026-02-17|fix: fallback url for booking backend.
+99039fcb4bf15e386efb13a42040d0f16defa4a2|2025-12-25|chore
+c536f53e4c6aad74b5d0db42918c6a2ebb8e2399|2025-12-25|ci: Rename 'PR Check on Dev Branch' workflow to 'Lint Build Test' and update its reference in the EC2 pipeline.
+6708f7490c416b914dacf6d58efefe37f5d39adb|2025-12-25|chore
+f21d597b9f99fd0c13eee7adfebf42ed59e41054|2025-12-25|feat: Rework dev deployment pipeline to trigger on successful `PR Check on Dev Branch` workflow completion, deploying only for push events.
+72756e533cc7939e6104e8f17fc02216faabe89e|2025-12-22|chore: delete auto-version bump GitHub Actions workflow
+aef4c6ead7787eb68daf346773f44120a747779c|2025-12-22|chore: remove auto-version-bump workflow
+653dcd78e8527237cde99776cd9beb3b2fd03c4c|2025-12-11|chore
+51f74b6b37b27b601be68d7a6ab6b9a8763da791|2025-12-11|feat: remove 'review' branch from PR workflow trigger and add error handling for fetching reviews
+0a3e6beb87f3800fafddea0a4aa927ead81ba15c|2025-12-09|chore: added GH secrets and deployed test DB on ec2
+b44bb4bd47c354b7ce8f1cc2d29587d564da65ad|2025-12-09|wip: ApiTags from controller.
+cf6fd46107390ab11ce2b70aec17a2e925d230c8|2025-12-09|refactor: Standardize enum member naming to SCREAMING_SNAKE_CASE and enhance review persistence with error logging.
+ec456697b8dac3ff7f7829a8d51ab09650d0d67b|2025-12-08|refactor: replace `ReviewTargetType.Staff` with `Doctor` and `Nurse` types, updating service logic, tests, and database migration.
+ee3679a47164cb65ee421ed40d9b7be36763c922|2025-12-08|chore: wipe the pr check
+bbe257971dd799bd1dbb9cd912096281db828a16|2025-12-07|feat: Update booking API endpoint parameters and path, and configure aggregator module to use booking service URL.
+6f4fc380ddbfcd42da669f8b2793bacb1313c807|2025-12-07|chore: added db migration run on the CI
+27fd9b72bdbaf3a37530fcec35e8d42a295c15a4|2025-12-07|wip: synchronization disable on testing.
+3cdf4d2dc98dab60ac17195657e380060f4c1dbe|2025-12-07|feat: create reviews table and add indexes for reviewerId and appointmentId.
+f557800091e6a51c1a4aacae92f04ace463af9f3|2025-12-07|chore: use postgres17 on CI workflow
+36ff08074fa4226bedd97fc6d71b77b50e962782|2025-12-04|refactor: replace `import * as jwt` with type-only `SignOptions` import for improved type handling.
+4870a173274fc994bed42594486caee6d3e0f22a|2025-12-03|feat: add E2E tests for GET, PATCH, and DELETE review endpoints, including unauthorized access and filtering.
+234f9a335e7977254e3af15c9b0b31a15ad60c6a|2025-12-03|refactor: move throttlers configuration block
+be08f45246f749783f4569eb07a2673fa02cec8a|2025-12-03|feat: add whitelist and API throttling configurations.
+9def4cd52c7b41e6fd2c3955e722b8a478726ba3|2025-12-03|index on review: 140b62b feat: Implement review stats entity, refine review creation/update validation, and update throttling configuration.
+140b62bd6a87b7136892820c4e199c9716330b77|2025-12-03|feat: Implement review stats entity, refine review creation/update validation, and update throttling configuration.
+e4933eb53b3c3e01e078aeac2e3fdc80531b6a85|2025-12-03|feat: Add `ReviewStats` entity, include throttler configuration, and ensure graceful resource cleanup for Redis and test data source.
+4a2b29de0b02f39c1eaec119866f73bb43791665|2025-12-03|fix: jwt secret
+41465e8264016ad3888e02ce038ca7b5c8f00395|2025-12-03|chore: added E2E tests on the CI
+9100c401561131f4007b76bc3e76711ccd125d27|2025-12-03|feat: add e2e tests for reviews, introduce ReviewStats entity, and configure CI with PostgreSQL service.
+72c749d9c03cef32ec175fb1feeb9a6108a55513|2025-12-03|feat: Add review system API, entities, and aggregator module.
+ba6b42e5623b6ada2188460f05047571a6aa3196|2025-12-02|chore: Replace `.env.test` with `.env.example` for environment variable configuration.
+8d85a3e5be141df21c6e6c84e0d2fe01017f9114|2025-12-02|feat: Introduce Docker Compose for service orchestration and update server URL environment variable.
+0aff2d587ac5cb6d1c24a06b720debce6a52ddb5|2025-12-02|feat: remove authentication skip mechanism from guard and configuration
+693431148e0e5286cdcfadac9644d915496f78a4|2025-12-01|chore: add default port, update logger context, and swagger title
+011b6ea9996849a02899d31540720ee5da3219d9|2025-12-01|fix: Update EC2 dev pipeline to pull from `dev` branch instead of `project-setup`.
+99528ed971141f6a4acc763361f128c034e293ee|2025-12-01|feat: Configure and use `SERVER_URL` to dynamically add a server to Swagger documentation.
+63958704329ccec1619baea9fb476739ebb8591d|2025-12-01|feat: Introduce `docker-compose.dev.v2.yml` for CI/CD and enhance `docker-compose.dev.yml` with explicit database environment variables.
+efe61243a7b6a472bf7c3974006440b640ee21ea|2025-12-01|ci: remove pull_request trigger from auto-version-bump and EC2 dev pipeline workflows
+44376ca9c120ae97cf1afa44082fe4add512a14a|2025-12-01|chore
+39e9fb71563a938859b4484532aef026b2e781e5|2025-12-01|feat: Add GitHub Actions workflow to lint, build, and test pull requests targeting the dev branch.
+1b1f45aaf5bb7431bb31fa7a51b8be8ae1082e96|2025-12-01|chore: auto bump version
+5a14ec6eadeb10214f3a8208687fe38f2a359a4f|2025-12-01|auto bump version
+f66cf31a8c7ea854d1f73974bf2bb0085fa8eb71|2025-12-01|chore
+e9af21efcc62d145be95d6e82880949c117ed80c|2025-12-01|feat: auto version bump
+e46866e1f82ada7e063e0f9379caa38281c86abc|2025-12-01|feat: Add GitHub Actions workflows for PR checks, EC2 deployment to dev, and automated version bumping.
+5f0370ec1ad938767f0cc2bf477353c909070f58|2025-12-01|chore
+6c8201d3b2eeca90908001ef4969092c0c712bfd|2025-12-01|feat: introduce docker-compose.dev.yml with updated app service port and development start command.
+6b985e0d155703e812445324abfa850897ba1004|2025-12-01|chore: doppler
+0780ad06504c99ed5d0a73944a6ddf70bd448bc0|2025-12-01|feat: add pull request template for consistent PR descriptions and checklists
+3aab32f7308cee8e2f47d1f287d7fafa03865eed|2025-11-30|feat: Implement health checks, IAM authentication, TypeORM, Redis, and Dockerization while removing boilerplate files.

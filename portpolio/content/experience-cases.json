@@ -1,0 +1,573 @@
+{
+  "cases": [
+    {
+      "slug": "essex-studios-full-stack-developer",
+      "seoDescription": "Case study of Toaha Bhuiyan as Full Stack Developer at Essex Studios by Yalla Systems: revocable sessions, event-driven booking cache, bilingual delivery, E2E coverage, and CI/CD across a six-repo hospital platform.",
+      "overview": "Full Stack Developer on Yalla HMS, a hospital management platform built as six repositories: auth, booking, review and notification services, a Next.js admin console, and a React Native patient app. Over seventeen months I authored more than 2,000 commits across the platform — owning the auth and scheduling domain end-to-end, bootstrapping the review service from zero, and building the delivery pipeline every repository now runs on.",
+      "outcomes": [
+        "2,000+ commits across 6 repositories",
+        "31 E2E test files authored (14k+ lines)",
+        "54 migrations shipped in the auth service",
+        "Bilingual AR/EN: 8 translation entities"
+      ],
+      "problemsSolved": [
+        {
+          "title": "Refresh sessions could not be revoked",
+          "issue": "Refresh tokens were stateless Redis UUIDs. If a device was compromised or a staff member left, there was no way to see where a user was signed in — or to end it.",
+          "approach": "Introduced a Session entity keyed on a device identifier with hashed tokens in Postgres, a five-device cap, a cleanup cron, and an admin API plus UI for listing and revoking sessions.",
+          "impact": "Users and admins gained device visibility and remote logout — revocation became an administrative action instead of a token-expiry wait."
+        },
+        {
+          "title": "Booking showed stale availability",
+          "issue": "The booking service cached rota, machine and service data with a TTL. Edits in the auth service never invalidated it, so patients could book slots that no longer existed.",
+          "approach": "Defined domain event enums and publishers in auth, with consumer-side cache invalidation in booking and Promise.allSettled for best-effort publishing.",
+          "impact": "Eliminated a whole class of stale-availability bugs instead of tuning TTLs — the cache now follows the source of truth."
+        },
+        {
+          "title": "Rescheduling leaked appointment slots",
+          "issue": "Reschedule was implemented as cancel-then-rebook with conditional release, so a failure between the two steps could strand a slot.",
+          "approach": "Built a dedicated transactional reschedule operation that always releases the old slot, mirrored by the move on the hospital-information-system side.",
+          "impact": "Slot leaks were removed by design — the release and the new booking commit together or not at all."
+        },
+        {
+          "title": "Arabic broke sorting and layout",
+          "issue": "Names were stored in parallel nameAr columns with no translation model, so Arabic users got broken ordering, mixed-direction layouts, and Western digits.",
+          "approach": "Designed eight translation entities with thirteen paired backfill migrations, RTL layouts across the admin console, and locale-aware digit rendering.",
+          "impact": "A genuinely bilingual platform — Arabic became a first-class locale instead of a patched one."
+        },
+        {
+          "title": "Hospital-system credentials sat in plaintext",
+          "issue": "Outbound login to hospital information systems requires the original credentials, so ordinary hashing was impossible and secrets were stored in the clear.",
+          "approach": "Implemented envelope encryption: ciphertext in Postgres and Redis, decrypted only at the call site, with idempotent registration and fuzzy hospital-name matching optimized to a single index plus memoization.",
+          "impact": "Two-way hospital sync works end-to-end without keeping recoverable secrets in the database."
+        },
+        {
+          "title": "Deploys were manual and the pipeline was broken",
+          "issue": "Releases meant hand-edited versions and manual server steps, and there were no reliable test gates before any of it.",
+          "approach": "Authored CI for every repository: PR gates running lint, build and tests against ephemeral Postgres, Redis and OpenFGA, automatic semantic-version bumps, Doppler-managed secrets, and EC2 deploys gated on the E2E workflow.",
+          "impact": "Every repository in the platform now ships through a pipeline I built — no manual deploy steps remain."
+        },
+        {
+          "title": "No end-to-end test coverage",
+          "issue": "Six repositories of scheduling and booking logic changed weekly with nothing protecting the critical paths.",
+          "approach": "Created the E2E harness — 31 test files with seeds, a TestDataRegistry and mocks — wired it into CI with ephemeral services, and added nightly Playwright runs that post failures to Teams.",
+          "impact": "Majority author of the platform's E2E suite (~14,300 of ~15,800 test lines); regressions in booking and auth now fail the PR instead of reaching QA."
+        },
+        {
+          "title": "Nightly tests flaked at midnight",
+          "issue": "Scheduled runs crossed UTC midnight while the product runs on Qatar time, so date-dependent tests failed nightly and trained everyone to ignore red builds.",
+          "approach": "Pinned the timezone (Asia/Qatar) across the runner environment and test setup.",
+          "impact": "The known flake source was eliminated — nightly results became trustworthy again."
+        }
+      ],
+      "shipped": [
+        {
+          "product": "Auth & session service",
+          "summary": "The domain I owned: identity, scheduling and platform services.",
+          "items": [
+            "OTP, two-factor, Google and Apple authentication",
+            "Device session management with admin revocation (5-device cap)",
+            "Rota, room and machine scheduling with unavailability windows",
+            "Service catalogue with roman-numeral deduplication, machine groups, feature flags",
+            "Doctor and profile modules, appointment rules"
+          ]
+        },
+        {
+          "product": "Admin console (Next.js)",
+          "summary": "Hospital staff-facing web application.",
+          "items": [
+            "Five-step appointment wizard with override and guest booking",
+            "Service, machine and rota management forms",
+            "Hospital-information-system management UI",
+            "Arabic/RTL screens with locale-aware digits",
+            "Bookmarks, session-expiry notices, flag-gated QA tools"
+          ]
+        },
+        {
+          "product": "Booking service",
+          "summary": "Appointments, policy and hospital integration.",
+          "items": [
+            "Transactional reschedule with guaranteed slot release",
+            "Booking policy and quotas (feature-flagged minimum-completed-bookings rule)",
+            "HIS integration client with patient self-registration",
+            "Gender-based restrictions and event-driven cache invalidation"
+          ]
+        },
+        {
+          "product": "Review service",
+          "summary": "Bootstrapped from an empty repository in one week.",
+          "items": [
+            "Full platform layer: TypeORM, JWT/IAM, health checks, Docker, Swagger",
+            "Reviews API with review statistics",
+            "CI from day one with E2E wired in"
+          ]
+        },
+        {
+          "product": "Patient mobile app",
+          "summary": "Cross-cutting fixes on the React Native client.",
+          "items": [
+            "No-show status flow",
+            "Auth-layer refactor",
+            "Locale scraping pipeline from Google Sheets",
+            "Fastlane lanes and iOS CI fixes"
+          ]
+        }
+      ],
+      "projects": [
+        {
+          "name": "Yalla HMS — Auth & Session Service",
+          "description": "Identity, rota and platform services for a multi-tenant hospital system; 69% of the repository's commits authored by me."
+        },
+        {
+          "name": "Yalla HMS — Admin Console",
+          "description": "Next.js 15 hospital console: appointment wizard, scheduling management, bilingual UI."
+        },
+        {
+          "name": "Yalla HMS — Booking Service",
+          "description": "Appointment booking with policy quotas, HIS integration and event-driven cache consistency."
+        },
+        {
+          "name": "Yalla HMS — Review Service",
+          "description": "Service I bootstrapped end-to-end: schema, API, Docker, CI and E2E in its first week."
+        },
+        {
+          "name": "Yalla HMS — Patient Mobile App",
+          "description": "React Native patient client: no-show handling, auth refactor, iOS delivery pipeline."
+        }
+      ],
+      "improvements": [
+        "CI/CD for all six repositories: PR gates on ephemeral Postgres/Redis/OpenFGA, automatic semantic versioning, Doppler secrets, E2E-gated deploys to AWS EC2",
+        "Shared E2E harness with seeds and a TestDataRegistry that other engineers now build their tests on",
+        "API conventions introduced and applied: versioned /v1 and /v2 routes, PaginationMetaDto, a central ERROR_CODE_MAP",
+        "Event-driven backbone (Kafka + BullMQ on Redis) for cross-service synchronization and async work",
+        "OpenFGA relationship-based authorization schema for prescription and resource access",
+        "Observability stack: structured logging into Grafana Loki, Prometheus metrics, dashboards for distributed services",
+        "Sustained refactoring of oversized services into cohesive modules with shared availability utilities",
+        "Habit of converting every production bug into a regression test"
+      ],
+      "tech": [
+        "TypeScript",
+        "NestJS",
+        "TypeORM",
+        "PostgreSQL",
+        "Redis",
+        "Kafka",
+        "BullMQ",
+        "Next.js",
+        "React",
+        "React Native",
+        "Expo",
+        "Tailwind CSS",
+        "TanStack Query",
+        "GitHub Actions",
+        "Docker",
+        "AWS EC2",
+        "Doppler",
+        "OpenFGA",
+        "Playwright",
+        "Jest",
+        "Grafana",
+        "Loki"
+      ]
+    },
+    {
+      "slug": "tnt-full-stack-engineer",
+      "seoDescription": "Case study of Toaha Bhuiyan as Full Stack Engineer at TNT (ChatDaddy): CRM boards, order data modeling, cycle-safe bot flows, Pocket Pay payments, and a white-labeled Chrome extension across ten repositories.",
+      "overview": "Full Stack Engineer on ChatDaddy, a WhatsApp-based CRM, commerce and messaging platform delivered across ten repositories — the web dashboard, an internal admin panel, a Chrome extension and seven backend services. My scope ran the full stack: database models and API contracts through to the React surfaces merchants used daily, while the platform was white-labeled for six-plus reseller brands.",
+      "outcomes": [
+        "10-repo platform, 7 backend services touched",
+        "CRM module: 127 of 140 commits authored",
+        "6+ white-label brands supported",
+        "Payments live: Pocket Pay + Stripe"
+      ],
+      "problemsSolved": [
+        {
+          "title": "Orders were second-class data",
+          "issue": "Merchant orders had no first-class representation — no entity, no indexes, no API — so any order view was an unscalable scan and the orders dashboard could not be built.",
+          "approach": "Designed the OrderData entity with teamId and orderId indexes, create and fetch routes, cursor pagination and nulls-last ordering.",
+          "impact": "Orders became queryable at scale and the merchant orders dashboard shipped end-to-end — filters, CSV export and all."
+        },
+        {
+          "title": "No sales or support pipeline",
+          "issue": "Teams ran sales and support conversations with no notion of stage — tickets had no owner, no timers and no history.",
+          "approach": "Built CRM boards: drag-and-drop stages, ticket cards, an activity log, and response/close timers, backed by MongoDB APIs with stable ordering via prevStageId.",
+          "impact": "The full ticket lifecycle now runs in-app; I authored 127 of the module's 140 commits."
+        },
+        {
+          "title": "Bot delay flows could loop forever",
+          "issue": "Delay flows were stored as an adjacency list with no cycle protection — a saved loop would run forever and burn messaging volume.",
+          "approach": "Added a DFS cycle detector that rejects looping flows with a 400 at save time, plus tests covering the rejection paths.",
+          "impact": "Invalid flows cannot enter the system — the failure moved from production spend to a validation error."
+        },
+        {
+          "title": "Broadcasts ignored timing and provider limits",
+          "issue": "Campaigns fired whenever they were triggered, tripping provider rate limits and messaging customers at the wrong hour.",
+          "approach": "Implemented activation and broadcast-hour windows, next-schedule rescheduling, turbo-mode pacing, a 5,000-recipient cap, and dashboard time pickers.",
+          "impact": "Sends respect configured windows and pacing — fewer provider rejections, campaigns land when teams intended."
+        },
+        {
+          "title": "Admin operations were manual and exports capped",
+          "issue": "Subscriptions were provisioned by hand in the admin panel, and data export stopped at 1,000 rows.",
+          "approach": "Built CSV bulk upload with per-row validation and error reporting, and replaced the capped export with a paged full export.",
+          "impact": "Bulk onboarding became a file upload, and exports became complete instead of arbitrary."
+        },
+        {
+          "title": "Payments needed to work on day one",
+          "issue": "Monetization paths — Pocket Pay links and webhooks, the existing Stripe integration — had to be reliable before anything else shipped.",
+          "approach": "Integrated Pocket Pay with signed webhooks and tests, and maintained and fixed the Stripe integration alongside it.",
+          "impact": "Both payment paths operate in production with automated coverage around the webhook handling."
+        }
+      ],
+      "shipped": [
+        {
+          "product": "Dashboard & CRM",
+          "summary": "Merchant-facing surfaces.",
+          "items": [
+            "CRM boards with stages, cards, activity log and timers",
+            "Typed custom fields (text, number, link, attachment, select) with drag-and-drop ordering",
+            "Orders dashboard with filters, cursor pagination and CSV export",
+            "Notification trigger builder (conditions, delays, limits, schedules)",
+            "Inbox bulk actions, profile panels, white-label brand configurations"
+          ]
+        },
+        {
+          "product": "Backend services",
+          "summary": "Node services across the platform.",
+          "items": [
+            "Shop order-data model with indexed, paginated queries",
+            "Campaign scheduling with round-robin account selection and cancel-on-reply",
+            "Account assignees with scope-based authorization checks",
+            "Pocket Pay integration: links, webhooks, tests",
+            "Mustache-templated attachments, group keyword replies, purchase/promo correctness rules"
+          ]
+        },
+        {
+          "product": "Chrome extension",
+          "summary": "Native integration with e-commerce shop admin panels.",
+          "items": [
+            "ChromeInterface abstraction enabling browser-less development",
+            "Shopline, Shopee and Tokopedia tracking integrations reusing logged-in sessions",
+            "White-label builds published to the Chrome Web Store via GitHub Actions"
+          ]
+        },
+        {
+          "product": "Admin panel",
+          "summary": "Internal operations tooling.",
+          "items": [
+            "CSV bulk subscription upload with validation",
+            "Migration to the new payments API"
+          ]
+        }
+      ],
+      "projects": [
+        {
+          "name": "ChatDaddy — CRM & Ticketing",
+          "description": "Stage-based ticket system with O(1) ticket ordering for high-volume queues; 127 of 140 module commits authored by me."
+        },
+        {
+          "name": "ChatDaddy — Orders Platform",
+          "description": "Order entity, indexed APIs and the merchant orders dashboard built as one vertical slice."
+        },
+        {
+          "name": "ChatDaddy — Shop Chrome Extension",
+          "description": "MV3 extension connecting Shopline, Shopee and Tokopedia without storing shop passwords."
+        },
+        {
+          "name": "ChatDaddy — Campaign & Scheduling Engine",
+          "description": "Broadcast windows, pacing, round-robin account selection and cancel-on-reply semantics."
+        },
+        {
+          "name": "ChatDaddy — Payments Integration",
+          "description": "Pocket Pay links and webhooks with tests, alongside maintenance of the Stripe integration."
+        }
+      ],
+      "improvements": [
+        "OpenAPI-first service practice — contracts edited in step with code across the IM service",
+        "Backend test suites added with Jest/Supertest (79 test-including commits in the IM service alone)",
+        "Design-system consolidation: migrated ~350 files from MUIComponents into a shared Components library",
+        "State discipline: extracted OrderStore, CRMBoardStore and CrmTicketStore out of component trees",
+        "Query performance: cursor pagination, composite indexes, subqueries over round-trips, deliberate index-type choices",
+        "Security hardening: scope-based authorization checks, PII stripped from unauthorized contact queries, boundary validation",
+        "Observability with Elastic + OpenTelemetry — logs, metrics and distributed traces visualized in Kibana",
+        "Feature flags and role-based access control introduced during a legacy-codebase migration"
+      ],
+      "tech": [
+        "TypeScript",
+        "React",
+        "MUI",
+        "React Admin",
+        "TanStack Query",
+        "Formik",
+        "Node.js",
+        "Express",
+        "OpenAPI",
+        "TypeORM",
+        "Serverless Framework",
+        "AWS Lambda",
+        "PostgreSQL",
+        "MongoDB",
+        "Chrome Extension MV3",
+        "Jest",
+        "GitHub Actions",
+        "Stripe",
+        "Pocket Pay"
+      ]
+    },
+    {
+      "slug": "tnt-frontend-developer",
+      "seoDescription": "Case study of Toaha Bhuiyan as Frontend Developer at TNT (ChatDaddy): the orders dashboard, onboarding redesign, broadcast scheduling UI, a 350-file design-system migration, and repairing the NLP pipeline.",
+      "overview": "Frontend Developer on ChatDaddy's web dashboard and internal admin panel. This was the period the product's merchant surfaces matured: I took the orders dashboard from database model to shipped UI, redesigned onboarding, consolidated a sprawling component library into a real design system, and kept the delivery pipeline healthy while features moved fast.",
+      "outcomes": [
+        "Orders dashboard shipped model → API → UI",
+        "~350-file design-system migration",
+        "Onboarding flow redesigned",
+        "Broken NLP pipeline repaired (13 commits)"
+      ],
+      "problemsSolved": [
+        {
+          "title": "Merchants could not see their orders",
+          "issue": "Orders were not first-class data — there was no model, no API and no view, so merchants tracked orders outside the platform.",
+          "approach": "Built the OrderData backend model with indexed team/order queries and cursor pagination, then the orders dashboard UI on top: filters, sorting, CSV export.",
+          "impact": "Order visibility shipped as one vertical slice — from migration to the screen merchants check daily."
+        },
+        {
+          "title": "Component duplication slowed every feature",
+          "issue": "Buttons, dialogs and text fields were reimplemented per screen across a ~350-file MUI component tree — inconsistency for designers, rework for engineers.",
+          "approach": "Migrated the tree into a shared Components library with unified primitives, and extracted scattered state into dedicated stores.",
+          "impact": "One source of truth for UI primitives; features stopped paying the re-implementation tax."
+        },
+        {
+          "title": "First-run experience lost people",
+          "issue": "New accounts landed in an empty product with no path to their first working setup.",
+          "approach": "Redesigned the onboarding flow — clearer steps, defaults that produce a working configuration, responsive layout.",
+          "impact": "Onboarding became guided instead of exploratory — the first screen now leads to a working setup."
+        },
+        {
+          "title": "Broadcasts needed human-safe scheduling",
+          "issue": "Campaigns could be sent at any hour, ignoring provider limits and customer time zones.",
+          "approach": "Built the scheduling UI — activation and broadcast-hour windows, time pickers — over the backend's next-schedule rescheduling and pacing logic.",
+          "impact": "Teams schedule sends once and trust them to respect configured windows and rate limits."
+        },
+        {
+          "title": "Admin exports capped, subscriptions manual",
+          "issue": "The internal admin panel could only export 1,000 rows and provisioned subscriptions one at a time.",
+          "approach": "Shipped CSV bulk upload with per-row validation and a paged full export.",
+          "impact": "Operations stopped working around the tool — bulk onboarding and complete exports became ordinary actions."
+        },
+        {
+          "title": "The NLP service pipeline was dead",
+          "issue": "The service's CI/CD was broken — wrong Node version, failing installs, miswired deploy token — so nothing shipped to it.",
+          "approach": "Repaired the pipeline end-to-end: runtime version, install steps, token wiring and the deploy script.",
+          "impact": "Deploys to the NLP service ran again — 13 commits returned a dead pipeline to service."
+        }
+      ],
+      "shipped": [
+        {
+          "product": "Merchant dashboard",
+          "summary": "The product's primary surface.",
+          "items": [
+            "Orders dashboard: filters, cursor pagination, CSV export",
+            "Broadcast scheduling UI with time pickers",
+            "Onboarding redesign",
+            "White-label brand configuration screens",
+            "Channel-access management and inbox bulk actions"
+          ]
+        },
+        {
+          "product": "Admin panel",
+          "summary": "Internal operations tool.",
+          "items": [
+            "CSV bulk subscription upload with validation feedback",
+            "Paged full-data export",
+            "Payments API migration"
+          ]
+        },
+        {
+          "product": "Shared design system",
+          "summary": "Cross-application component library.",
+          "items": [
+            "~350-file MUIComponents → Components migration",
+            "Unified Button, Dialog and TextField primitives",
+            "OrderStore, CRMBoardStore and CrmTicketStore state extraction"
+          ]
+        }
+      ],
+      "projects": [
+        {
+          "name": "ChatDaddy — Orders Dashboard",
+          "description": "Order model, indexed APIs and the merchant-facing dashboard with filters and CSV export."
+        },
+        {
+          "name": "ChatDaddy — Design-System Consolidation",
+          "description": "~350-file migration to a shared component library with extracted state stores."
+        },
+        {
+          "name": "ChatDaddy — Admin Panel Operations",
+          "description": "Bulk subscriptions via CSV and unbounded exports for the internal operations team."
+        },
+        {
+          "name": "ChatDaddy — NLP Service Pipeline",
+          "description": "Repaired CI/CD for the NLP service: runtime, installs, deploy token and script."
+        }
+      ],
+      "improvements": [
+        "Query and index optimization in SQL — composite indexes, cursor pagination and subqueries that cut response times",
+        "Test-driven development on backend features with Jest and Supertest",
+        "Design-system migration ending per-screen component reimplementation",
+        "Component state centralized into purpose-built stores instead of prop chains",
+        "Shared ESLint conventions and review-driven cleanup on a 10-repo codebase",
+        "Close collaboration with designers on pixel-accurate implementation, and direct client-facing technical support"
+      ],
+      "tech": [
+        "TypeScript",
+        "React",
+        "MUI",
+        "React Admin",
+        "TanStack Query",
+        "Formik",
+        "Yup",
+        "Node.js",
+        "Express",
+        "TypeORM",
+        "PostgreSQL",
+        "MongoDB",
+        "Jest",
+        "Supertest",
+        "GitHub Actions",
+        "OpenAPI"
+      ]
+    },
+    {
+      "slug": "shadhin-lab-solution-developer",
+      "seoDescription": "Case study of Toaha Bhuiyan as Solution Developer at Shadhin Lab: protected HLS video streaming, accurate lesson progress, a scalable routing architecture, and admin RBAC across two EdTech applications.",
+      "overview": "Solution Developer on the CodersTrust / Skill Movers EdTech platform — two React applications: a student and instructor client app, and an admin back office. I was the largest contributor to both repositories (935 and 529 non-merge commits respectively, roughly two-thirds of the admin app's history), working across streaming video, learning progress, assessments, payments and role-based administration.",
+      "outcomes": [
+        "1,460+ commits across both applications",
+        "Top contributor on both repositories",
+        "Protected HLS streaming working end-to-end",
+        "~14,800-line routing architecture rebuild"
+      ],
+      "problemsSolved": [
+        {
+          "title": "Private lesson videos would not play",
+          "issue": "Lesson videos sat behind a CDN that requires authenticated requests — every stream failed for paying students.",
+          "approach": "Built an HLS source wrapper using hls.js with credential and bearer-token attachment on every segment request.",
+          "impact": "Protected streaming worked — courses became watchable without exposing the CDN publicly."
+        },
+        {
+          "title": "Switching quality restarted the video",
+          "issue": "Changing quality reloaded the stream from zero, dropping the student's place mid-lesson.",
+          "approach": "Swapped the manifest quality token, reloaded the stream and restored currentTime — in both applications.",
+          "impact": "Quality changes became seamless; playback continues exactly where the student left off."
+        },
+        {
+          "title": "The wrong lesson was marked complete",
+          "issue": "A stale closure marked whichever lesson was rendered when playback finished, not the one that actually finished — corrupting progress tracking.",
+          "approach": "Built a lesson-change tracker backed by refs, rebuilt the player on lesson change, and set completion at 95% with advancement at 100%, branched by lesson type (video, quiz, assignment, viva).",
+          "impact": "Progress tracking became accurate across every lesson type — the data certificates and gating depend on."
+        },
+        {
+          "title": "Admin sessions died on token expiry",
+          "issue": "The auth interceptor read the wrong error field, so a normal token expiry logged admins out mid-task and lost their work.",
+          "approach": "Corrected the error-code check, refreshed the token and replayed the failed requests transparently.",
+          "impact": "Sessions survive expiry — admins keep working through long shifts without losing state."
+        },
+        {
+          "title": "One routing file blocked every new page",
+          "issue": "A single giant router meant every new page edited shared routing code — merge conflicts and regressions on every feature.",
+          "approach": "Rebuilt routing as six nested layouts with a path registry and a router control honouring server-side redirect_to return paths — a ~14,800-line change across three commits.",
+          "impact": "New pages plug in without touching shared routing — feature work stopped colliding in one file."
+        },
+        {
+          "title": "Double-clicks duplicated API calls",
+          "issue": "Rapid clicks on Search or Add fired duplicate requests — double enrollments, double entries.",
+          "approach": "Moved the submit guard into a validation reference with a deferred submit, making guards immune to stale async state.",
+          "impact": "Duplicate requests stopped at the source in both apps."
+        },
+        {
+          "title": "Filenames with # broke uploads and streams",
+          "issue": "S3/CloudFront treats # as a URL fragment, so any file containing one produced broken uploads and dead stream URLs.",
+          "approach": "Sanitized filenames at upload and encoded stream URLs consistently.",
+          "impact": "Arbitrary user filenames stopped breaking the media pipeline."
+        }
+      ],
+      "shipped": [
+        {
+          "product": "LMS client (students & instructors)",
+          "summary": "React application learners and teachers use daily.",
+          "items": [
+            "Curriculum builder for instructors (233 commits on the module)",
+            "Authenticated HLS lesson player with quality switching",
+            "Progress tracking with per-lesson-type completion rules",
+            "Assessments: MCQ, assignments and viva with unsaved-work guards",
+            "Certificates: issuance, preview and public verification URLs",
+            "Instructor dashboard, cart and checkout hardening",
+            "Search with filters and URL-synced pagination",
+            "Media pipeline: crop, compress, validate",
+            "AWS Chime live-class lifecycle",
+            "Language switcher (i18next)"
+          ]
+        },
+        {
+          "product": "LMS admin (back office)",
+          "summary": "Operations and content administration.",
+          "items": [
+            "Course content builder and publish/moderation workflow",
+            "User administration with reasoned blocking",
+            "RBAC: Cognito groups mapped to per-action module permissions",
+            "Catalog modules — categories, tags, currencies, coupons, FAQs, email templates, payment gateways",
+            "CMS page management with landing-page editor",
+            "Cognito auth flows including first-login password challenge and token refresh"
+          ]
+        }
+      ],
+      "projects": [
+        {
+          "name": "CodersTrust LMS — Student & Instructor App",
+          "description": "React client: curriculum builder, protected player, assessments and certificates — 935 non-merge commits, largest contributor."
+        },
+        {
+          "name": "CodersTrust LMS — Admin Console",
+          "description": "Back office with RBAC, content moderation and catalog management — 529 commits, ~67% of the repository's history."
+        },
+        {
+          "name": "LMS Routing Architecture",
+          "description": "Six-layout routing system with path registry and redirect handling — ~14,800 lines changed."
+        },
+        {
+          "name": "Protected Media Pipeline",
+          "description": "Authenticated HLS streaming plus upload pipeline with client-side crop and compression."
+        }
+      ],
+      "improvements": [
+        "Route-level lazy loading and request/loader coupling — eliminated infinite spinners on dependent loads",
+        "Client-side image resizing and compression before upload, cutting payload sizes",
+        "Search hardened: three-character minimum, debounce and a duplicate-request guard",
+        "Reusable primitives extracted — pagination, modals, confirmations, tabs, loaders, validators — with a separated service layer",
+        "Error boundaries added so one broken screen no longer white-screens the app",
+        "Environment and feature flags moved into configuration files instead of code branches",
+        "GitLab flow established: dev → qa → stage → prod, with 102 fix and 64 refactor commits of incremental hardening on the client app"
+      ],
+      "tech": [
+        "React",
+        "Redux Toolkit",
+        "Formik",
+        "Sass",
+        "Axios",
+        "hls.js",
+        "AWS Chime SDK",
+        "Auth0",
+        "AWS Cognito",
+        "AWS Amplify",
+        "S3",
+        "CloudFront",
+        "PayPal SDK",
+        "CKEditor",
+        "i18next",
+        "CoreUI",
+        "Bootstrap",
+        "React Router"
+      ]
+    }
+  ]
+}

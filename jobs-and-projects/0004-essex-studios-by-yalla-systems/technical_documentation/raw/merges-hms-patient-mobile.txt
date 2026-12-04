@@ -1,0 +1,8 @@
+e87cba3e90bd0c76505fd4f5c70142dc23862d71|2026-10-03|Merge pull request #296 from YallaSystems/scrum-1549
+81f733c414d5ccc80c3125e796481e3893c94afe|2026-09-22|Merge pull request #289 from YallaSystems/fix-cache-for-apis
+98e998e3fe52c9dc57274cec5606c493663778f1|2026-07-18|On fix-syntex: sending-teams-message-through-docker
+00205a9d6394cbf36fba7b4937703e77164d1528|2026-07-18|Merge pull request #270 from YallaSystems/fix-syntex
+6ce4bd6636071e6b2234641389ae78b1df1af992|2026-02-25|Merge pull request #169 from YallaSystems/scrum-1001-wipe-hms-shared-app
+ea0a304fc9ac03c122c1ae78402fd399ba10f842|2026-02-23|Merge pull request #167 from YallaSystems/scrum-1005
+f640c0ddf15f8e2a1f0279770d03857d95f44ca5|2025-07-27|Merge branch 'main' into scrum-106-locale
+d27e782cb1839a8bd13fb2cd48a2d0c1919c37d9|2025-07-27|Merge branch 'main' into scrum-106-locale

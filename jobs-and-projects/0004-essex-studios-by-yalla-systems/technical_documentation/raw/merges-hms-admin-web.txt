@@ -1,0 +1,281 @@
+467b42c746a7d79c565d23c5ee88fe6f9591200c|2026-11-04|Merge branch 'dev' into scrum-1660
+7bcc411d624f607e8151ac4f764645cd3af2eaca|2026-11-02|On scrum-1660: un-necessary
+1e61e5db89af2be53e8e05cf974c5b28dd11ed77|2026-10-28|Merge pull request #553 from YallaSystems/scrum-1687
+a7be07011c31271128fb290f8800573329bb26d3|2026-10-28|Merge branch 'dev' into scrum-1687
+17dfe268c1b7f2c8e51ceede8d65d67412d44ff4|2026-10-28|Merge pull request #552 from YallaSystems/scrum-1687
+ee00a24e246e2062f326944972f3ee8e777288e0|2026-10-28|Merge pull request #551 from YallaSystems/scrum-1680
+83d3e190060450824d46d9f2986d70dbc9d58e49|2026-10-27|Merge pull request #547 from YallaSystems/his-unavailability
+69e2c611b8d2292aafb86626e1fb25757a1341cb|2026-10-24|Merge pull request #545 from YallaSystems/stage
+fd93251a04c89eedfd4b33c85e24d94b8a54f47f|2026-10-24|Merge pull request #544 from YallaSystems/dev
+1e7044d389cb3f1d61fe042844bdafd45feae36d|2026-10-24|Merge pull request #543 from YallaSystems/hide-checked-in
+7a502f882dfc14871ecdd4ee41da6b60c670f151|2026-10-17|Merge pull request #528 from YallaSystems/scrum-1609
+82a8f85f606fd7869e0656a00b682a8f3b893af2|2026-10-14|Merge pull request #522 from YallaSystems/scrum-1554
+ed5fe30a87a807ef903b9885f1ad07571e7cb6cd|2026-10-11|Merge pull request #523 from YallaSystems/scrum-1632
+c8b52fed63b1bde26fa84cf683f87d78ae8f9847|2026-10-07|Merge branch 'dev' into scrum-1554
+20dc61f649aef1c310bc780842feb22afc13b0b3|2026-10-07|Merge pull request #514 from YallaSystems/scrum-1582
+88cc5598939c723bd0e08c16601ff7b7afa81828|2026-10-07|Merge pull request #503 from YallaSystems/scrum-1571
+ab616d9abe9fa5b945eca37d46e7ae87228f7ed2|2026-10-07|Merge pull request #520 from YallaSystems/status-selection-disable
+e78a90199d213b9ee34f1ee77337c36db234db43|2026-10-07|Merge pull request #521 from YallaSystems/his-hospital-override-disable
+a2e4b9d77a27d2795ae052ccc9048c076160f856|2026-10-06|Merge pull request #515 from YallaSystems/scrum-1598
+75a9e46edaf0cf750f57d0296a02d66e201dc489|2026-10-04|Merge pull request #512 from YallaSystems/revert-status
+6f3299f74f6e3e914f0787cb08c96687a4bbe897|2026-10-04|Merge pull request #510 from YallaSystems/slot-fetch-machine-rev
+f453b85765edbef1bbe6a196df05e330dfd51f71|2026-10-04|Merge pull request #505 from YallaSystems/scrum-1593
+6b42dabe199c5a5bee85b37b623cb4d2a4a53245|2026-10-04|Merge pull request #506 from YallaSystems/scrum-1590-re
+bad38bd20c4af4ae26a4306c546828c7e3b8da68|2026-10-04|Merge pull request #509 from YallaSystems/revert-no-show
+3ca8ff79b1cb36b75ed5557533ebff26a583f2e0|2026-10-03|Merge pull request #493 from YallaSystems/scrum-1542
+ef5d50b43622b8ec74a9a4ec619c0d685663e02e|2026-09-30|Merge branch 'dev' into scrum-1487
+c791abf47c8630f0ba33bdffd98ee1001fb691fb|2026-09-30|Merge pull request #499 from YallaSystems/scrum-1505
+63a1216cd218619f3f58a6d45e69bac560506084|2026-09-30|Merge pull request #502 from YallaSystems/scrum-1555
+be0a2788e7506d4a68e78a6093342921f7dd8b15|2026-09-29|Merge pull request #501 from YallaSystems/scrum-1561
+e77abc5b8d978fa479cf5574e104f528b243b030|2026-09-28|Merge pull request #497 from YallaSystems/scrum-1558
+12fe28146194aba0c5e597c5834bd54351fb8a74|2026-09-28|Merge pull request #498 from YallaSystems/scrum-1552
+86eab27774b2b9020b1fec45082fe589e0ef10cc|2026-09-21|Merge pull request #489 from YallaSystems/scrum-655
+8491a3f2f054568f8fb9067542381447a0426f68|2026-09-20|Merge branch 'dev' into scrum-655
+6e600f9cfbe07344c8148d7d98bb8069784e5c47|2026-09-20|Merge pull request #490 from YallaSystems/his-enabling
+a87e1dc58f176668df9fcf27d27056f9ff0550bd|2026-09-19|Merge pull request #488 from YallaSystems/scrum-1506
+f516cfd767d8a233aefc7e0386c63c8bac222696|2026-09-19|Merge pull request #484 from YallaSystems/scrum-1478
+2ab940577904be9714843df4ef77c699b0e3c73d|2026-09-15|Merge pull request #485 from YallaSystems/fix-refresh-message
+a309e21f935bc4f12d7dfc4beb294b0309c50802|2026-09-15|Merge pull request #481 from YallaSystems/scrum-1511
+192d73a6f0159483a028c4ffeead26307ba0bb90|2026-09-07|Merge pull request #471 from YallaSystems/scrum-1472
+b448d2b32c484c55ab168c8222958844c0725959|2026-09-06|Merge pull request #462 from YallaSystems/scrum-1264-fav-service
+92f8aa1c5203c9b6daa8c016682ca1f2cfae224e|2026-09-05|Merge branch 'dev' into scrum-1264-fav-service
+6143b4740aaeb8a1440c0b7064359010d8693101|2026-09-05|Merge pull request #469 from YallaSystems/scrum-1476
+8b81d1fbec44c0077c08637ea8fe945f7f2ba940|2026-09-05|Merge pull request #464 from YallaSystems/his-machine
+2b5cb1bd79471eadad0353ef1491b424869c6c92|2026-09-01|Merge branch 'SCRUM-1303' into scrum-1264-fav-service
+dc80e8e4da7caccf0b0f0082b30fc4e4af26a18f|2026-09-01|Merge pull request #465 from YallaSystems/scrum-1469
+76051e28ea20c2bf103974b855fd3587204bd4b1|2026-08-31|Merge branch 'SCRUM-1303' into scrum-1264-fav-service
+8f7a51d2a2fab552732d2cfc9261162bd9d7f981|2026-08-30|Merge pull request #459 from YallaSystems/scrum-1422
+f0096cc1505360669a3f615035f14eefee9a3bba|2026-08-30|Merge branch 'SCRUM-1303' into scrum-1264-fav-service
+319b584ef489abdf3c13f031d713bf709d6ee5bf|2026-08-29|Merge branch 'SCRUM-1303' into scrum-1264-fav-service
+29e0de7f7d0284bcf558c4ab4464ad1836adebd9|2026-08-24|Merge pull request #460 from YallaSystems/scrum-1408
+d03a3a106e829ddf199c3abe8744fd612a7fe619|2026-08-24|Merge pull request #453 from YallaSystems/scrum-1408
+79bd7dc350c3556f2c5f8842aa60d38284728d3e|2026-08-19|Merge pull request #456 from YallaSystems/stage-gender-fix
+9c39555713fa294ed5ccbb82fe4e3a7e486b7940|2026-08-19|Merge pull request #457 from YallaSystems/fix-one-gender-services
+818e842addcec5bbb2551b81a96697596e2710e2|2026-08-19|Merge pull request #455 from YallaSystems/stage-gender-fix
+dc8ecea0c89dc216646eb8db2608f8049c53c9e9|2026-08-19|Merge pull request #454 from YallaSystems/fix-one-gender-services
+8d280291821e945adbe603f90c38e4bcc4dd4574|2026-08-16|Merge pull request #449 from YallaSystems/scrum-1431
+23a49deb9823b72e2a392036e5dd0c3ca04171c6|2026-08-15|Merge branch 'dev' into scrum-1431
+3bd5a67ab3b2b9897950cc7830f51928da93eadb|2026-08-15|Merge pull request #447 from YallaSystems/scrum-1436
+2707b6809a5639fe83226ee0fc41ee7779b488e4|2026-08-12|Merge pull request #446 from YallaSystems/scrum-1425
+5d8b43fe44baa4be445fea82d7da8b25157bd1ed|2026-08-09|Merge pull request #442 from YallaSystems/scrum-1418
+7d2f080f32080ecba5c4a302f56fa8e86695071f|2026-08-01|Merge pull request #438 from YallaSystems/scrum-1395-notification-localization
+bab4db2cbcd05d355dd3da2d48fe758268ccb297|2026-07-29|Merge pull request #429 from YallaSystems/scrum-1378-medical-member-page
+c854209b7007ac8b7c69427acafc172dc50fdbf6|2026-07-29|Merge branch 'dev' into scrum-1378-medical-member-page
+4c63fa504e4cf23871ba132a0f7cc6e4c36f08f5|2026-07-28|Merge pull request #431 from YallaSystems/scrum-1378-medical-member-details
+646f1298d3d639815679b31515e02135778cd4cf|2026-07-28|Merge pull request #433 from YallaSystems/scrum-1378-medical-member-rota
+416cdb76803b44435e14ae4c00c9258fe5fa0f57|2026-07-28|Merge branch 'scrum-1378-medical-member-details' into scrum-1378-medical-member-rota
+5964ba48e521a09f2b94ca81b7f6b232057e7e3d|2026-07-28|Merge branch 'scrum-1378-medical-member-page' into scrum-1378-medical-member-details
+341e576a962b5c67046cacaa778fa2c33f86b794|2026-07-28|Merge pull request #415 from YallaSystems/scrum-1363-his
+aa1eb17ade4d436668f4e14b5bfff7131257fee3|2026-07-27|Merge branch 'dev' into scrum-1363-his
+dea70c996c4c39e4099eec9ba547f8601dc82863|2026-07-27|Merge pull request #423 from YallaSystems/scrum-1379-service-localization
+f47c7e5b3cb3a279bef028c8d0fe1ba2aee53045|2026-07-26|Merge branch 'dev' into scrum-1379-service-localization
+2ce48b3110dc288b39ea4da45c60ff657c452924|2026-07-25|Merge pull request #400 from YallaSystems/fix-teams-notification-prod
+2aa97ef19382fe0aa07005a85a052853c761459d|2026-07-22|Merge branch 'dev' into scrum-1363-his
+f99bf4cc4b7450185559273930647db15a593d0b|2026-07-15|Merge pull request #393 from YallaSystems/e2e/teams-payload
+9d6badc5110ff77877f7fca445f728fdc754d54d|2026-07-15|Merge pull request #391 from YallaSystems/scrum-1315
+68a86e8bef3f999bebb00bec5a75c7ff2cb34491|2026-07-15|Merge pull request #392 from YallaSystems/scrum-1315-session
+e773ca4e151bb4534948b5b60fff03c33294a38a|2026-07-14|Merge pull request #399 from YallaSystems/fix-teams-notification
+6b9897fe96ec4d5e813e75d5042b2f75693cdd83|2026-07-01|Merge pull request #385 from YallaSystems/scrum-1310
+d100d5c9ea9e9a81f2c647862292a137d4068a3d|2026-07-01|Merge pull request #382 from YallaSystems/scrum-1291
+8aabeb070679cafe1721a0b169a906781a560c78|2026-06-21|Merge pull request #378 from YallaSystems/scrum-1175
+45b65ebf746e7190f317d9b9fc458ca003fc0fe2|2026-06-21|Merge pull request #377 from YallaSystems/scrum-1175-appointment
+08137a9c28d6ae389f199794bad6eb0f52a5a982|2026-06-20|Merge pull request #380 from YallaSystems/scrum-1284
+aed7015389dc303ef414c3d7c490b0a44e79841c|2026-06-17|Merge pull request #376 from YallaSystems/fix-deployment-trigger-after-nightly-run
+4730817775ca6b1fc306307fc4b88b270823febe|2026-06-15|Merge pull request #375 from YallaSystems/scrum-1283
+b24bc13e4383f311ec71ab98f1079eaa4b497a77|2026-06-14|Merge branch 'dev' into scrum-1175
+4b57d654860c035f12750d65ca398ee499e807ba|2026-06-11|Merge pull request #374 from YallaSystems/scrum-1283
+4abecd55caec7fd4c2dbc0a54e510ac82546f4c2|2026-06-06|Merge pull request #371 from YallaSystems/e2e/playwright-schedule-fix
+f543525111ba1ebd431ef2c81041b309140b1eaa|2026-06-03|Merge pull request #370 from YallaSystems/e2e/fix-pipeline
+b2311cc1ad3a5da6ea65e8d207aedd95e56b64ef|2026-06-02|Merge pull request #367 from YallaSystems/scrum-980
+02db695e2bed227a5d9103d3307a6168678656d3|2026-05-26|Merge pull request #364 from YallaSystems/scrum-1244
+57a72838ce62d28681bee7d78f0c91b952df6949|2026-05-26|Merge branch 'dev' into scrum-980
+07ff7eeb45207c34f743447d4251c2399d51a13a|2026-05-20|Merge pull request #361 from YallaSystems/nightly-run/e2e
+4de0f2ad34b941c5cead0b2f20167f4ad4aaebc5|2026-05-18|Merge pull request #359 from YallaSystems/feat-scrum-1234
+90a4d3321284e58bf1e917180e296c349dbb2616|2026-05-18|Merge pull request #355 from YallaSystems/e2e/nightly-run
+001bb3e39330369ebe0e131e110e039261cae552|2026-05-17|Merge pull request #357 from YallaSystems/refac-scrum-1227
+5865d5ddbe7f90b3c101f0d088492ee70de89f6f|2026-05-16|Merge pull request #352 from YallaSystems/feat-scrum-1222
+1bd81cbe5141b8287e5f4a2862c00e542a1406be|2026-05-12|Merge pull request #354 from YallaSystems/stage-machine-id
+e06607c545c0efa553262f949cf364e51f38471b|2026-05-12|Merge pull request #353 from YallaSystems/machine-selection-for-doctor-service
+a988ae60f24a4a4e6277afaa77cfbcf9aac42028|2026-05-12|Merge pull request #349 from YallaSystems/fix-search-state-found-disabled
+21d9972b26de7fe846506b482f6877994183da0f|2026-05-12|Merge pull request #351 from YallaSystems/feat-scrum-1216
+aacd28151045723f74e0781bd11c838a29a13006|2026-05-12|Merge pull request #345 from YallaSystems/feat-scrum-1197
+c449a4d7f6e483ac8da6eff4533efc9a20d66662|2026-05-10|Merge pull request #338 from YallaSystems/scrum-1182
+f017db45bd3d3228e57492eebdad9761086c0620|2026-05-10|Merge pull request #340 from YallaSystems/scrum-1206
+e986955efb09dc8c0d5e83455687343d1eaadefe|2026-05-10|Merge pull request #348 from YallaSystems/feat-scrum-1217
+9f737338c319bf711e8bab7228174824c9bacad7|2026-05-10|Merge branch 'dev' into feat-scrum-1197
+d886d44d7fd15a9a9d3fcec942954c9243db3d16|2026-05-10|Merge branch 'dev' into scrum-1182
+cb64d916ae99a73fe3b4a337cfa7e560c07d573a|2026-05-10|Merge branch 'dev' into scrum-1206
+8be8bc80563d4b7dd9d81a70fc3eb6d68cc78b1e|2026-05-09|Merge branch 'dev' into scrum-1182
+8efa026206bf3756321ece1e3b950eaa50baee83|2026-05-09|Merge pull request #339 from YallaSystems/scrum-1204
+cece8972cd166f12dfcfac8b8552206fc9b7e2bb|2026-05-09|Merge pull request #342 from YallaSystems/scrum-1214
+c23c96d6439775562d9daa04e985fcbcb1b848e8|2026-05-05|Merge pull request #336 from YallaSystems/fix-env-example-branding-
+db75dfbc264ae900898a4bd66f49cdf628da4570|2026-05-03|Merge pull request #334 from YallaSystems/scrum-1183
+c870727f50687d5c5e5a2822304cb77dbabd8536|2026-05-02|Merge pull request #330 from YallaSystems/scrum-1153
+0ce1e2709a0db94ef829860f3f02a21391d1a5da|2026-04-29|Merge branch 'dev' into scrum-1153
+9a5a477ebccfd6a8d3a554923c91acab1899ae83|2026-04-28|Merge pull request #327 from YallaSystems/scrum-1154
+5d5d1f95c802e8a52d0f5245722b5fb98094800c|2026-04-21|Merge pull request #324 from YallaSystems/fix-key-prop
+7553ca6361d6463379df1969f36c030c6388cb10|2026-04-21|Merge pull request #321 from YallaSystems/scrum-1148
+c55edc920f26f37df0be9dacd14587a6f51c5cb6|2026-04-19|Merge pull request #318 from YallaSystems/scrum-1145
+493e30cff8a6651f85e4b2723ae20cde4bfdcea4|2026-04-19|Merge pull request #317 from YallaSystems/scrum-1145
+b3b24cac3c2f53bf8c5a4f1d9abb9ef43c8c0d08|2026-04-18|Merge pull request #315 from YallaSystems/fix-security-admin-user
+f8aa272c7b43ae196c9001f01c7a57e71ba77e45|2026-04-14|Merge pull request #308 from YallaSystems/scrum-1108
+1b333f3bed32b5b956866008b2540810069e4fee|2026-04-13|Merge pull request #306 from YallaSystems/scrum-1109
+f4a34d2f53c10f28cb263b822e87e68e8965da62|2026-04-11|Merge pull request #305 from YallaSystems/scrum-1100
+6bbafd40fbce1f4431178777af97d81058c47c58|2026-04-08|Merge pull request #302 from YallaSystems/beta-badge-on-user-manual
+04dca4738d6cf75355c062032e64a9d16239c05e|2026-03-31|Merge pull request #292 from YallaSystems/scrum-1073
+07757e98ab45c138bfaa3109c01769d035499d82|2026-03-28|Merge pull request #289 from YallaSystems/scrum-1074
+902d977c883196b34d880fd86efb0c9c0287ef34|2026-03-15|Merge pull request #288 from YallaSystems/merge-main-into-dev
+143ccc952e824346cf19b02baf2a212e34f46410|2026-03-14|Merge branch 'main' into merge-main-into-dev
+de18cc7b499822e754e3ab67f5be3d3650447786|2026-03-14|Merge pull request #286 from YallaSystems/scrum-1053-domain-based-cookie
+0af9134d3890e4b59930e700f6228fbadaebed8d|2026-03-10|Merge pull request #282 from YallaSystems/scrum-1046
+ceffbc55eb821204229a9c2d34bf4c546560f86d|2026-03-07|Merge pull request #276 from YallaSystems/e2e/scrum-1003
+53b09f1327e8dd65343811295916e2468606e89c|2026-03-03|Merge pull request #280 from YallaSystems/dev
+ad0dff428b6f89340904bafb3ed9f698c06a8517|2026-02-24|Merge pull request #273 from YallaSystems/scrum-1001
+f43c4a88f66d25f1d1418a5a2208353115200f26|2026-02-23|Merge pull request #274 from YallaSystems/scrum-1005
+25d7205cad3486ad7463c229981d5338e349d607|2026-02-23|Merge branch 'dev' into scrum-1001
+0eb2f072898f02b5f1d9f466e9c46e61dd840fae|2026-02-23|Merge pull request #271 from YallaSystems/scrum-984
+55a229cc0c450f066a12755b7406044e80620a86|2026-02-14|Merge pull request #267 from YallaSystems/scrum-972-weekly-preview
+9ef951aeaa04578093cee9c8b8a53cfd00de4a01|2026-02-11|Merge pull request #266 from YallaSystems/scrum-978
+dd737abb7ae1a13653a3fb345272de26baceb3c7|2026-02-10|Merge pull request #265 from YallaSystems/scrum-972
+3ca37c604e6fa688e97a3369ab927b04df6b8b80|2026-02-09|Merge pull request #263 from YallaSystems/scrum-965
+94d9e20106b20fbe7bed4c9146733f544de28112|2026-02-08|Merge pull request #264 from YallaSystems/scrum-973
+fa57cb6435a478b62199810f735846a758337bce|2026-02-03|Merge pull request #261 from YallaSystems/scrum-919
+16831dbb1b7c2103038927de0116cd8bb94e5e98|2026-02-03|Merge pull request #262 from YallaSystems/scrum-963
+474b6057f8bdb448c0959ebc6703341e1b7304d4|2026-01-26|Merge pull request #250 from YallaSystems/scrum-904-department
+63fcf09999c4865fe8936dbd3b3688f314f75a0d|2026-01-26|Merge pull request #254 from YallaSystems/scrum-903-machine-group-machine-translation
+1737b645e19b7f44fe0a458ce03abd0f6d877531|2026-01-24|Merge branch 'scrum-904-department' into scrum-903-machine-group-machine-translation
+db2d777b0ac7f5c92a6c0ef21fa7526e03ebec22|2026-01-21|Merge pull request #251 from YallaSystems/scrum-904-service
+e8b469c539100088b47953201d677af39fc1f608|2026-01-21|Merge pull request #253 from YallaSystems/scrum-904-banner
+0308664180f4a85fa33afa82df909e7c3f13dd71|2026-01-20|Merge branch 'scrum-904-banner' into scrum-903-machine-group-machine-translation
+ecdb570f75976bf8304d227331178eacc38860fb|2026-01-17|Merge branch 'scrum-904-department' into scrum-904-service
+0f59bc5726d6de5e370137f29b23ea9b3979f319|2026-01-14|Merge branch 'scrum-904-department' into scrum-904-service
+809dca2ce621aba458129d6656078c1a8f2f5261|2026-01-14|Merge pull request #239 from YallaSystems/scrum-888
+e272eaf7bb77cd071f67cbf30718335a86f6dd80|2026-01-10|Merge pull request #248 from YallaSystems/scrum-845
+c8e3abf6642b8f0ba0de20815c6b641ec191b980|2026-01-10|Merge pull request #246 from YallaSystems/deployment-condition
+da26be669b71b0381aa45f4630c91bab4edc5553|2026-01-07|Merge branch 'dev' into scrum-845
+f04b5c0389b70cf1c22cd50781cb4ac38fe38414|2026-01-06|Merge pull request #244 from YallaSystems/fix-routes-on-the-OTP-send
+52bcfd4f38405d1c45fab0c9d4cd0b8983e827da|2026-01-06|Merge pull request #243 from YallaSystems/referer-origin-on-request-header
+c44aee36f0eeb098a977619bbced9ee7bed3645d|2026-01-04|Merge pull request #234 from YallaSystems/scrum-840
+4adbdc71de5567a1fb902f06cac9a57932f88b10|2026-01-04|Merge pull request #238 from YallaSystems/price-required-when-price-given
+15b3daa4b8c886003a4d533dee1bc0089a528fab|2026-01-03|Merge pull request #237 from YallaSystems/scrum-804
+5fab3601ee2f732d9cdbc4767db9099784cf4014|2025-12-30|Merge pull request #236 from YallaSystems/scrum-867
+b6e7ae2edb7ff4f21ae7a0d3b3d5da6da1c5159a|2025-12-29|Merge branch 'dev' into scrum-867
+448743e7691a211c2896d11e66bac940eb2036c3|2025-12-29|Merge pull request #230 from YallaSystems/guest-contact-info
+5202cfbea9f88f0ef5d9d6af540851c9fb2314f1|2025-12-29|Merge pull request #235 from YallaSystems/schema-validations
+1883ca0cd287162c7a21a0596627c5bba5ae4e05|2025-12-27|Merge branch 'dev' into guest-contact-info
+85bd9913dd215a71e106b4b3b4f0ac8dd9003503|2025-12-25|Merge pull request #225 from YallaSystems/scrum-846
+d0335578a7b099fe1aa9c0835b985ae652bffab8|2025-12-25|Merge branch 'dev' into scrum-846
+1e8fb5947cf68d586a24c3070361e6330058cf20|2025-12-24|Merge pull request #224 from YallaSystems/scrum-832
+e47d2828c49909e1738420692c401b70cb7fb063|2025-12-24|Merge pull request #229 from YallaSystems/scrum-842
+cb9d59fc930aa17d12049ed54d242cf612da3883|2025-12-23|Merge branch 'dev' into scrum-832
+904598a68fbac055427a278eac2210353be4da1c|2025-12-23|Merge pull request #226 from YallaSystems/scrum-782-revamp
+cb83cfea103c208f59e7032813c43494e0c5fdc5|2025-12-23|Merge pull request #217 from YallaSystems/scrum-820
+74ac7e29f0d537b66a3fc676d46234cd100f530e|2025-12-22|Merge pull request #227 from YallaSystems/scrum-779
+3270e1713a75668d54886dc9a7c4bf1ef1eb1075|2025-12-18|Merge pull request #218 from YallaSystems/scrum-824
+c8e00558e1cab443cfae13ff78c71d585d40366a|2025-12-18|Merge pull request #219 from YallaSystems/scrum-825
+7b1c7bfb0803931b4a66618bd06307bb8b5d5014|2025-12-15|Merge pull request #216 from YallaSystems/scrum-817
+643da43c3eb7805aa3f7129d066815e5b7706a6d|2025-12-14|Merge pull request #215 from YallaSystems/doctor-hospital-bio
+277400ee48cbcf655ded887cf4fef66fb5bccf50|2025-12-10|Merge pull request #210 from YallaSystems/scrum-803
+c086a6a853b44dcea15c6b23ab7f95b27a0d8fcc|2025-12-10|Merge pull request #209 from YallaSystems/scrum-794
+04de8dc619937a5eb0fd672670011de4c5a1963c|2025-12-10|Merge pull request #207 from YallaSystems/scrum-772
+9ca867040a8ce26e81f8ab71b4a37b1b91c2b615|2025-12-08|Merge pull request #204 from YallaSystems/room-list-fetch
+3893f4d510241df0487d5412221b687c658c7edf|2025-12-07|Merge pull request #203 from YallaSystems/vulnerability-fix
+3447cbc682050f911380419b134f421f3f5d389f|2025-12-03|Merge pull request #196 from YallaSystems/scrum-664
+cb5821b8ad0d8b0340b4373acf9386233cbc074f|2025-12-03|Merge pull request #198 from YallaSystems/scrum-750
+9c547c75fed8b0a5edb985ef585df2908280e15e|2025-12-02|Merge pull request #200 from YallaSystems/scrum-754
+23fd2a5d0f4d2abdadb31bea34786ab280dccb02|2025-11-30|Merge pull request #195 from YallaSystems/scrum-723
+f6ab0b282806d8063dd1bb534f134111bce85880|2025-11-29|Merge pull request #188 from YallaSystems/scrum-375
+dfb3337b69881e0e74e56f2b289361b7148a7f73|2025-11-27|Merge pull request #193 from YallaSystems/staff-country-code
+61750f07cb96eecf769d6fcf9a9710c0b0e7c6e0|2025-11-25|Merge pull request #189 from YallaSystems/truncated-list
+ed39b18658150c08b5999da5dcc7b2eb237fdc66|2025-11-23|Merge pull request #184 from YallaSystems/scrum-718
+4a922f449344e613093694e2491e0316857a576d|2025-11-22|Merge branch 'dev' into scrum-718
+e3e69070b973cc800e695719b9d3aebe79c25719|2025-11-20|Merge pull request #181 from YallaSystems/scrum-374-room-schedule-revamp
+1fddb96a2bd05de1284222555bba7f5dd7ed00a9|2025-11-17|Merge pull request #180 from YallaSystems/reflect-rota-on-room-details
+27a22a8f42c4e4b66e19b10946949e02e8f29a69|2025-11-16|Merge pull request #172 from YallaSystems/scrum-374-room-schedule
+9c09f43696e281c9749eb504ab2fc23ac780d14f|2025-11-15|Merge pull request #176 from YallaSystems/scrum-675
+b2bbc5c9d95e41ba799e48c2488a6d4ed8e7345c|2025-11-13|Merge pull request #174 from YallaSystems/scrum-676
+74ac36faf4d8432d7050848e214c82fd89880396|2025-11-13|Merge branch 'dev' into scrum-675
+0ce0385b020240cc78d089942d277d07ce1f3449|2025-11-06|Merge pull request #166 from YallaSystems/department-by-hospital
+f3decc042e668242148edcc1da3a319e264b1bb2|2025-11-04|Merge pull request #160 from YallaSystems/service-populate-regardless-of-status-on-booking
+f373252f9d9ce6cb15c921b7bb9adb62762ca180|2025-11-03|Merge branch 'dev' into service-populate-regardless-of-status-on-booking
+c1fe88060cf2b5ee77bbda783050c1d6a64aaa25|2025-11-02|Merge pull request #155 from YallaSystems/scrum-617
+020df1dffefe30db94119cd1e13c2345b7f6b2cf|2025-10-30|Merge pull request #151 from YallaSystems/display-time-on-appointment-confirmation
+868a711443023a50b8411be81def873fbc654a3b|2025-10-29|Merge pull request #133 from YallaSystems/scrum-607-guest-account
+8a1e38f51cd874efd67034c3a5fb8bc7208fb6a1|2025-10-29|Merge branch 'dev' into scrum-607-guest-account
+e8a07692e1661aa2b583bfc0cc88fc16be5c40c1|2025-10-29|Merge pull request #126 from YallaSystems/scrum-593-dont-populate-past-time-slots
+491b93ad148ed51cae72130ceda9d2882b7638ed|2025-10-29|Merge branch 'dev' into scrum-593-dont-populate-past-time-slots
+9de768b4e9188b0196a29071010116693b7e4261|2025-10-29|Merge branch 'dev' into scrum-593-dont-populate-past-time-slots
+cebe78c7872eb409bf545ab20227c547fa00eb76|2025-10-29|Merge branch 'dev' into scrum-607-guest-account
+c4af0d68bf3ce26c43c9fd9fb18c4daf0b6ee110|2025-10-28|Merge pull request #128 from YallaSystems/scrum-591
+d91eead1457f6f7f95a784b1e752b2408f68edf1|2025-10-26|Merge pull request #123 from YallaSystems/scrum-575-logout-after-updating-user-password
+7a2e4bc9c87bc12e4c0bda85d73b759f3c029f73|2025-10-25|Merge pull request #121 from YallaSystems/brand-on-machine-group
+09f7bb8b4d3d5956906346f31e76b1c3712a6238|2025-10-22|Merge pull request #119 from YallaSystems/scrum-567-consistant-selector
+3c31b3d0eee5b04e9b0396e6a2355cd6b98100f8|2025-10-22|Merge pull request #117 from YallaSystems/scrum-558-2fa-enable
+faafe118ebd9553243e2deabeb6dd0a305966046|2025-10-22|Merge branch 'dev' into scrum-567-consistant-selector
+778a1e028e4a996e3623de78bb74bc1cef77aa81|2025-10-21|Merge branch 'dev' into scrum-567-consistant-selector
+c0acae962d05ea0420ce5ccd8b94c78a60f4d40a|2025-10-21|Merge pull request #114 from YallaSystems/scrum-552-doctor-service-created-onboarding
+2bda34c464f06a18f46340c9f31edc5c83d3f293|2025-10-20|Merge pull request #115 from YallaSystems/scrum-566-hospital-enhancement
+ba9d769d13718940de9de8e7f0946ce42b63d590|2025-10-20|Merge pull request #93 from YallaSystems/434-service-form-issue
+190b74f9db6926d12fce60d7be275a8d07a1e410|2025-10-16|Merge pull request #113 from YallaSystems/scrum-555-confirm-status-on-status-badge
+cc3841fc7d03da3f01806a0d7e7ea76d5f590b18|2025-10-15|Merge pull request #105 from YallaSystems/scrum-547-appointment-edit-logic-revamp
+3a4805fe2be66d9d5d3c98dbb3a8383e7a2cb6ba|2025-10-15|Merge pull request #101 from YallaSystems/scrum-545-slot-unavailability-ui
+360af9e0d3db6191bcf9d98942a1ba1d36b2e889|2025-10-12|Merge pull request #99 from YallaSystems/scrum-408-hospital-selection
+32a2f360f442a33b4264caff0efde5e1738e2052|2025-10-11|Merge pull request #95 from YallaSystems/env-update
+331b9d3f0c6dbe1e1f3f26460ba63ecbf5fca569|2025-10-07|Merge pull request #91 from YallaSystems/machine-required
+b724435daa0a9d858f7c5f11cf4b6fd60823e4bb|2025-10-07|Merge pull request #84 from YallaSystems/scrum-434-service-qa-fix
+78a81ee6502440cfba4d73a34b003bcc134cda82|2025-10-05|Merge branch 'dev' into scrum-434-service-qa-fix
+8209ef8f8de7dd5bed1eeb9924524cdbfa8aa9a4|2025-10-05|Merge pull request #83 from YallaSystems/scrum-515-patient-info-refetch
+54465d5be9659fe5d4a54ca6bf9dc3ad21613567|2025-10-02|Merge pull request #79 from YallaSystems/scrum-412-machine-ui
+f093fdb6b40fd73b3ab93474808f181fb901c052|2025-10-02|Merge pull request #75 from YallaSystems/rota-presentation-fix-populate-date-month
+038c2c8dbfc67482a9aad0ec31546240bbf2c84c|2025-10-02|Merge pull request #77 from YallaSystems/scrum-412-machine-fix
+dce68426c1b62b648c9656b5fd736d38aae035ce|2025-10-02|Merge pull request #78 from YallaSystems/machine-selection-optional-when-there-is-none
+9c2b229f8717fb3f3ea6866acfc51261a90a0891|2025-10-02|Merge pull request #71 from YallaSystems/phone-number-selection-existing-user-phone
+406cad6bcd61b4f883bd9fcb52e0262c4a299233|2025-09-29|Merge pull request #67 from YallaSystems/scrum-470-double-scrollbar-issue
+18c41b8fa85dff9c2d348f0d7821e358f46e0b27|2025-09-29|Merge branch 'dev' into scrum-470-double-scrollbar-issue
+785b72607b621fdc500c52a6f81af93b3b050507|2025-09-29|Merge pull request #65 from YallaSystems/scrum-449-serviceId-optional
+8664a7e3ae14fd99baef2fde99a82b02e4263a1d|2025-09-29|Merge branch 'dev' into scrum-401-appointment-create
+e70d086c41e6415be160e8cbe83e1a4f5364dba2|2025-09-29|Merge branch 'dev' into scrum-449-serviceId-optional
+68587389030ede0cc0a7a680b0cd9ba7b6f3853b|2025-09-28|Merge pull request #64 from YallaSystems/scrum-450-create-machine-if-not-fpound
+1b1cc99fa2e2d69c86c3d2e325bb82958bc01d61|2025-09-28|Merge branch 'dev' into SCRUM-401-admin-web-appointments-list-page
+fbed00747fd20d5b41c52ed3989d98c94ac53613|2025-09-28|Merge branch 'dev' into scrum-401-appointment-create
+d3754332229eafbbfaf39baf42456ce0290e7f62|2025-09-24|Merge branch 'dev' into SCRUM-401-admin-web-appointments-list-page
+59d409e70fda2ee2290b837692da9eb0ff575e22|2025-09-24|Merge pull request #53 from YallaSystems/scrum-421-machine-group-on-machines
+de5deeea99d5c39db7604093ae68f2dd913a8d34|2025-09-23|Merge branch 'dev' into scrum-421-machine-group-on-machines
+6a69fbfec4030c2b35de559e8096a55bfbe41bec|2025-09-22|Merge branch 'dev' into SCRUM-401-admin-web-appointments-list-page
+c592af7f6c3cef704b471c0c281e94f26f12a1f6|2025-09-22|Merge pull request #52 from YallaSystems/scrum-421-machine-group-crud
+c2d200126d924f1e333388140a18de0610ba510e|2025-09-22|Merge branch 'dev' into scrum-421-machine-group-crud
+fc43c399d1692b4ca2d5fffccc5b53fb0ad6aed2|2025-09-20|Merge pull request #46 from YallaSystems/scrum-394-service-list
+1a583e66093834fed1ba769344843fee4637ce82|2025-09-20|Merge pull request #49 from YallaSystems/scrum-394-add-edit-services
+9649d68d623f96d166011c989195ea5fb9fe991a|2025-09-14|Merge pull request #43 from YallaSystems/fix-room
+7a250d38e9ca2a0d2d5cace7b5994b74a3b796a7|2025-09-14|Merge pull request #41 from YallaSystems/scrum-350-machine-edit-update
+80fee7815c9d25b4a1ab0053ddc74f66c65b1ce6|2025-09-09|Merge pull request #36 from YallaSystems/scrum-350-reusable-component
+207494b1896906e1992878347a34e47594381c6b|2025-09-09|Merge pull request #40 from YallaSystems/scrum-350-machine-crud
+87512b28bc1af6ecd9eed7a7200ee743b8d6a842|2025-09-08|Merge pull request #39 from YallaSystems/scrum-370-flag-issue
+48834e2d54e852b3a4e8324daf93008d3991388a|2025-09-07|Merge branch 'dev' into scrum-350-reusable-component
+70b741d19bbc483b5c59b226baa84e615c0bfd6b|2025-09-06|Merge pull request #34 from YallaSystems/leave-fix
+a233ce9254b3a463163150aa6e904e3de2dc1b6b|2025-09-06|Merge pull request #33 from YallaSystems/loading-state-on-rota-create
+6805fbb47932d39db1659716b8c8d7192900d394|2025-09-06|Merge pull request #32 from YallaSystems/loading-state-on-rota-create
+5d2f4c9ca500c7771c1ff3302aba636c571cfa29|2025-09-06|Merge pull request #30 from YallaSystems/wip-existing-stuff
+7d10becc9982ee78366477290b8ee4401c8e6e11|2025-09-06|Merge pull request #29 from YallaSystems/scrum-251-leave-management
+f3fe52b549c0703ac493eedb27647443e83cac30|2025-09-03|Merge branch 'dev' into scrum-251-leave-management
+fb66228d92abe60d1fd38f5f269d4a2e178827b5|2025-09-03|Merge pull request #19 from YallaSystems/scrum-251-staff-revamp
+f61a5f50e6513c7fb35db7cb053e7f65ec4feddb|2025-09-03|Merge branch 'dev' into scrum-251-staff-revamp
+fdc01d821a2d2849df6f96a4aaa5a0260c73e0af|2025-09-03|Merge pull request #23 from YallaSystems/scrum-251-rota
+628c5d2602fbee502974e704296db89c146ee73c|2025-09-03|Merge pull request #26 from YallaSystems/scrum-251-rota-creation
+c15348b33ba271445975f6f42309bbac9dfca974|2025-09-01|Merge branch 'scrum-251-rota' into scrum-251-rota-creation
+92a3155f9cc119adc7c992ac6fe26729da97dcf9|2025-08-26|Merge branch 'scrum-251-rota' into scrum-251-rota-creation
+1c41852f8fce770cbaacb3f09a6d15d73aa2b12b|2025-08-25|Merge branch 'scrum-251-staff-revamp' into scrum-251-rota
+7fa5ff6f32d29457e4afe5947a364daeaaabfdc4|2025-08-25|Merge branch 'dev' into scrum-251-staff-revamp
+b7a04116c00a9538ab8c13f0e143a29d20af83bb|2025-08-25|Merge pull request #22 from YallaSystems/scrum-277-refresh-token
+1b95c6967dbe49594a6f88a7639c80238e5f3ee6|2025-08-19|Merge pull request #21 from YallaSystems/scrum-244-sidebar-revamp
+e43dc3a9149d3b905284f45961a231c913843575|2025-08-19|Merge pull request #17 from YallaSystems/scrum-257-global-hospital-selection
+5dc94dc30bb20a5b7f2f2952ad2fdb80e4974863|2025-08-18|Merge pull request #16 from YallaSystems/scrum-244-sidebar-revamp
+a0c15867979dabda71b6a3b3704dbb6f32cb23f5|2025-08-17|Merge branch 'scrum-257-global-hospital-selection' into scrum-251-staff-revamp
+ffe2b20ce6ff4978292bf9634213986339b51f4a|2025-08-17|Merge pull request #18 from YallaSystems/social-login-feature-flag
+2aabbede1d5d8128691bfa0cdbbcacff71eb9105|2025-08-17|Merge branch 'scrum-244-sidebar-revamp' into scrum-257-global-hospital-selection
+8542a2153a5a7d744cdc0f81dab65bb274961f39|2025-08-17|Merge branch 'dev' into scrum-244-sidebar-revamp
+f763df1619c4c84db23bfb566a165b9247b7f90d|2025-08-17|Merge branch 'dev' into scrum-257-global-hospital-selection
+d40fe843a76cc66705d083e041a0d791fa4c3902|2025-08-17|Merge branch 'dev' into scrum-244-sidebar-revamp
+963ff5b9865bee35f8ee23b2595b7698d1a4011d|2025-08-17|Merge pull request #13 from YallaSystems/scrum-197-feature-flag
+3f252c824b99b919ca19d8ac14e50c704d3267a1|2025-08-17|Merge pull request #15 from YallaSystems/scrum-197-feature-flag-imp
+652b114db74f648cb9b6ff625ae133f94411a1b4|2025-08-13|Merge branch 'dev' into scrum-197-feature-flag

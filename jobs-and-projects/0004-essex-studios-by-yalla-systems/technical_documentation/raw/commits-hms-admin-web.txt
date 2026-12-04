@@ -1,0 +1,910 @@
+77fe4e8431ab0dd07725315b009abb06f56ae14b|2026-11-02|fix(auth): fix zombie sessions from invalid tokens
+742cb362cd74af6c3204998f8105170a531d7e1b|2026-11-02|index on scrum-1660: 54efa0c8 refactor(session): replace useSession with useEffectiveSession
+a15dc54f56181e3b06ab96e712d5a0d834532968|2026-10-28|feat(appointment-slots): add doctor service slot handling
+d838db7e0ac1866edd2506478b4308c66651660f|2026-10-28|feat: add currentDayAlterData kept slot handling
+9d5c3cfda0891c6c38cd7ec4df3d5dc29393edc5|2026-10-28|feat(appointment): add overrideMachineIds prop
+a7dbf9c51316ea1d0f5bc4041baa4122587d4b8b|2026-10-28|feat(appointment): add machine id override support
+99eaff1f0833a8c96b010117e9b4e53dc552a376|2026-10-28|feat(appointment): add machine ID override support
+f8cd4a825512016dbfaec4eb4aae5120f338327e|2026-10-28|feat(staff-rota): add staff role and pass to profile navigation
+54efa0c8b444dc77291dcc01e17723c269a298db|2026-10-27|refactor(session): replace useSession with useEffectiveSession
+fc5266530b413c950398d3b98213d5a9b51d8b9d|2026-10-27|fix(auth): fix auth blank screen on sign-out, refactor session invalidation
+70310883e3ea085737611c86f7912c09bf042935|2026-10-27|chore(use-current-session): remove refetch interval
+047f0e56f76488c983565c3e2adb27b251c6f56d|2026-10-26|feat(appointments): add his slot unavailable reason and translations
+8350b9e9c86398481fdac5f1149683fd984c73cc|2026-10-25|fix(auth): reject client token updates and add cache
+d0f534cac6a39831a9bf0ce04f3414dc5b24a133|2026-10-24|chore: update checked_in filter to confirmed
+26ff065e8cc124848e8a5f13a4ad194b52c66aab|2026-10-24|refactor(auth): add outage-aware sessions and server-side refresh
+591a617879e245b003b2c960f496b6bac560a2e7|2026-10-19|fix: correct auth session handling and add vitest tests
+366f094126517d21d813d2ad3ca9cc58e452d2a9|2026-10-19|fix(auth): fix auth session and add fallback logic
+38f8460e6c7fa60ce081da7a8339392264c89fa9|2026-10-18|feat(auth): improve session resilience against transient outages
+88cf8c4f7b433e2f9995672b330cc8edddd6236c|2026-10-17|feat(appointments): add auto refetch for pending confirmations
+72140a2739bc0be7a7597f42ab99b4a9eb002249|2026-10-14|fix(resource-calendar): fix past selection checks
+efa26d3aa86c300c5249a1d5727c916fba06869d|2026-10-12|style(MappingSuggestionSelect): adjust selected label alignment and add max width
+cf689cc44977484f377f38d9d92e07cace965cf5|2026-10-11|Fix rescheduled appointment log message format
+fc5459d7d4500eb90be7c39da2d373d189da94e0|2026-10-11|Update rescheduled message format in Arabic
+20558a7f9fe02587cbb700023fbbfa1c44cc48ca|2026-10-11|feat: add rescheduled appointment log support
+f95d36db5400f47a1eec0a48a3722ed4972be821|2026-10-10|fix: correct override permission checks and props
+b0893e0a5f2d74f9878e2b35fc4f945bec0bc9de|2026-10-08|fix: block override for synced HIS hospitals
+df2f8a0e7989ff89e99108e969cd38c22afffc39|2026-10-07|feat(appointments): add override booking flow for past/custom slots
+3ebb1e5aa5794f3b4a5091402d3fc76871ceb8e6|2026-10-07|fix: adjust urgent warning threshold to 1 hour
+d47eda3273287bd8a72fa23d712b512c534415c1|2026-10-07|feat: add loading skeleton for mapping load
+c956f7d3390000a1c77ce79ddb52d003689b40ee|2026-10-07|chore: hide the override button while loading the mapping data.
+5cf9f1bd0fda75127a59bcfaf82dbfbeaa571cc7|2026-10-07|feat: overhaul session expiration notice
+9090b0eb1eeeba76be7f8b5974efb8fa08ed545e|2026-10-07|refactor(hospital-mapping): extract util and clean up usage
+dafff8b8b42925f2bfcfd2de1e8935093aacb888|2026-10-07|fix(searchable-select): improve disabled handling and hide expired option
+d48317319c5a2778cb426a9da38d83f35dea4f39|2026-10-07|fix: move DEFAULT_EXCLUDE_STATUSES out of api layer
+906158303ba11e3ae99c09a214c1aa0bd82f15cc|2026-10-07|refactor: use hidden for booking select options
+b52e313b3d94aa12faee9d56f3082caf36cbd2f5|2026-10-07|feat(searchable-select): add disabled option support
+f986beb67824b3764cc3872905f89512fadef966|2026-10-05|refactor: use DEFAULT_EXCLUDE_STATUSES in appointment filters
+191db32ff66d42b0bd5aeb0256d56f4a5bc6ae1b|2026-10-05|feat: add excludeStatus filter for appointments
+eabd13f6f00d4c7abad8c8c502c52ebef68d8878|2026-10-05|fix(bookmarks): add hospital ID to queries
+e0a19e65995d867d2b3330b2f099f169530bbda5|2026-10-05|feat: add logout button and improve time formatting
+d473c7d2b04c089dc505cf86fcb578caaf99858d|2026-10-04|chore: remove deprecated booking status entries
+b4ade15e0556711bce4a9beeacd2789334dca0ec|2026-10-04|chore: added expired status on the status selector on appointment edit.
+2447813c5149ee1e687d328738ec83c6543d8f4c|2026-10-04|feat(schedule/appointment): add machine ID support
+b96b25dfcc29927ee965345f9abf40d7cac0681a|2026-10-03|feat(appointment): add expired status and update ui and translations
+7500cc717c82ef6bdf5aa4b276f8b2a4068ee178|2026-10-03|feat(appointment): add machine id support to slot selector
+793126edcbb488370b09c13379fb4403686a9a7a|2026-09-30|fix: add loading check to his management warnings
+b16b7209c97a536b7c8530bd931d3166b78d6375|2026-09-30|fix: clear search query when updating mapping type
+9c57e0f41f06ecd6f1f71fed793eeb20f7086ea5|2026-09-30|fix(his-management): correct mapping warning and row disabled state
+012dfe8234fc3e8d0e63163e097f0569f1af1ffd|2026-09-30|fix: update session query key and add time display
+73fbb30e66b7ef9d418e9b723e09498249496590|2026-09-29|feat(machine-group-selector): add clear selection
+6acb2c314d0c68e75a2489acbbda360410f2a025|2026-09-29|feat: add session expiration tracking and notifications
+ff95b2cf5cfde9c73c04d6be24f4e12598c4620d|2026-09-28|feat(his-management): add loading state and success toast for sync
+b6cacafb4e6ece461f1f2c9ad1ea04a557bad9c6|2026-09-28|style(calendar): add 0.8rem font size to time slots
+f2785917ba4d264150cd6e53e81e0bb2fe8e2ffd|2026-09-28|style(calendar): adjust event and timeslot styling sizes
+6e30c01082a7aba1eb5991d1857126c64df5d85b|2026-09-28|feat(machine-groups): add replace with machine group option on delete
+a5071e7cd3f16ad453d715fd160c783a7b96a173|2026-09-28|refactor: clean up hardcoded columns and formatting
+defb225392ef2ba775be0eeaa68e0f75687221cc|2026-09-28|Fix JSX syntax for Switch component
+3f31a0ffb26d531c436d9e8eab87159662d0d275|2026-09-28|build: update phone parsing and fix translation typo
+43f354d388e9254813e53d19f569162228aa3bac|2026-09-27|style: clean up commented code and adjust dialog overflow
+5c2756980035ee780ffe30219550d5d7cc87161f|2026-09-27|feat(machine-group): add replace with group option on delete
+3fc07ec8894899d144d96990a4eb961d6966eb8d|2026-09-26|chore: comment out stats block components in detail pages
+3b98755ebfe3b315f9e4a8045bfbb7a97d929339|2026-09-26|refactor(ServiceSearchList): adjust loading, empty and end-of-list states
+dfebbae3ba0331a8f426a1c57dd847adbc08338b|2026-09-26|fix: adjust popover usage and remove unused code
+e460edfefe5071751d294ed28db5e1212203da14|2026-09-26|chore: allow user to mark as completed when it is checkedIn
+3a1eff48f7c0f8cc435108a0fc979a7b1434c650|2026-09-23|feat(appointment): add no_show and unknown statuses
+62dbdfe3dab2ffb6f42643c0900fc79aa99b8dea|2026-09-23|Fix translation for 'noShow' alert message
+41f89973b7bb2292dc5ffb7f085c04d6327e31f7|2026-09-23|Rename CheckedIn to Checked_in in status styles
+685e477e9a6109b5cdd96a1449682619b737a411|2026-09-22|feat: add checked_in and rename expired to no_show
+4bb243eef6dc79b485cdf081f3156154b2beca90|2026-09-20|chore: added the hospitals link back to the sidebar.
+d0b1d2c06de467df7fcd811f8cbf4436144f9a1e|2026-09-20|Update currentPage calculation to ensure minimum value
+bbadca215329d87c10742b189f725e44f3e3675a|2026-09-20|feat(hospital-form): add submission state handling
+5e7bc71f4a5fc9777aad60b3bd2b99f3ca850b08|2026-09-19|feat(admin sidebar): control HIS nav item visibility via feature flag
+19927d4426f21e4d46552e676cb74e19e0104b27|2026-09-19|feat(navbar): conditionally show HIS Management nav item via env var
+8221532c48caf8dfc32c77992d9c203b86705aae|2026-09-19|chore: added header block for hospital list page.
+4442e042022f1c5994540ba4ddee2d70e1667e70|2026-09-19|chore: added hospital on the navbar and translations.
+2931f446bbe0476b273a3bcfa2a2d5b9bc38ad50|2026-09-19|feat(hospitals): replace shared web dependency with custom hospital module
+d504bded337e0b386f264e3605e30d742470a4b3|2026-09-19|style: add focus/hover styles for better UI
+1e33d6a1c498d85a2ec7fdb46e4a25da3ef7ca9a|2026-09-16|fix(schedule): update calendar slot logic and add translations
+78d96775f55babdae94fc32576bef5aa648a78bb|2026-09-16|style(select): add focus styles to select trigger
+1f727d94ebd8bfa5447870f864ed6728541d11cd|2026-09-15|feat(chunk-error-recovery): add inactivity refresh flow and translations
+082dcca82aa5c9452886422ac967fd3149b30f24|2026-09-15|fix(hospital): fix hospital website field nullability and form handling
+db124d85b0cf96ce30d04a6befbf8e8b7738c7c4|2026-09-15|feat(his-management): add HIS sync status controls
+a9c019a91b29cf410e1bf6fae73ba2f78b8e5da5|2026-09-14|fix(service-form): add ?. for safe dept access
+58e452736cf17d83836e96d3bfbd7960e5c1de7e|2026-09-14|chore: dialog title 12 hour time.
+96e3de1d81c0c8004edd702b6073a89f334673a3|2026-09-14|fix(appointment): correct form logic, refine labels and add required indicators
+848ce93f59b642567ffe8a9c9e1a81cae06981e3|2026-09-14|fix(resource-calendar): only handle select actions for slot events
+1fa4dce1a2e3d0228dd9314932eb8916f1a44442|2026-09-14|feat: add past date validation and new appointment form fields
+7049c8830bcdbb794d391dbf89224027de73d2e0|2026-09-14|revert: external mapping changes
+c8eef13e562a9f95ea68fda218a27eaa40cbbb21|2026-09-13|feat: add calendar-based appointment booking workflow
+579ac7d69e90af83a8a11ac55f310fea396ce644|2026-09-05|refactor: update availability options and clean up label code
+56281203e2d75c481d933ca7848c4d45d4376e49|2026-09-05|fix(bookmarks): fix filtering and update CTA text
+e4b5dfd96dc00683bd83bdc3ae0068886415a1a8|2026-09-05|feat: add mobile app visibility toggle for core entities
+ef0d8ba53bda2010d93e306cfde34fae590ef708|2026-09-05|chore: pick isGenderSensitive from the favourites page.
+8098e2bcb0b6d3e2d59ef2dd94e5e41f54bd3ee1|2026-09-05|feat(bookmarks): add machine group-scoped service bookmarks
+cae3984a405a0eb3a0bf48b08ec99f822ea85ddd|2026-09-05|Handle storage unavailability without reload
+55fd7068c7681e992ebb84687f04456860d3486c|2026-09-05|Import React alongside hooks in chunk-error-recovery-provider
+555b8b9983f82cd831caa61b503b7865c6ee6849|2026-09-02|fix: had reload limit from the comments
+aba34659a635fbe65a07d0cbab3e7c81c9d88551|2026-09-02|chore: HIDDEN_STALENESS_MS increase this to 30 mins
+cf3b654298908c71ad958764667ddbc7ae1f5bbc|2026-09-02|feat: add chunk error and hibernation recovery provider
+767c1f3a9c4592a8c7d2d969fd208a53774101d9|2026-09-01|refactor(bookmark): simplify DoctorList and remove unused translations
+7a53e37322afd92935c314ea1f1d8344847a8e66|2026-08-31|fix: spacing on the feature flag form.
+7bba08fb73c8eed3711faa062a08f7dc40cb6411|2026-08-31|refactor: migrate feature flag dialogs, update validation
+8eb87f97665423d2f302d2adf6e4dca6953cf730|2026-08-31|refactor: clean up code and fix hook ordering
+94d5a27b2dfad167947cb3cf3e175b8d414b55d8|2026-08-31|feat(bookmarks): add custom manage handler to favorites picker
+20bca4151048476f9972afb85b63dbd29708a2bf|2026-08-30|fix: machine area label
+ca0003bb962aa238efb7c097b839987d9cc7bb76|2026-08-30|fix: area label on favourites remove
+c780f275fc747927c8c891d0de33b0c64da9ffe5|2026-08-30|fix(favorites-picker): add keyboard support for remove actions
+5c15d26fd110ba948854a02a1de1c53fa0061e3f|2026-08-30|feat(bookmarks): add i18n for bookmark toasts
+af54209dc0255933a1806176be578ae09d0b4cd9|2026-08-30|fix: user aria label.
+d8b6995e94ea28cdaf92c7f9c6e553ff11a20e03|2026-08-30|feat(appointments): add favorite service booking support
+92788ecbe82c22990eb28b8e110f7b2902394435|2026-08-29|feat(bookmarks): add bookmarks and favorites functionality
+f09dcf986e240812ac4b0062f0866462f7e7e545|2026-08-25|feat(his-management): add visual indicators for auto-suggested mappings
+0a671e8ac6fe41aa62ec716907780fdeb0ac6444|2026-08-25|feat(his-management): add machine mapping support
+cc67b6e7883bec32b264417202506bd2f46ffbd1|2026-08-25|Potential fix for pull request finding
+30e4a4d0cc50d21b71e7c7c7b6f8bf85f28874d7|2026-08-24|feat(his-management): add params and bulk accept flow
+f4d9e6129788775631fe060142e715bde6f25888|2026-08-24|fix(day-time-picker): lock past days and correct disabled state
+46eb8d782295ea6b294434379ed9118d9f03e0a1|2026-08-19|refactor(time-slot): require slot.time and simplify time formatting
+7f484796e12d96910fa6708b00c855e7cad46596|2026-08-19|refactor(time-slot): require slot.time and simplify time formatting
+9d62b6f4d3bd67c3b5dadc1a82ecd4bce34c8205|2026-08-19|perf(his-management): optimize mapping suggestion lookups
+2b8dcb3df54e7b6ddf8e8af58fe69e38cdb24bac|2026-08-19|refactor(appointment): restructure slots and add loading checks
+ea44290c641f7d0d8fc352a846aa359e84855d0d|2026-08-19|refactor(appointment): restructure slots and add loading checks
+2ba2578a8493b060964edbdb3bdd797be0e5bae5|2026-08-18|feat(his-management): add autocomplete, edit, and batch accept mappings
+06e610e900b343ce967e05bac453364ae44d7b05|2026-08-15|chore: updated the value for debounce
+cf646e0c3a725a2eca4667f72866448da851dbb8|2026-08-15|refactor(appointment): localization, RTL and code cleanup
+6acf794976bcb59d4e1e384e0a8947a0c52d956c|2026-08-15|feat(appointment-override): add machine filtering based on selected nurse
+5f555ab13bc52034f3e518b924c9bdb291ba540f|2026-08-13|feat(appointments): add localized resource names and API timeout
+2c765f442523f8c64a6539184142b1d0b82fb8b6|2026-08-12|ci(deployment.ec2.dev): update deploy condition to exclude scheduled runs
+9b51f6f2bbd59c644b1e1a09f2a43cc7d5c6a1e8|2026-08-11|fix: correct typo in component filename and imports
+4695a3828ecb79905754c317728d6ffff1813dce|2026-08-10|refactor: combine appointment additional details steps
+63487eb9bc44061f9f39c34c38a03b41b1384983|2026-08-08|fix(time-picker): filter invalid late time options
+db0be0e2c51c3daeb89c7218cc71154c5aa899c3|2026-08-08|fix(time-picker): fix single time frame behavior
+991ae9767c3327df033ffb724ec8e6fe4251dd98|2026-08-01|fix(notifications): update fallbacks and loading
+631f8219442df8f0f9fd75329890bbb4d4730ee0|2026-07-30|fix(formatTime): use localized number for translation counts
+2e92d5b3ebdbce28be33764aa1e2d31864dac0a7|2026-07-29|feat(notification-list): add dynamic text direction based on locale
+b070fcdc83d13f0839025aed8bb7d1f87831e9c4|2026-07-29|feat(notification-center): add full localization support for notifications
+b663835c0ec73496ade4051bb253e5cd06cb8875|2026-07-28|feat(localization): improve localized date and leave formatting
+49390ab5cee45a62ffb2986e0b35cecfd1c4208a|2026-07-28|docs: fix leave management text and date util JSDoc
+fd9d407badc45cdba7b72dcbcd839dd321f6d7c1|2026-07-28|fix(staff): correct staff name display and breadcrumb labels
+3815883db092c100979e870f958e34dc542357fb|2026-07-28|fix: correct translations and fix staff table bugs
+c80f1398728702c57f19dd1e641c9a00ef97e756|2026-07-28|feat(leave-management): add internationalization support
+2a3696013b9bac63203f0476530daf6c76a75205|2026-07-27|feat(rota): add leave management and improve i18n
+d63a417d4c7a03907133aee5b91e1d6c8dfd7e35|2026-07-27|feat(staff): add localization for staff details and components
+b35371765a34e956efe48f7aa4b18e03db9b32e7|2026-07-27|feat: add profile picture helper translations
+4ee8200ed1340499fa04a33818dc87dc2fe82d60|2026-07-27|feat(service): add translated validations and RTL
+cc023f109ecec0f3c742ed87457c4295b2de02a8|2026-07-27|feat: add medical staff management page with i18n support
+7cc23825ce89f6e87174a31a1f5891cf86f660d6|2026-07-26|wipe: unused localizations.
+c9e1be5373c75f883580758327b6393c3b83fca2|2026-07-26|chore: action button content placement
+351c87719a45348d16fee87d71fe347d03f85189|2026-07-26|feat(service-form): add multi-language and RTL support
+d4902ac84d626c27cb429d5dd361f73e1d949f96|2026-07-26|chore: added localization on service stat cards.
+6ef6f02e9961884d60b8153b6d1fa8a7aedb6fff|2026-07-26|chore: approprite gap so that gap has been implemented properly while english or arabic.
+0e15acbed9e2abb03298ea7dd5130aa65c0d7c90|2026-07-26|feat(services): add full i18n support for services module
+bd52caa60557901afc8fd7e72839898bdbebc3e1|2026-07-22|refactor: adjust hisMapping getMappings query param handling
+78d5e516fc772d1efb989bd28cc1e92566b66b0f|2026-07-22|refactor(his-management): remove throttleMs option from setFilters call
+18752b1b230ef4d94d4f71a45a34860c6379766e|2026-07-22|fix(his-management): add fieldRequired translations and update validation error messages
+8a475c9adb3e04857f1a4098c8a719d5f16d56c0|2026-07-22|refactor(use-create-external-mapping): destructure input params and data in mutation fn
+a174b1b0e2014d0ab1fc6e7c97a1f7edb1c2e1de|2026-07-22|feat(his-management): add management functionality for external hospital systems
+1003bccd5f843fd1932113f9f5c4132628dfe031|2026-07-13|refactor(notify-playwright): extract card builder and add retries
+bdef1e601d183bc590ef721b21d1001ee841fe55|2026-07-13|refactor(notify-playwright): extract card builder and add retries
+03c7fee9e27a8ef6efcccf7f74b56f3be3c0acef|2026-07-13|chore: added some gitignore.
+01eda8818aa85aa47104ede17eccdbbe7ae0ce54|2026-07-13|chore: trigger the teams notification sending only for schedular.
+e667b9056b6c99cfe36c636af89440bf8ae789ba|2026-07-12|chore: update the env variable for teams webhook url
+b08ca595735ad0045aba616f4e2113276c4613f8|2026-07-12|chore: make changes to the secrect and api paylod.
+3abf9ae88bc4ff1980c404a778b016dc6c920d0b|2026-07-11|refactor(notify-playwright): use messagecard notifications
+43956752b0b1bcf04d1676d99028f245826cbb3e|2026-07-11|twick: workflow payload.
+bbfe3242ae84c33b0260df16052bfe6ca2aa32bc|2026-07-11|fix(notify-playwright): correct adaptive card payload for teams webhooks
+e4e319da10a4f0658ab115f371fdb4fc5b3b0828|2026-07-11|fix(notify): update Teams notification setup
+8907667080d9f510a837bc61147fadff15676c14|2026-07-11|refactor(settings): rename session settings and clean up type checks
+c050f87b9393807fbeda7cfb4aa4611a4b9cbe59|2026-07-08|refactor(settings): update session settings and fix component issues
+d5d2ed71aecbc38f38743a1b871ffc22c40a0e5b|2026-07-08|feat(settings): add medical staff sessions
+5a9ea192970e6f6bf05d116972f4bd67913ed2a3|2026-07-07|feat(auth): make session max age configurable via env var
+4a18291b361414d281472af7d67289b75e705256|2026-06-27|feat(appointment): add gender-based slot filtering
+c430049cbc2b318719ecc4e89658ab1bddf41137|2026-06-27|refactor: replace consent modal with cookie banner
+6eb3461c37829ac86f28195434c255d1a9e8362f|2026-06-24|chore: wipe the unsued variable.
+23a829a44cab43f3ddec9dc20b25f48fc850dd93|2026-06-23|wipe: unused import
+25c2ec29efd5eb797ce1881839c2e0aff6b3da85|2026-06-23|refactor: simplify form conditionals and clean up layouts
+ee5a5c09d43a0e3d85caf95fae6a632367f9fab4|2026-06-21|fix: restrict Teams notifications to scheduled runs only by removing branch-specific trigger
+a8d1ebcc5a48ed65cddc332c7cc923ef45ba1c8a|2026-06-21|refactor: replace custom modal implementation with Radix UI AlertDialog component
+9ec0becc6221371b9b0be748efc0df986827e17d|2026-06-21|feat: add Other Hospital data to the data consent disclosure list
+8261bda6b0fe49b56b760cb463d20e9f59e01817|2026-06-21|chore: border radious
+98bcb7ad7ff5acaf0ecc3959fc72b137b6b345ee|2026-06-21|refactor: update sex property assignment to use local variable in date-time-step component
+851252d59c1816e62c725d66959d03cfec782829|2026-06-21|feat: implement mandatory data storage and privacy consent modal
+ca13bcb41dec985bf361e1d473e8037aab394aeb|2026-06-20|chore: rename the overall status
+53c7c8c35bff02d668effb986fea2db4b4f0fe5b|2026-06-20|ci: trigger Teams notifications for e2e/scrum-1299 branch in playwright workflow
+32885505f57d0022694b58f43f2c84ea7fd513ef|2026-06-20|fix: resolve absolute path for test results and handle missing report files in notification script
+292f18bc47318acc4e6661fbab0582fcba4f4e5a|2026-06-17|feat: update feedbacks navbar item security to include admin and owner roles
+4b3b4311c5af334ebb2eb7c45a286b7128184941|2026-06-15|wipe: unnecessary feature flag check.
+3ecbadff349a12b5fbb2866495481f18634789d4|2026-06-15|feat(appointment): add gender sensitivity toggle for bookings
+e15ff31e9b508345d97d10e93fa1b42f7131d655|2026-06-15|ci: prevent production deployments triggered by scheduled workflow events
+038e70cc7ab222ac0bd512ed584682039e002abf|2026-06-14|WIP: Gender based data fetch while creating an appointment.
+051e4ea286ebb25af83aa26ee279f69bb0d55b6f|2026-06-14|fix: update room validation logic to include selectedNurseId dependency
+4c351b8ecc4deee9faf7dbcb98857306a1fb82ef|2026-06-13|chore
+fb08b0452a9fb5d980e2b538175266ffa718bb6d|2026-06-13|fix: reset invalid nurse and machine selections in appointment step and export resourceData from hook
+186f3b27f968c7b82f8237446a99d585582738c4|2026-06-11|feat: add isGenderSensitive field to service form and schema
+54434382f1952731da4c24515b7d8f36f75148b9|2026-06-10|fix: add null checks and safe optional chaining for pre-assigned resource identifiers in appointment step effects
+41713b839f4081bcea479a07d648983cf9058e27|2026-06-10|fix: improve resource auto-selection logic to handle step navigation and add type safety to payment status updates
+5c09ce2d733fb2e4d8a51a655c8e5d3f9118c6ff|2026-06-06|refactor: modernize Playwright workflow to use container images and improve test reporting and status handling
+285f861534f7313309ed78d87d9c975c1a53cfa1|2026-06-03|chore: reorder Playwright status check to ensure Teams notifications execute after failure exit
+f9d8e9615671a5517a5517a9130765a119ce86aa|2026-06-03|ci: remove pull request triggers and enable scheduled Teams notifications in Playwright workflow
+7956a1ffc5e399d4f1b7c658e6e7f334161ed9e4|2026-06-03|ci: update Playwright workflow with pull request triggers, improved error handling, and mandatory test failure gate
+b12dc547e53fda639c324db413a160d42f9370f0|2026-06-03|chore: upgrade Playwright container image to v1.55.1-noble
+fc1b3492cb501b5cc36f796c6a25850e326548d2|2026-06-03|chore: update Doppler CLI installation steps in Playwright workflow to include sudo and gnupg dependencies
+fb6fd9efb297ee4982f0b7eb4a5210831e52f1b0|2026-06-03|chore: update playwright container image to v1.50.0-noble
+e94b570e7f3c0de5a28e736c3cb5246861041338|2026-06-03|refactor: optimize Playwright workflow by using official container image, reducing timeout, and cleaning up runner configuration
+a2c72e1e73e071d71e65b70d07e4b15d155b9990|2026-06-02|wip: unnecessary userId.
+b1dcac947a8747ceedd615e04680c1c44eef919d|2026-06-02|wip: unused imports.
+bcd652c9f82818fa8e83407ff26323d44dbc8742|2026-06-02|refactor: extract shared utils and update picker
+5a7fd6618ae8e5928abf3310aadff756fef51c03|2026-05-26|refactor(use-staff-availability): simplify date range logic and remove unused effect
+210331faed8fa74a9c782b60163b3d033d985d49|2026-05-26|fix(availability): correct query key order and add userId
+7b87ab8f5928fdf55902ca3db26845117cbf6d92|2026-05-26|refactor(rota-creation): update week count calculation
+247327aeac08c4b92e508fec72a0ffd5d5e8b40d|2026-05-26|fix: improve type safety and pass missing dateRange prop
+fa7849d6bdb7b323589048ed6dcd9e4959de985a|2026-05-26|fix: update leave handling and cache invalidation
+c3791fe3b4cbf109d4b73bb54a8991828f67bb92|2026-05-26|style(populated-multi-select): add flex items-center class to checkbox wrappers
+eaf44154e658913f17400d6fa82614f5695c61bb|2026-05-26|refactor(staff-availability): remove monthly layer and use direct weekly fetch
+f4c73e6dc21c8789335b09836b927c4be6dac71d|2026-05-25|fix: stabilize option order during session and resolve double-triggering event bubbling in multi-select component
+29d38e5acf84a9e2e844fea34d28c955b5d635c6|2026-05-25|wip: unused form select
+730e8264e82b23579e462bc54974fbe747f29dac|2026-05-25|fix(populated-multi-select): improve single select toggle and hide checkboxes
+93212739345271a3f4905cb1ffdd5fe1c618d205|2026-05-25|refactor(machines-multi-select): remove unused staffSelect prop and dead comment
+411010e59f21e3c693c748b88dc3f93a4de725ff|2026-05-25|refactor(staff): rewrite weekly availability hook
+8604aebc5b1f634228df92ef91d1c3b7682f0baf|2026-05-25|feat(staff/availability): add weekly availability fill util and data hook
+0047854e4f0d1a07f1685633f04d0e6b05ca761a|2026-05-25|refactor: extract staff rota component and add config prop
+8983a38e9e343021ad27025477ad12f6cab5d5d0|2026-05-24|style(populated-multi-select): clean up imports and add ids to checkboxes
+8c79622fdd4d2475d872f28cc66992c6f271affe|2026-05-24|refactor(multi-select): replace EnhancedMultiSelect with PopulatedMultiSelect
+0bd23e6261be763f980ab586c346638407d23b02|2026-05-20|feat: add daily scheduled Playwright tests and Teams failure notifications
+57a18c3d39ccd4d018beb2895985a68f96d9167a|2026-05-17|fix: restrict Teams notifications to scheduled runs only by removing nightly-run ref check
+ce1d300bf3a24c1e14a57a0f71230e53ce4810a8|2026-05-17|chore: update playwright notification webhook to use environment variable for E2E reports channel
+d7bf5ea36aa7a7d4a14fde8c50d98f5e3dae9914|2026-05-17|chore: update Doppler token to use global secret for playwright workflow notifications
+28b416f7d799215366639e7bd4ff78c2d93359b0|2026-05-17|wip: console.log
+96bb5a95a732d8e715f9b7e44284d4d0315b04fa|2026-05-17|feat(calendar): add timezone warnings to calendar pages
+60fd02c9ce7725ff1c1566373e8a8653ffd61156|2026-05-17|chore: update playwright notification trigger and migrate to doppler secrets management
+7842a22f73d1c1b4c7b9ab3e1f91cf6d43378b7e|2026-05-16|chore: wrap the hospital selector with useCallback
+b19be66d2446c9fe1b01a16b39c2e92d9ea23e52|2026-05-16|refactor: replace window.location.href with Next.js router navigation and refresh in hospital selector
+3eeba36281a2410ff0d0cbad5b3bb0833e74bc7a|2026-05-13|fix: update Playwright notification title and refactor message formatting for readability
+aa7bbc0c7223ddbe9c7853b3c83548b114b9d58b|2026-05-13|feat: redirect to dashboard and close selector when choosing a different hospital
+6f7c3c66fb657697103218842d8d31d86572c578|2026-05-13|fix: restrict Teams notifications to scheduled runs only by removing nightly-run branch condition
+8c3ba6ff6267986a3a1957a1ad43f1cac4e3b20d|2026-05-13|feat: truncate failed spec list in notification to 20 items with overflow count
+0a20a1901dfd8c73b958adf62be1700831af70ba|2026-05-13|refactor: simplify Playwright reporting config and enhance Teams notification script with flaky test tracking and robust error handling
+4e54dd885eba22e871cbb15ba65cee8626b480ea|2026-05-13|refactor: update Playwright workflow to standard reporter and migrate test notification to Adaptive Card format
+4bb0fe442a2f259cf9b313256b8d56c65ca9a58e|2026-05-13|feat(playwright, ci): add scheduled nightly tests and Teams notifications
+01c1b68dc441be2bda424b94c9cb205dd21ba062|2026-05-12|feat: add optional fetch suppression to useMachinesList and apply filter logic for DoctorService in service-form
+eae1b206c0b9c1ec0d7d84859049450ce2344f0f|2026-05-12|fix: restrict machine ID filtering to nurse service type in service form
+89ec6ec42d30fd8ad984b7c24f424fd0fa4979e3|2026-05-12|refactor: optimize existing value validation using a Set and clarify dependency exclusion logic in staff-multi-select
+228bd1f66e2080ea05636d974a14a01b8a9c6539|2026-05-12|refactor: rename onEdit prop to isEditing and centralize form default values logic in PatientInfoSection
+b73f24a47e4af96fb90686a86dc08fc65e6396f1|2026-05-12|feat: add optional fetch suppression to useMachinesList and apply filter logic for DoctorService in service-form
+240fc80e39fa1fbe922425d002b7c951ded1b930|2026-05-12|fix: restrict machine ID filtering to nurse service type in service form
+2018ecb2cc941b4837e2277a5ca22ea2215e70f7|2026-05-12|fix: update staff multi-select to validate against filtered options and clarify removal message
+35d05f57d2c4f590930461ca1b6f27ef61a81726|2026-05-12|feat(staff-multi-select): add validation and toast for invalid selections
+a41f4e89a58d3be26e4b2ad2d92816d5b5738103|2026-05-12|fix: sanitize empty string guest fields to null before mutation and update validation schema
+4da051267e880477d11df307f16bf1b3b5594894|2026-05-12|refactor: derive hospital names from translations and disable save action when form is pristine
+e9dca25bbd17cab45bd08891e82d8c35f1752b01|2026-05-11|refactor: integrate shadcn Form components and update guest validation schema with nullable support
+35d39fc5f1be098e2a9a83ce8939548a53b34a70|2026-05-11|feat: add phone number validation to appointment edit form and support custom error styling in phone input component
+fbc600dffcb3853939261a68dec86ae83ee79cca|2026-05-11|feat(appointment-component): extract patient info section and add guest editing
+9487cecf48d7029002f7ff146da2c56691a23eae|2026-05-11|feat: implement form submission error handling and validation switching for general settings tab
+8ab4267d2466d284cc9628473d985172276e5696|2026-05-11|refactor: remove unused useMemo hook from hospital registration steps
+b7412918839163856b4a27560cbb5b085995925b|2026-05-11|refactor: remove unnecessary useMemo hooks for search state validation and update disabled state logic
+23ef7177e3c6ae71da582431aa7fde7435e7a0c9|2026-05-11|feat: prevent form submission when duplicate data is detected during validation
+bbb0f47494106a3a6067dcc1f8a4886ffc357cbb|2026-05-10|fix: update label from Room to Machine in override additional details step
+0cbe4e41d49c5a4809d9f3a780734fe7c133fd23|2026-05-10|fix: update label from Room to Nurse in override additional details step
+f76385aa1084e9e2e919ca5bce9b7eec8e025f97|2026-05-09|feat(machine-group): add Arabic brand field and translation support
+186a48228051d60749dba370c046b56622d0a324|2026-05-09|fix: reduce minimum service name length requirement from 3 to 1 character
+106b4e413aba2579b863c396720b8e295afbee53|2026-05-09|fix: update slotDuration validation minimum to 10 minutes
+70998f54d3655509d6669f26c84ec07b6f29a77a|2026-05-09|refactor: update hospital and staff types and handle null fields
+5a9a5cc3d422f7712cd1076ad57e8ce446d18b3b|2026-05-09|fix: update Arabic field labels to include English prefix for clarity
+579601dfb2abbfa60b41352bbdc5c36da42a8989|2026-05-09|refactor: rename GeneralSettingsTab component to GeneralSettings for consistency
+01bbadfd3665074a250b750962dcfc0740e624d2|2026-05-06|refactor: move LeaveLabel definition from types to constants and fix timeFrames prop access in staff-rota
+6c21a602da60d5df1fbf1e59b8c7b20ca2a5a24c|2026-05-06|refactor: rename PhoneField and EmailField props to use generic searchState naming conventions
+9d2b2f052e73b0f3141fb137005c4ef6575195c7|2026-05-06|refactor: migrate form fields to react-hook-form Controller components for improved state management and consistency
+48fa0f00aeae1de4dc7a61f5d76eec0a150ea2a0|2026-05-06|feat: add info tooltip to read-only leave days and restrict input interactions in day-time picker and availability conversion logic
+851f639b0503ca5e7757fe0d365de47f8ba18d3e|2026-05-06|refactor: add type safety to LeaveLabel and pass leave data to DaytimePicker in staff-rota
+0b7dc0e7412f03522bdad2ddb8c37fc91a1faff9|2026-05-06|feat(rota): integrate leave types into staff rota display
+27561b2a27aa9e38ff526c0ccdd551aa2267c126|2026-05-05|refactor: fix spelling of HospitalExistenceCheckPayload across types, hooks, and API files
+1ea9e0b6dac1d6cd11c1a2095172cf33445b6ac2|2026-05-05|refactor: update query keys to use entire payload object instead of individual identifiers in check hooks
+d6f83f4dec2cbce705ea5d3baa0ac4ded8a7f4a0|2026-05-05|chore
+49d0ec414e2dad2710e445dc294596f605b80d7b|2026-05-05|feat: add max length validation to service name and update description limits to 300 characters
+a59bcda17c69dbad012739dc12a5def91b022b81|2026-05-05|feat: add 500-character validation limit to service description field
+d4ad9d0af9aef82303d5f864fdcf7b00806a8b60|2026-05-05|refactor(settings): move form logic to general settings tab for better encapsulation
+c07ee3818b98bb427e18819cc4bcae961f1fd0b3|2026-05-05|refactor(hospital-form): extract unique field components and wrap forms
+b5a1a7cf1a2b918bd8880246409b9277dae8f48f|2026-05-05|fix: update email regex and API response handling
+f3dd3f5fb45eec0c0163edf80021d86cb6b3c689|2026-05-05|refactor(forms): make phone and email fields reusable with configurable names
+441aac62684254394e85f398b78d82cd6946a156|2026-05-05|feat: add reusable hospital unique fields validation components
+2fa3162b07325d4c921cd23c7d81e0811f670b13|2026-05-05|feat: added empty state for admins and super admins empty list.
+34ca39b4efe235b5c4a603cfb89255b515e6e693|2026-05-04|refactor: implement client-side caching for unique hospital existence checks in useHospitals hook
+496bbd0bd5f557025fa45a146b1a955ba6247564|2026-05-04|feat: add unique hospital field validation API and hook for checking existing records
+02b27ff647d8bbcbdbe96b1a9b9ac4f94ff71d26|2026-05-04|feat: Created reusbale component for searchable email and phone input.
+b326c015df48e7bc7bfdbe97b73aa88bc42f4269|2026-05-04|refactor: correct Badge component title attributes to use dynamic data instead of static strings
+4882e022b7e45d21430d8deeaef5ae06ae772815|2026-05-04|chore: comment out obsolete environment variables in .env.example
+6e39074e4256af17335ac4e2c36fc92a6e64aec7|2026-05-03|chore: update environment example and admin navbar layout
+79946986c3020f827857b433774dfd11318410c5|2026-05-03|fix: add missing aria-label to info tooltip and synchronize nurse/machine ID filtering with loading state
+0a4e06cbaf4990fc97332aed29a38c3af067a57d|2026-05-03|fix(service-form): disable submit button while loading machines
+730662c3562d3d2c46ab01d5abc2e00ec0252fb7|2026-05-02|feat(service-form): add tooltips to clarify machine and nurse selection logic
+428b9a040517e53c9fec7f869ac968044423f5cc|2026-05-02|refactor(service-form): remove selection base and simplify nurse-machine dependencies
+0bb43e718a155ad6e5d5267d5dc85668d001df00|2026-05-02|refactor: remove unused isActive variable from machine and room detail overviews
+15ac23ddf0f5e101b33adf9cec7d5dbc361c543f|2026-05-02|refactor: standardize stat card styling by introducing getIconTheme helper function across dashboard components
+4ee973e56d1b04556bb03266ed63fb00ea3dad72|2026-05-02|refactor: improve component performance, fix typos, and rename staff hook file extension to .ts
+3664940949712bcb6456efc6bda15d37a1562078|2026-04-29|fix: constrain dashboard sidebar link to exact path match to prevent incorrect active states
+ac1d2ac6e3d0f38834efdb70cdecc5e30e571818|2026-04-29|style: update dashboard metrics with background styles and resize appointment icons, and update spinner asset path
+9f47268e6d86f817d839072702f67e308794ad86|2026-04-29|refactor: clean up unused components and standardize MachineStatus using an enum
+e6f8447ed2140ca57e0d1514a408899607a1d603|2026-04-29|refactor: replace status badge implementation in rooms datatable with reusable StatusBadge component and remove redundant constants
+5341486eccf858befbe9aff9b345f9b755a38a1e|2026-04-28|refactor(ui): replace ActiveBadge with enhanced StatusBadge component
+dda8ffb648a23b448a260b43611aa6f0c5039afe|2026-04-28|refactor(ui): replace multiple stat components with reusable ones
+1a3b26cfc3795c8a0e75924979dc2c53bae3a302|2026-04-28|fix: handle non-string results in image crop blob conversion with error toast
+20918dedd740204add65fedfe98335c503cf8250|2026-04-27|feat: update image upload components to include specific helper text and standardize resolution dimensions
+38c5fe3710a1f994a8631ec28795aa3660381bb6|2026-04-27|refactor: extract common image upload and validation logic into useImageInput hook
+df2c7467dc17cd05f6e7b035f904dee18deefec8|2026-04-27|fix: update image cropper zoom defaults, increase container height, and refine styling classes
+0209479fa5aa33901a136cb51c99c9d334302153|2026-04-26|refactor: remove quality parameter from canvas.toBlob in image-crop utility
+f384c370e30c80d098e766e9ced92cdc69a6471f|2026-04-26|refactor: centralize image dimension constants and replace hardcoded values across form components
+f304f99f4ac1bd2a268b34909e0c1fec4b01884a|2026-04-25|refactor: remove redundant image dimension validation UI and update crop utility to support custom export formats
+cde261945234f7e5468777651c62310ddaffd5c9|2026-04-25|feat: add expected dimension props to image upload component in service form
+f0d99264f759acd55785e824dec944e3be18a669|2026-04-25|refactor: remove unused dimension warning state from image upload components
+068fa6d0827155e275ae09c76fd9ec1f5d1cdaf3|2026-04-25|feat(image-inputs): add automatic image cropping for aspect ratio validation
+606021379d3c45c18af04eee482989003de5b2e1|2026-04-25|feat(image-upload): add image cropping modal for aspect ratio correction
+64cbfa9f8cd82eaa23275760d52aca6ecf4323e5|2026-04-21|fix: add missing key prop to AdminAccordionSkeleton mapping elements
+22dd7a150695f86d9fecabe435bbc78ffe1fb83d|2026-04-20|refactor: simplify API call in useMedicalMembers hook by removing redundant URL variable
+fa2c5c3fa587c550b30a6d7325a82dd0f216e2a6|2026-04-20|refactor: rename admin data variables to superAdmin for consistency in SuperAdminSessionSettings
+eddb3cba8d853e5d9b244538b2e0f2b739cb3c91|2026-04-20|refactor(settings): reorganize session management components
+3c84fe81116f46bb3dacd26144eab11367148a71|2026-04-20|feat(admin-sessions): add session management UI for super admins and hospital admins
+f4275fd976863caa4933142bdf6455432d7ba93f|2026-04-20|feat: add super admins API endpoint and query hook
+53684cb4b79d409f4671d5ee2a2e2f488a0b8a72|2026-04-19|refactor: migrate hospital selector popover components to standard UI implementation
+ee53b72e0be1bf25331e0596aeeb942dbd83dbce|2026-04-19|style: adjust DepartmentForm gap, increase DialogContent width, and lower navbar z-index
+b2b43a137470650c54a239bc9d35ad808c3a0f2b|2026-04-18|feat: add user translation support and update full name resolution logic with optional chaining for avatar initials
+cb451967559347fb9581f95a2d110f28f975fa91|2026-04-14|fix: disable session removal buttons during deletion states in AdminSessionCard
+14b1a164cee74260185d6cd7ecfcf0005f1f9b7e|2026-04-13|refactor: remove redundant error toast handlers from session deletion mutations
+43c1400f41bc85950b00c19c42c14b3f669c40aa|2026-04-13|feat: hide sign out all devices button when only one session exists
+2ebb119987e3b4d5eab13a850a0df2ed967fb21d|2026-04-13|fix: allow sign out all sessions even when only one session exists
+0e1c11d52bda028d3679b5b6bceb7bccc73c577e|2026-04-13|chore: update sign out all sessions modal title and description text
+1e1b27bb98d84c9ccd723063338f4140bb203e02|2026-04-13|feat(admin-sessions): add session management for admins in security settings
+905226cea450c37725568e6acfa9db04e65742f8|2026-04-12|fix: update session list empty state logic and add missing key and styling to session items
+3848d2764389a5d889e7dccd81921de18cbf2074|2026-04-12|refactor: rename getAdminSession to getUserSession in API constants and hook usage
+7aeb18a0bf934e69a10074ef9d2244136f08dd19|2026-04-12|feat: add TimezoneWarning component to appointment date-time step and update warning UI to use a dismissible icon button
+793f51490353e49cb6e58f5e53ec208ed98e4e09|2026-04-12|feat: add admin session management tab for super admins in security settings
+bbe9a642d79aa161f46101ba563a335cff791d35|2026-04-12|chore: added util function to get user full name.
+51b31feba6e98dbf73579ffb98b02de7774ca5f8|2026-04-12|feat: added url for admins sessions, created proper hook to fetch session data of a user.
+3f9dcde81bb9a6722e01a8b5ebd96bc69c17cd1d|2026-04-11|refactor: replace TimezoneWarning dialog with an inline alert banner component
+3969817792b8fcbfd821e7da70c87d0a39c932dd|2026-04-11|refactor: update timezone warning logic, improve location formatting, and set NODE_ENV to test in Playwright workflow
+b6f8f63f873cce61717a05ba35cf3ed4ef00fb24|2026-04-11|feat: improve timezone warning logic using date-fns-tz and persistent local storage state
+0651d86db88f6bee7cbc3c8bb3f1dacad41b7c7e|2026-04-11|feat: add timezone warning component for non-Qatar users
+456512078455068c1fc51161165070fb44cd5391|2026-04-08|feat: add isArabicOrEnglishText validator and update form schemas to support bilingual input
+27ed5ff5ea43ebcff42581d622619702a3baa598|2026-04-08|refactor: replace paragraph tag with Badge component for User Manual label in sidebar
+4d82dcee7eab741ef1e6f7d77aff15cd6414c1aa|2026-04-07|style: update User Manual beta badge color from red to indigo
+decefa20248879b8965bcbc7c30f6e1fc239cdf0|2026-04-06|feat: add beta badge to user manual link in sidebar
+67b60786b7fdb0111faf2302b5b55a1807217445|2026-03-30|feat: add support for machine-group image upload success messages in useUpload hook
+a401766327bf4e5ec9b48ffb2f6a196282fd7330|2026-03-29|feat(machine-group): add image upload support for machine groups
+0bc8c0e994117c5e7e0c108ccabc97322f3264b3|2026-03-18|feat: upload cover and thumb image for both doctor and machine services.
+95c6ac8b6afb0372baee790306c270087ff49091|2026-03-14|docs: clarify production cookie domain applies to all *.yalla.systems subdomains.
+da48b0c9bfaeceedc5e40fbd722cc72e5aafcd1b|2026-03-11|refactor(auth): centralize cookie configuration for multi-environment support
+45950a98d63e1989ec94d75062d52836efda666e|2026-03-10|feat: add feedback backend URL to CSP connect-src directive
+03a98bde4eed473d0961f12501afc2b3dfb62412|2026-03-08|feat: Conditionally display user manual link, update app icons, and remove security restrictions from specific navbar items.
+64e748d1906c76d9a651fd4114c7a23a402a6659|2026-03-07|feat: Add user manual link to mobile sidebar and make `isCollapsed` prop optional for `GotoUserManualItem`.
+1195f5028797f960f3725f875278f4601711a4df|2026-03-07|feat: Add User Manual link to the sidebar and remove the Help dropdown item from user navigation.
+922ec19ef69842cde9c0bbf75b2ee637563e1c6e|2026-03-07|refactor: Move `TEST_IDS.SETTINGS_TAB_SECURITY` from app banner settings to the security settings tab.
+8291a926641c0740384a3b2fec20a470fc9d16da|2026-03-07|feat: Add application icons, introduce a Super Admin navigation section, and include a help link in the user menu.
+b5255022fe620e62471b8d009f22e64f1e8604e0|2026-03-01|wip: unused variable.
+50ecc1b5592b2aef1060c4628177acbbe5772933|2026-03-01|fix: Add optional chaining to safely access patient phone number in appointment details.
+bebe52b0bd662c1cb387015d9d3130a38bfa597c|2026-02-26|refactor(tests): centralize test configuration constants
+aec382b64a0b98cbd3d2fee2b745a7c94b3b3630|2026-02-25|test: improve test setup and add test IDs for settings tabs
+3fb92e2f7889545d34073ef58afe250535545f3a|2026-02-24|test: add logout navigation confirmation in global teardown
+3a7d1746dd03b4e77385857f253ca214457d6c34|2026-02-24|ci: trigger prod deployment only on successful main branch runs
+8b72603608032fdd07dddf21fbd659c599e306de|2026-02-24|feat(test): add global teardown and page object for session cleanup
+3d4fa6468d55c75fcc4544e327d0d25c7453ba41|2026-02-23|fix: include session ID when refreshing token
+b41facceed40cea265c0a004cb7814072dbaf508|2026-02-22|feat(machine-table): replace other rooms list with truncated tooltip
+c1f110513595cd4fca5ef5fa52d0df1c57db7896|2026-02-21|refactor: simplify session management and improve type safety
+9d2fd466057561b31c7a9c65775e2be6d66222c8|2026-02-21|refactor(types): define DeviceType enum locally and update imports
+06fb6587f0e871a649cecd22b776457d8d9f9892|2026-02-21|fix(auth): make getClientSession async and update callers
+40a7bf2e16ddfb274118063bc5e679043b46dd5d|2026-02-19|fix(auth): improve token refresh and session handling
+41d475b0ca4454a2b13ed5519614984d431406fb|2026-02-19|feat(auth): add backend logout call and improve error handling
+41a7301d36edcaaec8a0015e39834e8ca24b1fd8|2026-02-19|feat(auth): add session-aware token refresh and security improvements
+8502c6de6cc246a13a94d43364d488a2e18cd6cd|2026-02-18|feat(security): add client session management to security settings
+6560af5b86990703db29ec4b2a29ec024f88723b|2026-02-17|feat(auth): add device session data to login flow
+a253c86ab0a5bb836c81af984ecd8b2a9ef20e02|2026-02-14|feat(avatar): add 'xs' size option to Avatar component
+1d24313b2acb592033aac0935605e845d3c6ffe5|2026-02-11|refactor(avatar): remove initials prop and compute from name
+cbf5b27dcda58cf983db69db310b4f9b538fb244|2026-02-11|feat(schedule): add avatar support for staff members
+02d78282b6213ff4cb107fa965a42aea9eb4886f|2026-02-10|refactor: simplify rota availability check and URL building
+aa9b3fea4cd444402d8ce0558eea7feb43b992e1|2026-02-10|chore
+85b64163927b9894d04da9ea32820af5e1209f8b|2026-02-10|refactor(availability): simplify query param handling and rename function
+0d090667d78e7de722eaeabc4cdb507d60f0777d|2026-02-09|refactor(schedule): replace string literals with ServiceType enum
+c2fae2f63f0c305d2f8a735a5f8bd8245951ffe7|2026-02-09|refactor(staff): improve rota availability check and data handling
+c07821ee1c072f43e1ff90503de6fadc7e5d784f|2026-02-09|fix(api): make limit parameter optional in availability query
+33ac672e1f61098103a70390b34e62e4eaa6aacf|2026-02-09|chore
+2eb80d3a0166218a50e6ab0d0f2495c8857befc3|2026-02-08|feat: Add support for resource avatars and display them in the calendar column headers, alongside refactoring service type checks to use an enum.
+76c5d52e4ecb4d754190c8ec2d57dcb7d18013d8|2026-02-07|refactor: simplify StaffTable nameAr column by removing avatar display and related logic.
+2fa9dd37c80cef08ab101286760c4c29bb396d12|2026-02-03|fix: max width on the datatable.
+7d78f34e7ad90ac3951205311db85cfd2854784b|2026-02-03|feat: Add English translation support for services, machine groups, and doctors within the appointment information hook.
+0f33d40b2c2229e236c212c5027c1aff82247930|2026-02-03|refactor: Derive multi-select labels and descriptions from English translations for consistent display.
+83bb66b9f0e84b00fbed5b8bcc5465b6983dce2c|2026-02-03|fix: generic multi step form modal overflow issue
+f9f05e6a5f345d971ce2692f4f6001708cbbafa2|2026-02-02|refactor: reimplement FixedColumnsTable component rendering logic.
+20237d820c2b781cb22575d4bdc81d789dbdc795|2026-02-02|chore
+f100fb785628e7e44e49e3c924f90676baeaac3c|2026-02-01|feat: Expand `ARABIC_REGEX` to include additional punctuation and ASCII digits while simplifying its structure.
+1d9b747ea97214fb52be6ef6f500869ddedd5665|2026-02-01|refactor: Adjust table cell rendering to simplify machine group names and truncate long names in machine and room tables.
+232f9602708770f24f12431df2b6b567c13e431b|2026-02-01|Refactor: streamline table cell rendering by removing redundant div wrappers and adding tooltips for truncated content in fixed-columns table.
+181c7a958be21d4cd44a197fcb00d369bebf09e7|2026-01-26|refactor: use `getErrorValues` utility for form error handling in `BasicInformationStep` and `OwnerDetailsStep`.
+6a9c14111c756bfbbdf9d635a7515ec4a134aa7e|2026-01-26|refactor: simplify error value determination in GeneralSettingsTab using `getErrorValues` and remove automatic language tab switching.
+d0caf148bae0d13e73915a48adfebae946c7590c|2026-01-25|chore
+4a2b03ad69b53014b5d25c47a8e1f5853dd3bc39|2026-01-25|refactor: update machine group form layout to use flexbox for vertical spacing.
+1203c61311537ff4deeea2338322b3e8f1c129d9|2026-01-25|refactor: Standardize language comparisons using Language enum and address minor variable and UI label corrections.
+4f6ca5e4d5cad7154adc1f0f7de35a290882b6ec|2026-01-24|Fix: Improve machine and machine group form data handling, translation submission logic, and error display for Arabic descriptions.
+7420efeeedffdbfb1cc59efcd4fc86ee015a6434|2026-01-21|feat: Apply right-to-left text direction to Arabic name and description fields and remove navigation link from machine name cells.
+e3755d4e5d10d9b64015ed194f5f72e0f8a8ec3f|2026-01-21|chore
+c98c61bc3045aa6de1f5e47b500bede093ee9ba2|2026-01-21|chore
+4abaf5029d0601d43762fa9b22e66239ac499c11|2026-01-21|feat: Add Arabic name and description fields to services and update the service list UI to display them.
+40130abe04b104f02ede9d71bf1a1a3d07f44fc9|2026-01-21|feat: Add RTL text direction to machine name and description inputs and clean machine creation payload before submission.
+92532851b695ec0c150ccacc43157e8c3d5f2a6d|2026-01-20|feat: added language columns on machine and machine group list.
+eaa281b2e56723dac6cce2e82faa073252a582cc|2026-01-20|refactor: Centralize form error handling and language switching logic for banner settings using new utility functions.
+a6a6439305c1fac6f7369a20713f64f75cd732ba|2026-01-20|fix: correct typo in banner creation error message and optimize `useEffect` dependencies.
+5ae4fd7e15e1eacbbf3c0b06be2f157b321a4b2f|2026-01-20|feat: Implement Arabic language support for machine details and centralize form error handling for multi-language forms.
+ccb9da8edb99da6058650fa3af3bebc0ee7de64f|2026-01-20|feat: implement multi-language support for machine group names with English and Arabic translations
+c47760862d2ad4782d1dba84dc1b9c636ba40492|2026-01-20|feat: updated the types.
+c2afa0265119c8fc01f3bafcb0e3b89afce2bf62|2026-01-19|chore
+fdcce731c1e20b1023b82b5029f1ef3cd2596a95|2026-01-19|wip: irrelevant comment
+f11c6c7ec063f6b5f5e902de10036ccd90724f9c|2026-01-19|chore
+d04e8b83a38bb054356f707938ed09fa975556c6|2026-01-18|feat: Implement multi-language support for app banner titles and subtitles with English and Arabic translations.
+62bb437b95c7a4c5bd07f400a85e8311164be0a9|2026-01-18|chore
+4b1719ffd7716a94e1f2d0b7e07f3e8f8bb2e876|2026-01-18|refactor: remove unused imports `cleanObject` and `HospitalTranslation` from settings page.
+ffa64d2af3481558ac8b6168d3124b10d8f84a3d|2026-01-18|feat: Refactor hospital update logic to use deep comparison for partial updates and support translated fields.
+9e2a7453eb0054e3bbc98e0141f42d831ae4271d|2026-01-17|feat: Introduce Arabic language fields and a language switcher for hospital general settings.
+20c6f7cb6665e84ebebfda6cc186dd45b6ffd5ec|2026-01-17|refactor: enhance department form error handling, data transformation for partial updates, and component documentation.
+f01c5dca3fd0136d273a14a635feecedb46ce4de|2026-01-14|feat: Add form submission error handler to switch language based on validation errors.
+8141f6dc65931fa32b1755bbdc9f96c17a8badf8|2026-01-14|feat: Add form submission error handling to switch language tabs based on validation errors.
+c67c12e6438ec6b76170e948bba0ba07d9fd2486|2026-01-14|feat: introduced the multi language support for service
+758f567c6cb0a7c22e2ed4bdd8ef1850de405732|2026-01-12|fix: sorting for arabic name and description
+ee6e8e101a42aed21b171f00ffb211ccdba9260f|2026-01-12|chore
+43ec23b7bf2385c6c5c1f2563e9ef735aae23da0|2026-01-12|feat: english support for department.
+5237197ef150a781a554503b5a9c3b0edbbbb5f4|2026-01-10|fix: arabic on different sections
+78597bb32e4d3735b2f24fcdd5d7443342272bd3|2026-01-10|wip: city from arabic
+822d2f49bc34b85f3426f6d8db198febe45e5276|2026-01-10|chore: enrich the regex for arabic
+2f61a5e5ce6e990d93a0c5b2ee6bd3aa9a41fa7a|2026-01-07|refactor: move workflow branch filtering from job conditions to workflow_run triggers.
+788479685dbbec1130bbfbc25ade26ffff7e0adf|2026-01-07|wip: console log
+7a376250fcb1da51a30d543b92bbdd8dccbb2f09|2026-01-07|refactor: Update hospital creation to use a translation-based payload and remove the redundant `cityAr` field.
+b6392ee88a5520dd430e818e437a4c387426e053|2026-01-07|refactor: move workflow branch filtering from job conditions to workflow_run triggers.
+ba40a7a7ff7255f8911c8f5e771f7aee2cc4367b|2026-01-06|feat: Use `API_BASE_URL` for forgot password API calls and remove `x-client-platform` header from `apiClient`.
+3a771167197695e21179c8b66ea2e522fbd3674e|2026-01-06|fix: typo on variable.
+1bff9735b9cfe4b0dbf4eb74680736c0695f004f|2026-01-06|chore
+5d077afd4ba8ca8781495ea301901c3786831020|2026-01-06|refactor: extract common security headers into a constant.
+51aa45f9fb762da0d11920535a790b5ceb5ba698|2026-01-05|feat: Replace `x-client-platform` header with `Origin` and `Referer` headers in API requests.
+4affe0bc00b2694b4f7b92a43ec94b04ead9eb47|2026-01-05|feat: Add role-based login restriction to prevent DOCTOR and NURSE roles from authenticating.
+c3ecde077ee6ee96a9095a0610f5794b9349b351|2025-12-27|feat: Switch EC2 deployment triggers from push events to successful Playwright E2E workflow runs for each environment.
+124089814538fec33d32990894fb4503b4f0a5d3|2026-01-04|feat: conditionally display required indicators for price and price type form labels
+3e43139dbc7e1d71f3b29bfc46ef6eab9dce0866|2026-01-04|feat: Implement clearable select functionality, apply to service form price type, and refine service form validation messages for price and price type.
+ecb4cdde172de1037c32309016815cf0a87c2135|2026-01-04|feat: Add unauthorized redirect for doctor and nurse roles and standardize unauthorized reasons using an enum.
+295bee9040ba2dc58d286c0f87c521c03552d3ea|2026-01-03|feat: Add `x-client-platform` header to all API and authentication requests.
+1dbba356578ba837b9533520ce7ba5a14ef4250a|2026-01-03|feat: add validation to require price when priceType is selected
+934d60f6f35a1133b3c86b4893998d722b61b411|2025-12-31|refactor: Allow optional `hospitalId` in `useServiceStat` and refine service management loading conditions.
+0fff7011fd3a0f6e9c485adbff5a550c18cdf57f|2025-12-31|feat: Implement conditional service statistics fetching for doctor/nurse roles, add inactive service count, and update service icons.
+2f83202c9b3732b3e8406b8802d8f091b0609ab2|2025-12-30|wip: unnecessary classname
+ddde02649f1d3669c6c00520525174ca4d9706b9|2025-12-30|refactor: enhance input component with file input styling and internal logic refinements.
+396914abbcdfee67225a3244b160af86933ccd27|2025-12-29|feat: Fetch service counts from the API using `useQuery` instead of calculating them locally.
+5c294fdf5d4cfcc3e5172958c9c03abfa135973a|2025-12-28|feat: Centralize password visibility toggle functionality within the Input component.
+7dd15894b7b6dcd97caa52de6efa376fd7780ca3|2025-12-28|chore
+08413171bca9bf881b5d18a9f4e8bf05e16bfa8f|2025-12-28|chore
+173feda01a41bf83a59efc12061eda2f411fe24a|2025-12-28|feat: introduce dedicated password validation schemas, refactor TruncatedListTooltip props for type safety, and enhance bio and room capacity form validations.
+dde71db0b43c10cf536563318429e63002eceee6|2025-12-28|feat: sort generated dummy appointments by resource type priority
+311c7235570b61780bd3095ef80bfe301f62d05b|2025-12-28|feat: enhance `TruncatedListTooltip` to support custom chip rendering and apply it to truncated lists in room and machine overview.
+f198bdd945cf03bc5da435be344a5ebbe91cf92b|2025-12-27|feat: make password conditionally required in the schema
+050b532797ceae742effdc578cd87dbaa0a2c229|2025-12-27|feat: implement robust password generation and auto-assign to new staff if not provided
+d908d810062e8318ce2f4d1227ff861a05cf6ae5|2025-12-27|feat: added difficulty on password validation. reused on different modules.
+4688ba6b2cdc6a720eceb75453ef3a56b31abb95|2025-12-27|chore: Don't populate add new appointment block for
+3a1fed35de473f9b07916dad676bdf18e38cf2de|2025-12-27|chore: don't allow negative number on room capacity.
+f679ef2b4ca32b9ad7e9103e542f5451c38e197f|2025-12-27|feat: fix maintenance and inactive machine stats. populate both of them
+8cc17c3740fef31cb185c50dc0ea0808c58c297f|2025-12-27|feat: Populate proper error message if staff, machine or room not found.
+55631d0b903a0a460beb5b2390c191f80feaaf78|2025-12-27|feat: Add max length validation to bio and address fields
+4f641e7e09f0555d9e3514a876a1b6a89939afa3|2025-12-27|feat: Switch EC2 deployment triggers from push events to successful Playwright E2E workflow runs for each environment.
+e698aeca0d4c152f0eac6d0cd526ec78827ae219|2025-12-27|refactor: Align staff data types with `IStaff` interface and default staff list to an empty array.
+8693862c4777a906e149d1dc10c10b0439447976|2025-12-25|feat: pass `type` and `title` query parameters to new rota creation link
+b36579a91a86766b709dbc0968969363cb2526b9|2025-12-25|chore
+9d1e8d52569be84a8275a30aca24a2765722a6a1|2025-12-24|feat: display guest email and phone number in appointment details if patient details are unavailable
+3dbf7ca92585ec150688638247a0ff0cc19ef28b|2025-12-24|chore: added guest patient contact info on the appointment details drawer.
+e92656463b7ef7805fab8be70920702d1a2a0287|2025-12-24|Revert "chore"
+e2d473850bbc12bf80e339dee709d351dfd21bf3|2025-12-24|chore
+b7e5fb7e8e7adb57e79923abe08f784eb4d00a45|2025-12-24|refactor: Add error handling to `useCheckIdentifierExists` and optimize staff modal debounced searches with `useCallback`.
+778e8c2e93e7b6da91faf2713496aa4d8fe0112d|2025-12-24|feat: Centralize staff upsert logic and validation, refactor staff hooks, and update related components.
+bc92896ec70cb6fe089b8330a3bcda6600f525e7|2025-12-23|fix: Corrected `ROTA_MESSSGE` constant typo to `ROTA_MESSAGE` and adjusted doctor card expansion logic to only require services.
+a9949d78bb27b9737fa2496b91dde04bd83b9e3e|2025-12-23|feat: Update unavailability breadcrumb labels from 'Set Unavailability' to 'Weekly Unavailability' and conditionally from 'Add Rota' to 'Set Unavailability'.
+a9f49e7ab6b14fc99d250904643003ecb7e91647|2025-12-23|chore
+55bf7ba7d77c765e6dcb10c96ecfd382418c4366|2025-12-23|chore
+74ff86be56aa434fd26e47db4758087df6bfb6a8|2025-12-23|fix: logic
+877bed7209e6731384e54f413f01c80b14012c53|2025-12-22|feat: Enhance doctor card with detailed rota expiration and service status, refactoring onboarding steps to use `rotaLastDate` and `hasService`.
+e95987a21af4098c0cfd11405cf9ee09d9d2a972|2025-12-22|chore: Remove unused Badge component and DEPARTMENT_STATUS_CONFIG import.
+0c01ac0dc59f146a1ac86cfbf54a494ebbbde22c|2025-12-22|feat: Remove department status UI elements and update department form access for super admins
+75a04e095333e339322c4006fd3212798fdb4df1|2025-12-22|chore: Remove GitHub Actions workflow for auto version bumping.
+59bdff072bdceea475c62610d3a1b5cf2ba85123|2025-12-21|refactor: Generalize rota and rota list page detection to include machine resource types.
+d281a0cff9d924e956946386ef57f2630d7c285d|2025-12-21|refactor: relocate `SearchState` type, refine guest mode warning message, and rename `dontShowGuestModeWarning` state setter
+1259bf27af8e38cebe85ca5c9752b149f30e49d2|2025-12-21|fix: reset email and phone search states on data load and remove trailing spaces in form labels
+356a3acfa288be1d4e5651e4ed67b19cb09b8783|2025-12-21|Refactor: Remove unused imports and prop from `MachineDetails` component and update `useMachine` query key and variable.
+59a9127a548cc2785641d20e6000fe81cf839f4a|2025-12-21|feat: Centralize email regex utility and extend Staff interface with image and license fields.
+7f9d2d0e5365da2c55ea9072be5b6f013005f0b1|2025-12-20|feat: Introduce dedicated machine details page and refactor machine-related components and unavailability schedule hook.
+30b8916efa4d4323a9c460d167abe99943171cfb|2025-12-20|chore
+715754e075a389f88e26fcb1216b01300a0f7a50|2025-12-20|feat: Introduce `onSuccess` callback to `handleStaffSubmit` for post-operation actions and refine StaffModal submit button disable conditions.
+e50139223a768248133a09aba09b43f19a1d0210|2025-12-18|feat: Implement debounced email and phone number existence checks with UI feedback and update password schema to allow empty strings.
+cf8e424814032d1aa8db6ae9dad4bb0bfbe4735e|2025-12-18|chore: update login form text.
+12130f78914584492f56c8cbe84bc5144d2e4d1f|2025-12-18|chore: open new page for terms and conditions
+7754ecc5d0b5c92c790d7cabb2692237978dacf0|2025-12-18|perf: Memoize `showToast` with `useCallback` and update `useEffect` dependencies.
+41b1efac93216fd8e1c1fcb325eb32c1d374ac38|2025-12-17|feat: Implement guest patient warning and streamline appointment creation logic
+04e3d94c8c25be60a00b97331f8e6b35bae9d462|2025-12-17|feat: Conditionally render 'Total Members' column based on user role.
+e1e362aac53e3db49d95764519ca73127680089e|2025-12-17|feat: Add role-based styling for 'Add New Department' button and decrease font size of empty department message.
+10f3f3fc4c388c089a080a63a35e0e354836cf96|2025-12-14|refactor: remove redundant user existence check in department role checks
+15390646da80ff29b72bcdaf7eef92f6753b5b3d|2025-12-14|feat: Add legal terms acceptance checkbox to login form, update related constants, and integrate into login page tests.
+1ae064ada3894c04fba5894ce46470f44be0d4f6|2025-12-14|chore
+593631e6006417a8e9caf7a56ce15e593adf16a2|2025-12-14|feat: Rename 'unpaid' payment status to 'unknown' across appointment modules and types.
+9da97325278c39d6287232cd27773104e2b86bdb|2025-12-14|feat: Introduce privacy policy and terms of service agreement to login form and remove sick/casual leave types.
+f843dd415fe77ae20dd757fe9bde942a179a2a75|2025-12-14|feat: Redirect unauthorized patient logins to a dynamic unauthorized page displaying specific messages.
+b16dca1df238aa372f21d52a749db0188a650514|2025-12-14|feat: Implement Redux-based user state management with `useLoggedinUser` hook and apply role-based access control to department features and navigation.
+6473744d752cc099432a5ccfc9b90c0a0016b584|2025-12-13|chore
+2b51a0085adf7cb76801c2c7c546438cff598568|2025-12-13|wip: specialization, as there is no use on the whole app
+658890c52112623c222421b60d49930f7494a074|2025-12-13|chore
+048dfc85e9022469db3be24bd1d26495786a0121|2025-12-13|feat: prevent patient role logins and display a registration closed message on the register page
+4972b9d02aaef9cafeb9c6ae6511aee4fd39a0ec|2025-12-13|feat: Add bio field to hospital and doctor entities, forms, and schemas, and make hospital address optional.
+57d60de7d2963e9f27a0a368ae7e524882c26596|2025-12-10|feat: require price type when price is provided in service form validation.
+b99fe15433ad517aaeef9cefe5b007b03836a0a3|2025-12-09|refactor: centralize login redirect logic into a helper function and use `encodeURIComponent` for callback URLs.
+9aa63b5899a026672998a6c75a2c0183e49c015c|2025-12-09|a11y: Add dynamic `aria-label` to password visibility toggle button for improved accessibility.
+e74753a7f4fa34844bdb46a9ab37b7b2fdc3b2de|2025-12-09|chore: Comment out LoginDivider in login form as social login is disabled.
+39a8bb5ac568b0e0324374858961028a7e196dd3|2025-12-09|Remove 'pending' payment option from appointment filters.
+ecd694cc5e002754f6d41450fd38cd4cbd84989b|2025-12-09|feat: remove keyboard shortcuts from user navigation dropdown items
+3f22abb8a3ca5880676049c83013bf5a4fe1bf88|2025-12-09|feat: Add password visibility toggle to the Input component.
+c3b82077c90df8c18a56dba1560f919c4261980e|2025-12-09|fix: Adjust dialog and popover content overflow and max-width to prevent clipping.
+83075e4dac68ab24325cc0598252fe96b6a70dcc|2025-12-09|chore: Update `next` and `next-auth` dependencies and remove `@auth/core` (#208)
+fe71d6d10724fba79db91ce13f2b310defdf5e79|2025-12-09|chore
+a9206604c3977c10804d032c35beb81b3705cd95|2025-12-09|chore
+84b10045e8a32ea39f1ae60f7e7e8971dd7e758a|2025-12-09|chore: Update `next` and `next-auth` dependencies and remove `@auth/core`.
+241ee0a0d298cea773108881aadd11ad4407c235|2025-12-09|feat: improve session expiration handling by redirecting to login with a callback URL and updating the login form to process it.
+64f60c27b2a2e213792cd73f9aaf703e46525968|2025-12-09|refactor: update rooms query key to use direct array literal instead of a helper function.
+3ec8615eaab38ddb2ba9a48a11492496595db907|2025-12-08|feat: Update rooms query key to use hospital ID and add optional chaining for room properties.
+1a02fe37072aa02907f35762b2f4d4cb0be76eba|2025-12-07|chore: Remove `@auth/core` and update `next` and `next-auth` dependencies.
+712880fde35ddd4c5572a4a4445d428146730295|2025-12-06|feat: Introduce dedicated machine details page and components, including a new machine overview, and generalize resource unavailability rota hook.
+49a04f7ab002c8bd5889c298574475ce688c03de|2025-12-06|chore: fetch room details on machine get API
+6664ea9e6b788fbac899f952ed1a6d81944e5745|2025-12-04|refactor: Wrap confirmation dialog description content in a paragraph tag and add flex utility class.
+038d9747b124ecc69170f07625293659e3846714|2025-12-03|chore: keep consistancy over the file
+514862b60c2f2aac0b5a11ddb471916ad226849b|2025-12-02|refactor: Reorder Zod `nullable()` and `or(z.literal(''))` in hospital schema fields.
+3427a613de3f0f1821778f0b2d24637e13489ba8|2025-12-02|chore
+c41bdf8560147bdd0ce7a0ba5deb9181b9e80d20|2025-12-02|feat: Support null values for license and Google Map link fields in hospital schema and form submission.
+50c8f88a35ed9ecf30e1691cea172998a8377502|2025-12-02|allow users to set license empty for the admin.
+0b8ff0c1c2ce39bcfd48474f1e56322c813fe96a|2025-12-02|style: Remove z-50 class from multi-select remove icon.
+c347a0f1b23b453c2e2250e4f16fde77edcb23b0|2025-12-01|refactor: Centralize time display utility and apply 12-hour format to schedule list.
+b7686cf986f03d0c2078ed3ac030d37205c4a027|2025-11-30|chore: doctor-service machine multi select width.
+bfcfd2ad86d83d164336dd012bb1157d7c8f3cb4|2025-11-30|feat: Remove DialogFooter import and add `asChild` prop to `DialogDescription`
+93ef8d663361727700503e2db51a41038a941291|2025-11-29|refactor: move schedule preview into confirmation dialog description and add inline display option.
+84d8ed36926a52e85d1e3482fd0c46efef91af48|2025-11-29|chore
+0e32c7fa01f7cf10f10a7f842ab69241978339ec|2025-11-29|refactor: update 'Base Selection' label to 'Reset Selection' and increase its font size from 10px to 12px.
+cc9b1f6a3b935bf9c6afabae4d05eeb5d1eda0be|2025-11-29|refactor: Rename `SelectionBase` to `ServiceSelectionBase` for clarity and refine service form conditional checks.
+c4c54f10462d3185fbb569556d970b38254250bd|2025-11-29|refactor: Move rota skeleton component and generalize resource unavailability schedule messages and cache invalidation.
+9de5f67e15816bd2348ba015904c2b2544b2a3e4|2025-11-27|refactor: Update `toQueryString` to accept boolean and null parameters, remove unused import, and adjust dialog text.
+7dffe8ac9b89932aaea38eba9ba5169445e5e541|2025-11-27|feat: Add `listClassName` prop to multi-select components for custom dropdown styling and adjust dialog content overflow in service forms.
+6d7d2cde92cf1c7fa4602176c06c85f7641b3988|2025-11-27|feat: Implement confirmation dialog for clearing selection base, add toast notifications for selection adjustments, and refine selection input disabling and logic.
+8f42ce23a58a41e4950aab114f78dd410561f464|2025-11-27|feat: Automatically set machine name when machine ID is selected.
+168da1c456e6ca1f7f3c56df22a015cffd456341|2025-11-27|fix: Add userRole to services query invalidation key.
+e79dd8587f9c613d1334f1e79ad7d415b0bb4092|2025-11-27|feat: Include `hospitalId` and `userRole` in service query keys for improved cache management.
+2cb18590b3dd4312579ea712ca3a237ac59396f7|2025-11-27|chore: phone number input on staff creation and update
+08d08b105890d7f138cfc2f190fe524afc32b122|2025-11-27|feat: Implement dynamic filtering of selected machines and nurses based on allowed options and refine service form selection logic and UI.
+e5a8720a5a5b16a317a334322b35ee453936f81d|2025-11-26|feat: Implement interdependent selection for machines and nurses in service forms.
+276deabdb5dee2d6b21b43116f3c330691604f22|2025-11-26|simplify `useDeleteMachine` callback signatures. removed unnecessary types.
+16ca72200fde09b100d3e2c853e37fa551c95d71|2025-11-26|feat: Add `excludedValues` prop to multi-select components and use it to prevent duplicate nurse selections in service forms.
+48c96f09f9df85214cdfd4ba950dfd4c2ea4fc81|2025-11-25|feat: Add `excludeIds` prop to `EnhancedMultiSelect` to filter options from the dropdown.
+b41762b9ee9bc8025e621376badfb460299a356a|2025-11-25|refactor: Generalize rota creation and update logic into a new `useResourceRotaCreate` hook, removing the dedicated room rota hook and type.
+6e89c4033fdc03d0a66381de5feae6ea0979eec7|2025-11-23|fix: handle undefined values in TruncatedListTooltip labels
+b7f0c4155c9966a00cda1eb296d1735d1c6da946|2025-11-23|refactor(unavailability): rename getBreadCrumbItems2 to getBreadCrumbItems and simplify url construction
+77531fd33a564b99e60ef2ab97b6ee8695c802d5|2025-11-23|feat(machine-table): add machine availability navigation
+f12ee97c6b1f8b41279d84d8ffad6d5fe85e892a|2025-11-23|refactor(resource-unavailability): reorganize hook files and imports
+0814f8b34700b6c0db6d0b7751348be7c363d025|2025-11-23|refactor(resource-unavailability): consolidate resource unavailability components and hooks
+80dcd7d75b8e1d9a0e7801cab31965daf11fa4c8|2025-11-23|refactor(resources): rename room-unavailability to resource-unavailability and consolidate types
+4ce7c4ec38dd1c3018db66f64fb19ae9462c5405|2025-11-22|feat(machines): add machine unavailability scheduling feature
+3440e8c6dcfc669e8a8b14c6e407ed6b643bfdf8|2025-11-22|fix(use-appointment-resources): ensure unique rooms are returned
+b289a0847b02ea6d79964995a281d5cb42598470|2025-11-22|feat(appointment): add nurse assignment support for machines and rooms
+395a80b532d6be35df4640e7b382fc8ad9131495|2025-11-22|refactor: remove 'other' gender option and fix machine selection (#183)
+2660bd3d0eba16d20453bb20a1e5ba5e6626e9c7|2025-11-22|refactor(staff): centralize gender types and options
+3756c7df3d881c6db8a20af6c98fefb4ca46019b|2025-11-22|refactor(appointment): extract next step logic into separate handler
+2d4ae4a8f965776168818371549ce9a86ade30e1|2025-11-22|refactor: remove 'other' gender option and fix machine selection
+6ede21c4f84ddffb56d26fa571ab87ec5e00e35d|2025-11-20|refactor(room-schedule): simplify url construction in schedule creation
+33439579ad916c25ce6cabe824a76612f003e72c|2025-11-20|refactor(room-schedule): replace local state with url params for pagination
+82366a18ea307e01527210153341d119c4b436b7|2025-11-19|feat(rota-list): add day sorting to time ranges display
+c4cdfde4f04e864b8acdceededb539b0419f86b8|2025-11-19|fix(day-time-picker): prevent time picker rendering when unavailableAllDay is true
+329b06de35e82f624a57804a0f9ce2ab55997c1d|2025-11-19|refactor: improve rota schedule preview logic and fix url formatting
+5856543f1ded3d2d081467cf105c80965fc4981a|2025-11-18|refactor(rota-list): remove repeatWeekly column from table
+99850b4425f56d09829fa690480d20ca39e7ea86|2025-11-18|feat(room-schedule): add pagination and date filtering to room unavailability
+231f197fe627c09b633024838744575833b1c703|2025-11-17|fix(room-availability): use search params for date instead of params
+5eb3f2aaffc72053a419d41d0fd42816737f9a9a|2025-11-17|feat(room-availability): add range parameter to room unavailability hook
+2b857f8f2b785553c61e3d3cc1d3f77f7212421e|2025-11-17|chore: room unavailability for days for whole day unavailable.
+f9e6dd5bece100da715dff5374e7474626cfa139|2025-11-16|chore
+d20e0d6e36b97ff80b71b26b59fb1ced6252cc0d|2025-11-15|feat(service): add room assignment support to service form and list
+a793535638be01b6e35b66ff6c9eb913e9f2a917|2025-11-15|refactor(rota-list): replace table implementation with reusable component
+871bbddee0f7b8adbfeba4353a3d3b82d2e699e8|2025-11-15|fix(hooks): disable retry for room schedule and unavailability queries
+a878eebe05951310c01fade6d5c8667c5ae87cd8|2025-11-15|chore
+9c1a325f5f99a6570855582bd45ca1c7a415411d|2025-11-13|feat(rooms): add breadcrumb navigation to room schedule pages
+3824215e09766e9a5c00018e15b0f140ccd9a48a|2025-11-13|refactor(use-service-form): sort service rooms by priority before mapping
+893b07b22814b81d5cafe141902e2bd138c7fcf8|2025-11-12|refactor(service): rename updateData to dataToUpdate and remove unused import
+829019cd8494b650798bc7f0dc3ad635b60a71b8|2025-11-12|feat(service): add room assignment support for services
+9853f22298211d9ceb17022f3f1196a26608e80c|2025-11-12|feat(validation): improve google maps url validation
+bb3e2578e212d43b607981f8f85b4dcab60b75e0|2025-11-12|fix(rota): add missing dependency and improve key handling
+330e4118ff0ee09f0bba3680f18cae36ca6bc367|2025-11-11|fix(staff-modal): position department dropdown to top to avoid cutoff
+ca563d419a12a1becc85114deddc7d27b7ca0607|2025-11-11|feat(types): add WeekRangePicker types interface fix(hooks): correct typo in use-selected-room filename and imports refactor(components): extract WeekRangePicker props to types file docs(staff-rota): clarify invert prop documentation for rooms fix(rota-list): improve unavailability display formatting and add edit link fix(day-time-picker): add missing dependency to useCallback
+38e6483d7e806778a139f2c911f64b33ced38cfe|2025-11-11|feat(hospital): add google map link field to hospital form
+635bb1d0385f1afc6446f99a7c59c853334d9ffd|2025-11-11|refactor(availability): extract all-day unavailability check to utility
+6baf0e056682e542661749a88136b764dc081d3c|2025-11-10|feat(rota): add note field to room rota creation
+31250c3656a6bdcd41edcdb2bee0ab3296527c63|2025-11-10|wip: unnecessary status
+3f112e926aa6e894a224381ada4b97e4133800f5|2025-11-10|feat(rooms): add extra actions to room details overview and improve navigation
+45d2d6057e88ceaf7ba2a6d7f1c251ab199627c5|2025-11-10|feat(room-rota): add room rota list page and update related components
+e670ed520a452dc4e6eb05da3482e0e0488bc3ba|2025-11-10|feat(rota): add room schedule list hook and improve day picker
+32bb5f6074550ed55a0f5319b331f549cbbbc12c|2025-11-10|feat(rota): add room availability management page with edit and save functionality
+595e2d36f085899d073f641f5f77555d983c7428|2025-11-10|feat(room-availability): add room unavailability management hooks and types
+bb52af6c29e144a658bce91456665b608cdc5e76|2025-11-10|feat(rota): add week range picker component and update switch styling
+54c8af8d5281f2eac9d4a8d6bb30ce9bd19ef890|2025-11-09|feat(components): add invert styling and availability controls
+7d7f2c55adaa4014670994e4a4389c0df6127815|2025-11-09|feat(rota): add room availability skeleton and schedule creation page
+bba26e884dd140027e7c9a1651988f7b7f1a45fe|2025-11-09|feat(types): add room unavailability types and extend DaytimePickerProps
+9e3121de3629d3f6b4dc083a1dc841e0c39b9266|2025-11-09|feat(room-rota): add room rota api endpoints and hooks
+c36769941ee8a44cc431adc63f4edeebf3371eb2|2025-11-09|feat(room-rota): add hooks for room schedule management
+52294517d77f00370829f3b0885b42d42c35498a|2025-11-09|feat(rooms): add selected room hook and component
+bb5d7a53ae373b65910d63c660be9358d656f4ef|2025-11-06|feat(staff): add license field to medical staff (#168)
+58ee9d2c1979bf2646a6be90dbe43ac6b41035e3|2025-11-06|feat(StaffTable): add license number column conditionally
+59b0e781c9ee8b4a6f5d80669a2bde620bb9b8f8|2025-11-06|feat(hospital): add license field to hospital forms and schema
+16c493ec824011090a0e97c35dff1d8fce8e2363|2025-11-06|feat(staff): add license field to medical staff
+0fc00f257332d59e8da49eef302472b076c2a3e9|2025-11-06|fix(use-departments): include hospitalId in query key and add validation
+36f48056657c3214076f49d35183731f68974257|2025-11-05|feat(department-selector): add support for filtering departments by hospital
+d180cc8586cdfc886acc58d6d915807a242e9330|2025-11-03|chore: bump version to 0.2.8
+e52481ea613f02ee7649436cceba64bb9b4e2dd1|2025-11-03|refactor(service): remove unused dialog components and update status label
+b77ccfc2bb727ff800de10441ddf9569187a728e|2025-11-03|feat(ActiveBadge): add showInApp prop to customize inactive status label
+4628f817b25f3e6dd9caf44407a43363611fe9bd|2025-11-03|refactor(service-card): remove isNested prop and simplify component
+b0b2033aa47f1f3404df166e9415d611f3cc7bc3|2025-11-02|chore: bump version to 0.2.7
+5194bc808ba108a1c01c5c2015376f96e02cd0cd|2025-11-02|feat(service): add status field to service mapping and display
+ca8b3ef2d8c9bcd151a2f077da7d80d7df22d8f4|2025-11-01|build: update package versions to 0.2.6 and dependencies
+74456586fe8e5dff8e46493dfa93ccfd6fc52405|2025-11-01|refactor(use-staff-availability): optimize refreshMonthlyData to handle multiple months
+1f8e64e02ed96c4a8f3b06ca74179df0ec82b715|2025-10-30|chore: bump version to 0.2.5
+5c628d804912a12f7fafc605fe7b562605cfd714|2025-10-30|feat(appointment): add status filter for services query
+510a1ae3aaafa0a497858986c3fc73cc161c7a25|2025-10-30|feat(utils): add date formatting function for appointments
+e37e391b7fdc3817d9d6a7a031dd76a27ebab752|2025-10-30|fix(use-departments): add hospitalId to departments query key
+6ef468e4f3030a211538cf5f7bd799736ec41e7e|2025-10-30|feat(utils): add date formatting function for appointments
+9d3d34b190ea7a0bff9ccc7fd413ce6d2c00d266|2025-10-30|chore: bump version to 0.2.3
+c5af91b7d7ce1abe261960c22e2c0602c0193fb1|2025-10-30|feat(departments): add hospitalId support for department operations
+2c3d25f5a7b3b8507c93f8033b4ac37e0024f0dc|2025-10-30|chore: bump version to 0.2.3
+c00328ab59f262d6db563f42fc5abce8b3f41d58|2025-10-30|feat(departments): add hospitalId support for department operations
+2c517f20efdcc4831001dab9a40a8da69595d2be|2025-10-29|chore: bump version to 0.2.3
+b944e1b146871adace3b2b1908cbdf6d7519ed5e|2025-10-29|fix(appointment): clarify timezone and make patient name required
+204fe67be7b1b4b22cb53918aafb5701755496a4|2025-10-29|fix(appointment): reset time selection when overrideDateTime changes
+13a98fdcc995bcf3a7517dd89445b10f075bab59|2025-10-29|chore: bump version to 0.2.2
+99a0e898962a2a6eb4ac2009f4576393095abdf7|2025-10-29|chore: bump version to 0.2.1
+8a0291f3b15ec97587ea837a09a9f43897032c39|2025-10-29|refactor(appointment): rename staffId to doctorId for consistency
+f93507910e48da688d97364967b0de75dbf29aff|2025-10-29|fix: update version to 0.1.4 and improve type safety
+c53f451fc487a7cbdaee409cbd04e80481d28e81|2025-10-29|refactor(appointment): remove unused duration prop and clean up time slot generation
+4a2bc8f82cf015aca5e324b5911a5a31c0b46f80|2025-10-29|fix(schedule): use local timezone instead of UTC for date formatting
+4dde3322a92b9b38c9cd21794b26b32610d97fbb|2025-10-29|fix(utils): use local timezone instead of UTC for date formatting
+8a0ff107a65c1f31a1e007e0e5fa1697ef3356c4|2025-10-29|feat(appointment): add overrideDateTime flag to skip resource validation
+8fac4cff167d1080781d020ccbbcd6b9eb6bdd58|2025-10-29|refactor(appointments): improve mutation parameter structure for clarity
+ab422b90f8afde9f80c7c7cece12adbc9eb0aa02|2025-10-28|feat(appointments): add support for force creation and guest mode
+58d64311ddc8584bfea8ad37c8b39dd3ca7eebf3|2025-10-28|feat(appointment): add override additional details step component
+5e97bc2edf8e878c7b1550ce03eb3b8398f131fe|2025-10-28|feat(appointment): add override appointment time slots functionality
+1af07296d7032bdf331de15b597b54ced3d112e0|2025-10-28|feat(appointment): add override functionality and guest appointments
+1f710ad7eed5885f87e1f05eeb3849d07c51cc92|2025-10-28|feat(appointment): add guest mode toggle to patient info step
+0a8f50d5650340cfbb3fbaa69ec5f07ba66ebfb1|2025-10-28|feat(appointment-form): add guest mode support and make patient name optional
+5aeb65eb452acc0c3ae0d8c2c9ec7895abff938b|2025-10-28|fix(day-time-picker): disable switch when in editing mode
+1c9299f5614c10a2b2be3ce9eac89d5994a0d3fa|2025-10-27|fix(timezone): handle timezone conversion for appointment slots
+2ac1115ec85d8dd4d4ada76ab13c180c3e7e9992|2025-10-27|fix(enhanced-multi-select): adjust checkbox alignment and spacing
+75475e31150a07e74963b1520a3f6bc5c60f3129|2025-10-26|chore: bump version from 0.1.0 to 0.1.2
+fe81c755070236c1df0cc11aba32e6b3054e1622|2025-10-26|fix(enhanced-multi-select): improve checkbox rendering for single select mode
+02ec5aaa965424b55ab21029d4c4d3bf86469e7f|2025-10-26|chore: bump version to 0.1.1
+f158450baa1ecdc7d182e87b4fc8940d7ed2b192|2025-10-26|feat(appointment): filter out past time slots when date is today
+6b9d430f2bb4833ed88f8ef76b842bf08fa71038|2025-10-26|fix(login): replace toast with setError for patient login error
+a3ae9e830093edafa6027153129af7f4461a59f1|2025-10-25|feat(rooms-multi-select): add side prop to control dropdown position
+20a2a483eba9bddb7b297ad651f032310575a2a7|2025-10-25|feat(auth): add patient role and handle patient login restriction
+8cf21a2232fdde58bf35dee6fa763eecb2751a9d|2025-10-25|refactor(service-mapper): use thumbnail instead of image for service cards
+143824e568e8cd402d76e24a9002fedaaf8d3809|2025-10-25|fix(auth): handle url messages separately for errors and success
+4134cbf8232642040539513357a4a3850874577e|2025-10-23|fix(services-info): handle empty brand value in machine group card
+a442a836fe4080f062f59ce8c2115960e9c95d20|2025-10-22|feat(use-machine-groups): add brand to search criteria for machine groups
+bff248c4c12872e979f75d7e99734fb4024a236f|2025-10-22|feat(machine-group): add brand field to machine group
+bd0ad25763a0b514689b2f086373540132709724|2025-10-22|style(ui): add min width to multi-select and adjust staff modal layout
+5667ee4e3a2c034a17b28d39154efdd5d1bb372b|2025-10-22|refactor(ui): update dialog scroll behavior and checkbox component
+18a4039c2a0bbb251fa96cfbd5052da7ecb8b555|2025-10-21|fix: filter active doctors in useServiceInfo hook
+99472fe75f33d8b6a637ed3a52002c8f7dab41ef|2025-10-21|refactor(staff): replace departmentName with departmentId for filtering
+5f5c1b9275d38f2a7c54847ff8c18be0be24d697|2025-10-21|feat(staff-filters): replace department select with reusable component
+a4f72dabad09c953c291192c7803ac6e08b2d70c|2025-10-20|fix(machine-form): add max height and overflow to rooms select
+588d5c205f3598a3f4044aa1a2ba4c80a7266a69|2025-10-20|refactor(components): replace select components with reusable searchable selects
+935a1fb4c7604c634749fc6c3ca05999c9067c71|2025-10-20|style(login): adjust layout centering for login form and OTP card
+bb14ef2fff54b18d3e66f21a519576b5d75336eb|2025-10-20|feat(auth): improve OTP handling and error management
+4c96148e75215f440f272cf6b591a508badb53ab|2025-10-20|fix: remove redundant OTP state clear after successful login.
+a96f2833b1c2c5b4f280cd3061c908559ac60748|2025-10-20|feat(auth): add OTP verification flow for 2FA login
+8b2a6a9859fff5290dc8ceeaddf8a65a2fac7635|2025-10-20|feat(auth): implement 2FA login with OTP support
+0d46415c0d8d984dee3b9d893a71c0b3ec730f9c|2025-10-20|feat(auth): add OTP verification component with resend functionality
+ac753ac8c91dfaa0c008a3be213b9b121042e09f|2025-10-20|feat(auth): add otp slice to redux store for verification flow
+7e709ea94042b76e19f4cbb5d63823893fbecc75|2025-10-20|fix(multi-step-form): move displayValue span before password toggle button
+beabbdb92c7bba46bab5655b6194a48685d1982b|2025-10-20|feat(settings): add city field to hospital settings form
+933dd0ed3e88f5c9115276e9d9625347a3dbdee8|2025-10-18|feat(multi-step-form): add password visibility toggle to selected fields
+b5a3442be7ec6034c722b1a0aed14f991b2a46c1|2025-10-18|refactor(forms): replace PhoneTextField with PhoneNumberInput and update validation
+0fc441412c6a416f28864ee17771631b47208fb2|2025-10-18|feat(hospital): replace city text field with searchable select
+dd2b6b7c38cf8a810417fd1a5c820a166ed0f78e|2025-10-18|feat(staff): add serviceCreated flag to onboarding steps and filter doctors
+fe2ab3a282eeba45e6871b11d6ece473ad321036|2025-10-16|feat(StatusBadge): add 'confirmed' status and update color styles
+c931d5364c082394ab82e972489e4a8f04ea0ec3|2025-10-15|Revert "feat(appointments): improve appointment edit form and data handling (…"
+29c597ab1933d3921dca4c6167532caa44a09b32|2025-10-15|feat(appointments): improve appointment edit form and data handling (#102)
+b235f38aa5eb7d2d0147e45eba175b6062973e0d|2025-10-15|feat(appointments): add nurse selection to appointment edit form
+5a30fa28992d5de535b452a3445305873d9624cf|2025-10-14|feat(appointments): improve appointment edit form and data handling
+eb0205de58515310482b3c7247a1cc916a1c82bd|2025-10-14|chore
+b9d0ae14c38e4ab26373a9615790de9bf229f141|2025-10-14|feat(appointment): add time slot filtering and popover improvements
+1e01591394e13ff30ea9d4b0b16fd9d0bc78964b|2025-10-14|chore
+3b360a3c44a824ca955a63b0694f22e0e4183fe1|2025-10-14|fix: reset machine fields when room selection changes
+faec42aa559c4af3584bd13cb646f62a4e7656ac|2025-10-13|feat(appointment): add unavailable slots display and conflict status
+cba67f8f2ef637ed27e346ae04f7cca832369596|2025-10-12|chore: remove the initialFormValues dependency from the useEffect.
+235d21f25b6da6aefe387ea2d0e507d24dc3244e|2025-10-12|refactor(admin): replace popover with popover-without-portal in hospital-selector
+87761cca275d989f831827d984f8a832bdd92a2a|2025-10-11|refactor(consts): use env variable for appointment endpoint
+6c581307f1f9d60393c1471aa9e59163a4d8c2f5|2025-10-08|feat(components): add reusable truncated list tooltip component
+d222a684bf3ef7a4a2185e1b95c025b84fbfb0ff|2025-10-08|fix(service-form): change undefined values to null for form fields
+c4fc15dac66a1a4738d8dc98f578ef5b062d06cc|2025-10-07|wip: machineRequired when doing update
+4230bb0f02db772fe4ef0fba984f3e652b49d045|2025-10-06|feat: improve empty state messages and add tooltips for machine groups
+b0b40b96f1d7a7b3be1e6bdc59ad08bdc1da83dc|2025-10-05|refactor(service-list): replace any type with Column<IService, unknown> in table headers
+4bf3168d693d9481b8abb0701585aaeb555114b7|2025-10-05|fix(service-form): add validation and error handling for price type
+32e31ca38d3715503bb2b33a68654816179e9fc8|2025-10-05|feat(service): add debounced search to improve performance
+e4e3bf288e58c856b389d07a586b8672094c6196|2025-10-05|feat(service-form): include service name in edit dialog title and expand search
+b0d81a3c20ebf14a2a9314cd161922c419098c09|2025-10-05|feat(service-list): add sorting functionality to table columns
+e579c329cd7276de0fe584c222dabb16b3aa1385|2025-10-05|feat(forms): add confirmation dialog for unsaved changes in machine and service forms
+97bbc26b42ca990c28d4596cb10d2cd7d9178913|2025-10-05|fix(forms): reset form values when modal closes
+36f6e1f58a16b9aebcd47a5de1648769f98bb249|2025-10-04|refactor(use-appointments): remove unnecessary updatedAt from setQueryData
+2bc09049f0fb511dbd14c4df3bffa6fa2e6aaeb8|2025-10-04|refactor(forms): remove redundant "(optional)" labels from form fields
+a2d39d285af51a1fed425dd3f0036089c613230e|2025-10-04|feat(appointment): add query caching for patient identifier check
+304422b7ec218205757e3a423a5dc5f5711e34dc|2025-10-04|fix: prevent expansion when rota not created and clear user only when found
+d36ccbfc6d5cfe8e1c69ba3dd4bbb498a569bf69|2025-10-04|refactor(machine-filters): remove department filter functionality
+bb3563072df33d0b4c08e279e801882b07dce682|2025-10-04|fix(service-list): escape apostrophe in description string refactor(enhanced-multi-select): remove debug logs and add missing dependency
+c177a109abe096260acbfbc3198d48b08567da5b|2025-10-04|refactor(service): remove serviceId field and related validation feat(service-list): add empty state with create service action fix(enhanced-multi-select): improve single select behavior style: update button labels from "Update" to "Save" refactor(machine): remove department column from table refactor(machine-form): reorganize form fields feat(machine): add maintenance status option
+a22eb81d58911ac373c9ee16b592d11ec800da60|2025-10-04|fix: handle optional fields in machine filter query
+717ea7af8e7454d1211fe2a108b1a63b7fe88f50|2025-10-02|feat(components): add side prop to multi-select components and adjust service list columns
+afc457da972ee39adc79ab93a72a53fb859af25a|2025-10-02|chore
+e198f44561e4d1dfcc76e15ad2efb33c97fafd5d|2025-10-02|chore
+a9f2cf23d5230789d733798147cb3dcbd737c693|2025-10-02|chore
+c7f9ec7870db69dc2b4f5f03e29fb2034d0a62b6|2025-10-02|fix(appointment): handle machine selection for doctor services
+5362e0e1de13071b2493d24c54ead956787399ab|2025-10-01|feat(machine): add machine group to machine interface and table
+ffb121b0a519d9b9adfe7a6c2f5ca1a02f29f115|2025-10-01|chore
+5a753d9cfb5e712af76ab3d916b02bacfada174a|2025-10-01|fix(patient-info-step): handle undefined values for patient form fields
+72974d8e09c6d88c7b68b2656b48d45c93e5a02c|2025-10-01|refactor(appointment-component): remove hasRota prop and simplify services rendering
+523fba42392ab14fbe190c829628703852745496|2025-10-01|refactor(date-formatting): centralize date formatting logic and improve display
+fe8e1c37137676b30fb1b0c24e80cd144b4ffd9a|2025-10-01|refactor(service-mapping): rename doctorCode to serviceId for clarity
+f03f301c2de61f8967635502ee9d9793f8d26494|2025-10-01|feat(phone-input): add countries prop to restrict phone number input
+1c49b90ed73b88524e326c26d80033e65590fc4e|2025-09-29|fix: replace ChevronRight with ChevronLeft in expandable cards
+8e144787f1770e49dfc7a737783b38cada5d5bf4|2025-09-29|style(avatar): update avatar styling and card layouts
+46d61e5f343e6a5eeebc3ef4bb906fd973a2dd91|2025-09-29|chore
+5618246e3bd51a36305a942df29ec37898be6bbe|2025-09-29|refactor: remove HEADER_FOOTER_HEIGHT constant and inline values
+230345e1064b9e1a70745bfc7715a14cc4157eef|2025-09-29|fix(forms): change overflow-y-auto to overflow-y-scroll for better scroll behavior
+4c5c3925cebd6fab9895fa8d582edbd230ddaf58|2025-09-29|refactor(forms): adjust form container heights using shared constant
+79aaaccd8b2b57e32b245aac7ae8c158dffbdfd2|2025-09-29|refactor(types): remove example responses from appointment-availability
+746f3077dfb7ba6bd3ec49bc8e40f292fb4f146a|2025-09-29|fix(ui): prevent default event in multi-select button click
+fb132511a350d77303ff808691ce17ec8933205e|2025-09-29|feat(utils): add error message normalization utility
+3af633f460fc768004354e127b9bd63d73a5f33a|2025-09-29|refactor(appointment): remove disabled prop comments and simplify phone display
+1b7d80b756cecec596d52066cfcdfdcce91acf12|2025-09-29|fix(appointment-form): correct typo in patientGender field and update phone field reference
+74c8aff99156ccc8ef0c18866364234750eb07b1|2025-09-29|fix(service-form): adjust column width and clean form data before submission
+5963fe059853d6863cbd21edd5943a4d81424c88|2025-09-29|fix(appointment): improve pre-assigned resource selection logic
+69db28614902fbd5039058b0d01590763b85402f|2025-09-29|fix: ensure date picker disables past dates correctly
+51e8891560386b93c38f25d572a8a6aefaf3b20d|2025-09-29|feat(enhanced-multi-select): add showAddButton prop to control add button visibility
+aef830ae99122be3463cf575f77535eaecbb1a63|2025-09-28|style(dashboard): adjust spacing and container layout in services page
+902beaae86c615e6b698d86c5cea2c86f765477f|2025-09-28|fix(service-form): make service ID field optional and update validation
+c6a0d4d95aa09bfbc564eea21254b8f6be5e1ac4|2025-09-28|chore
+d04b194477af3b676606ac37796738b2e1e00778|2025-09-28|refactor(appointment): update payment status options and remove unused props
+0e37873f65be7bfc901e4b6c75146049d52b431a|2025-09-28|feat(appointment): improve form validation and UI in appointment flow
+c716f4c8d1a097468af53c6c07ad44234344768b|2025-09-28|style(machine-group-selector): improve layout and readability of machine group items
+3a00a35143144862e65763cedc3c39bbccdc4d14|2025-09-28|feat(multi-select): add no results button to enhanced multi-select
+a48b5b9c56513a083c037037ea81fd2a03eb34e0|2025-09-28|chore
+9eca0d1e853dcbd7441322afc17984a04a2002e3|2025-09-28|refactor(config): rename gender field to patientGender for consistency
+31c915cc0a63260bff2b75545bb4e900c4a1c973|2025-09-28|refactor(appointments): move appointment creation to calendar toolbar
+65b2a912748e5b6a24fd147a0979b7f136f358c8|2025-09-28|refactor(validation): make serviceIds and nurseIds optional in machine form
+3566a94278ab29592b279be00fb0ff28150b592e|2025-09-28|refactor(service-form): remove machineRequired validation and singleSelect prop
+1dbcfff0f982f2ad8592d8708a00e26e1b503e90|2025-09-28|fix(appointment): handle doctor and nurse id based on service type
+b00a15125233a9af644cf3f8568f33be3d9c11ca|2025-09-28|refactor(appointment): improve type definitions and component styling
+a774ef2cd1ba6dab13045391a3b981b914b9c915|2025-09-27|feat(appointment): add patient lookup by email or phone
+787f541ec070334b8d39e1c7001da45047398e63|2025-09-27|feat(appointment): implement appointment creation flow
+4f7044c0d2cc58d0896c117730c24cbd878c3930|2025-09-27|feat(appointment): enhance appointment form with improved validation and UI
+73dd1d15f9353fd6c47021d7edf2712afbed28b5|2025-09-26|feat(appointment): improve resource selection flow for doctor services
+4c5e063146b47dfe3328e707f91831c214a56529|2025-09-26|feat(appointment): enhance appointment booking flow with resource management
+91ea61f34bf2ee0b23f2cf68363ebd8403ac1c34|2025-09-25|feat(appointment): add resource availability endpoint and types
+0f753b70fa4a76f42d4a8ee7cccab749cc83e4b3|2025-09-25|feat(appointment): add appointment slot selection functionality
+167bc2bc94164cf975f9ebe440883e8371db268e|2025-09-25|feat(appointment): implement multi-step appointment creation flow
+a622cdc53f407984a8ee2b229dc62ea8262502a0|2025-09-23|feat(appointments): add payment status filter and improve appointment filtering
+7da835af64a3c3adcca9fd462e610be457772de2|2025-09-23|refactor(components): simplify table components and update service labels
+fba84c7d7c67112e49d2347ae857690e9fdbcecd|2025-09-23|fix(use-machine-groups): update dependency array to prevent unnecessary re-renders
+a3770dadab329b73e05fbb77905a5add6795fb13|2025-09-23|fix(forms): handle undefined values in number input fields
+8d6319c82d2a92f2bee509304ae3932ac2f8770a|2025-09-23|feat(appointments): implement appointments feature with filters, table, and details drawer
+f82ebe0a5864bfb94d3f79129ab9af0477537363|2025-09-22|chore
+e2bfbf794f97a3338d32697be3d3b4958694f697|2025-09-22|refactor(use-rooms): simplify query key to use constant endpoint
+f2d5878a7a05aa34c2a619ce1d62a0ef6af40135|2025-09-22|refactor(components): clean up and improve ActiveBadge styling
+9e5fad0a038cfc47f61e54f93a2f24449f8b82cc|2025-09-22|feat(machine): add maintenance status and improve form handling
+83ae1382565f1cb58d40e461815676d686a3fa0d|2025-09-21|fix: correct spacing in form layout and machine list display
+ad2d6679eb1208d072b24406a3a9b031c6876531|2025-09-21|feat(table): enhance table columns with sorting and ActiveBadge
+f52b658d4ef4154f03480773f7066df9d431fed4|2025-09-21|feat(machine): replace department with machine group in machine management
+d8a4efe3ec812efce84c6fa0cefd8a994040e6ba|2025-09-21|refactor(machine-table): rename column width props to use Class suffix refactor(machine-group-list): simplify action dropdown markup and add filters to data hook
+f30ec5dccfd320a690bd77abceca36c073e8da88|2025-09-21|Update page.tsx
+f99f946b6b782cf87200ee388ee47845fa7582b1|2025-09-21|chore: search by description
+4098bf32c36a06652ef8b351df1483d45651af84|2025-09-21|feat(machine-group): enhance machine group list and add new group handling
+46ef336be2563b67e18a7080502efae28e8914e4|2025-09-21|fix(ui): improve department selector popover and duration picker layout
+41c119023bf972514f6d07fad2b4bc6f4a962305|2025-09-21|wip: unused useEffect
+7c97934a3cc2fef18e8dc471e5d5fd10ad8c6503|2025-09-21|refactor(machine-groups): simplify data filtering and sidebar navigation
+3dd8eab7eb08529872ba7199538ba62d49d0e4a5|2025-09-21|chore
+b8f68fdf646f91075d363ba37b974f5cf249bc40|2025-09-21|feat(machine-group): add complete machine group management feature
+f95dfe2b7e33679a3c36c9c3efa10f4e84d24879|2025-09-20|fix(service-list): update search placeholder to reflect service type
+2039fd27a790194b105346f2a4465c61c4c073dc|2025-09-18|feat(service-form): enhance form validation and add machine multi-select
+9f9527473cf31c0cb66f733283d561914931aa20|2025-09-17|fix(service-form): enforce minimum length for service ID and remove tooltip
+908b424f2c3c6ee4c2afd8b0547120aeb4bd5f1b|2025-09-17|refactor(dashboard): consolidate service management components into single module
+c7eb2e062099045855cdb0130fc77ec1a943edaa|2025-09-17|chore
+8301644c7508f7a4573f5b0980669d1aaa3d2c3a|2025-09-17|feat(service): implement service form and management enhancements
+a706544841d7b2720db25261df917cea1851b4ed|2025-09-16|feat(machines): add multi-select component for machines
+58f362e9c65303a8b2e82643515b79719f2a6036|2025-09-15|feat(service): enhance service management with type-specific columns
+f8bfa7aa3f98a2bb09041af72b1b9f3133dc67e1|2025-09-15|refactor(service-management): remove client-side filtering in favor of server-side
+50feb205afc37d19bcf33f6260a7e6d83c95ed4f|2025-09-15|feat(service-management): add edit and delete functionality for services
+94510cdc7555b89d9b798163776d379d81396add|2025-09-15|feat(service): add service statistics feature and API endpoints
+bd4994d853af07972ef46599175e3a78a56f6f25|2025-09-15|refactor(service-management): simplify service filtering logic
+6509e6cc38b24cf7524181f802abc4b342074ab9|2025-09-15|feat(service): add service management feature with filtering and table view
+22055072e7cbd455059940ab66f5ecf43287b39a|2025-09-14|fix(use-machines): correct room removal condition and query key
+ef9ea6a91881b02e813b45ee576a506502f80a21|2025-09-14|fix(machine-form): make description field optional and update validation
+d805aec878935798c0e66d172742eae50ba6b7f5|2025-09-12|refactor(ui): replace select with command-based popover in department selector
+f17760095875a0cf9cb21fdeeae23ba3a82d4e0a|2025-09-11|refactor(machines): consolidate machine management components and fix form handling
+e8a96149c52da359e388b93d74f3a89a1d277309|2025-09-10|fix(machine): set default status to 'active' and use constant for removal priority
+3f8e49ee2cdbc776af662a2c4a18c989eaf5f43a|2025-09-10|feat(machine): add status field and improve form UI
+3ff87df6fdaa5458cda0044c5a23ae2c257ca5d3|2025-09-10|refactor(machine): reorganize machine hooks into dedicated directory
+6afe6d1e6c2334f98022bd96e10294ab48b96efa|2025-09-10|refactor(horizontal-dnd): improve drag overlay implementation and imports
+19a5d680b6268b0ddd6cfea6560bacc88318ca26|2025-09-10|feat(machine): improve machine form and API handling
+42953468f08da38047f2028d9672745b4efe8005|2025-09-09|feat(machine): add machine form with validation and submission logic
+357e47223595da9079696dd6063e85e434fc185b|2025-09-09|chore: remove unused example page component
+49829066acdcdb9f1d85264aa8fc7336f36642a4|2025-09-09|fix(ui-components): disable select all by default and adjust dnd height
+76546c60ed7c24c3813f1f5351095012a01492e2|2025-09-09|style(machine-table): update table styling and remove redundant classes
+317f278caa68117238e48ee4e3a851c4e25a9319|2025-09-09|refactor(constants): extract common className and update status labels
+42e9bd533f19d887fb1b3501dc6e65f8a87f1f6c|2025-09-09|feat(table): extract sorting icons into reusable component
+e80a3655d2ae7efb0bd36d26f56e4f3d67509a90|2025-09-09|feat(machines): add machine filters and table components
+528450734fdd053b7108f8c47471939c5ae80617|2025-09-09|feat(machines-table): implement fixed columns table with sorting and loading states
+4b3b221dc275934da5df1da79a5a7959abb84830|2025-09-09|feat(machines): add machines dashboard with stats, filters and table view
+aa6b4a55f7a97ff2c6ed8f9b4902f372b34d9a2b|2025-09-08|feat(horizontal-dnd): improve drag and drop UX with overlay and visual feedback
+7ee87873ae31fad0e5480835c2bd348c6d7902ef|2025-09-08|feat(machine): add machine api endpoints, types and hooks
+4e720df3ecbf00ab9bdeef42729d26eed6feb01a|2025-09-08|refactor(components): remove unused searchableText and clean up code
+9747e99b27e994fefd74ddc952f96c806a6acaed|2025-09-08|feat(rooms-multi-select): add drag and drop priority sorting for rooms
+759fbb93aefb384985c788b26779aad4d7d9057b|2025-09-08|fix(feature-flag): improve validation and handle null value case
+d0e0c5cf77fbd67442f5e05ae48aef5b4b56f875|2025-09-07|feat(rooms): add rooms api, types, hooks and multi-select component
+ff1a3a8941e551cb920e987a1d74110324203d1a|2025-09-07|feat(enhanced-multi-select): add single select mode support
+3c28775c1dd2c9444308c556f044d451ffabc2f2|2025-09-07|feat(staff-multi-select): add staff multi-select component with avatar support
+bc4e293fb28a4aaaa99f7de9e83837351895d849|2025-09-07|style(enhanced-multi-select): remove unused Search import and set min width for popover
+70a9518f33ab889da3a3740a49e4cac497ea5766|2025-09-07|chore
+5c8b36754788ad812a9c67fba707b8af779d6bfb|2025-09-07|feat(components): add department selector and service multi-select components
+8c04d232b5eb302b4f89c2cc4c9a512125bdc50f|2025-09-07|feat(ui): add enhanced multi-select component with customizable options
+1df376dc034b454cb27ce7eda33081d894d23bf1|2025-09-07|feat(ui): add department selector component with example usage
+d7470830a5afc4d692e365c4f970c5e1b3961313|2025-09-06|fix(doctor-staffs): hide current week button when editing timeframe
+951af78e087e124a1738e340bc555fe4a7ecf14b|2025-09-06|feat(rota): update UI styles and add disabled state for preview schedule
+2d2531a6d04d316e60449a8cb4fd16b7d7270b42|2025-09-06|feat(rota): add current week navigation and visual enhancements
+7bfa26430685ec038c2e264e1de81071123f4acc|2025-09-06|refactor(use-leave-form): replace date string conversion with utility function
+20166d7ad75ee9a6e1a37f396fe5652d65a0062b|2025-09-06|feat(leave-form): handle date changes during leave editing
+aff75949cf6dc845c6559526fcd10cf19ec4d322|2025-09-06|feat(rota): add date string conversion for rota creation
+639eed8f14703d4be7c310bd582e7d9028446cb9|2025-09-06|feat(rota): add loading state and success callback to rota creation
+09d6b1c5b2c46b98df8e58db96e890ff33a5d51b|2025-09-06|feat(staff): add view details link to staff table dropdown
+130a5c922bf2e0c43a57923789e39cf067ab59f3|2025-09-06|fix(staff): improve staff availability refresh logic and UI
+c4819bd1df0a9d44a1a35e754c8e8cc0777db8b4|2025-09-04|fix(leave-management): add loading state to delete confirmation dialog
+8380e0f424523db7e126d5320bca92ed90362c0c|2025-09-03|refactor: centralize default time range constant and fix date comparison
+12d19f43352941d8bc59115125f45fe4ddc02c81|2025-09-03|chore
+c3280ea7dbb623b0eca964d1be1ce2bdc2f68355|2025-09-03|feat(leave-management): implement leave management feature with validation and UI components
+3372420f146e0cca9439a23c251ca859d5c291ef|2025-09-03|refactor(admin): remove staff-related components and consolidate under doctor-staffs
+15508f27f886ad0e9bd0858e567f0b0a1fedf574|2025-09-03|style(StaffTable): improve table styling with consistent borders and heights
+01e04da2e92d6665f980071d7ed66eef88f8f1af|2025-09-03|fix(leaves-table): format time ranges and update text color
+ab59c0ba93622f25d82ba9b1343fe0648001c4c3|2025-09-03|refactor(leave-management): simplify leave form and api handling
+051de063a822af8c302540b7e5dde46bf6e47e3a|2025-09-02|feat(leave-management): implement leave upsert and delete functionality
+02f944dcfea788662ff22b6e28ad67df45ea0a95|2025-09-02|feat(leave-management): add leave management feature with table view and API integration
+71bdf3cbd142e052f50d843d3380002f188397b7|2025-09-02|fix(doctor-staffs): handle 403 error when updating staff availability
+333e40496b7df1e2d00506a91cec64e2fb1ffac6|2025-09-02|refactor(staff): remove selected staff redux slice and simplify staff selection
+ec61491e893720f5a0432822d11690c803e1da77|2025-09-02|refactor(staff): fix typo in constant name and move selected staff slice
+832899303c677c2cdcb1f53c185187328d2d1488|2025-09-02|refactor(staff): simplify staff name handling by adding fullName field
+4c999b6aca7b58bd324ebe5ce63c7cfeb180a244|2025-09-02|chore
+468d60ff1576813567ece5865666e0a5813ba8bb|2025-09-02|refactor(rota): move date range display logic to separate component
+469fb9747ab4795d2248358cbf93b6c457343929|2025-09-02|refactor(day-time-picker): remove unused sortedTimeFrames memoization fix(use-staff-availability): add loading state for initial data fetch
+f3d415f67555e5c0f730fd45aabdb63726ee2648|2025-09-02|fix(rota): adjust pathname parsing in breadcrumb component
+92521ff338aefa649b7eded184a430da3ad48373|2025-09-02|chore
+681af17ed5687ba8b8e44610e94cc252436c7799|2025-09-02|feat(rota): add editing mode for staff availability management
+147bd9fd3fefc96eea69386d653566c8b7a79072|2025-09-02|refactor(staff-rota): improve staff selection and availability components
+709a94045af8bd0ed4d88e6abe15e6042d10e090|2025-09-01|feat(availability): implement monthly availability management system
+2026ea097f8126a1a6ac8e22efd04a24b4f74d93|2025-09-01|perf(rota): optimize time picker and staff availability hooks
+eed71ff2208573b0a8809d602f49121f5fed0f40|2025-09-01|feat(staff-rota): add rota creation feature with staff selection
+a31acacb720f7975c3d13ee46e9ee09fe7f73e3e|2025-08-31|perf(day-time-picker): optimize time frames sorting with useMemo
+ad7a93c912c4fb93b2827f5edc8971af5238a4e0|2025-08-26|style(ui): adjust button heights to consistent 44px (h-11)
+bd55f0ed8f539d58eb04717fbc0bdd7d3b443502|2025-08-26|feat(doctor-staffs): add navigation to new rota page
+9e2d1f32ae8cfbdb4ae3389272d8c56081853bf8|2025-08-26|style(rota): adjust button heights and spacing in week picker
+817678882eaef1a4e434f829e9b60344f2b6b68a|2025-08-26|feat(rota): add preview schedule component and styling improvements
+af5f2a29a003f1d70dc6fb36c9aaba4509465d00|2025-08-26|feat(rota): add rota creation feature with date range and week copying
+9aa5ac3af994c307c732b38ac390e69c1eb60b4a|2025-08-25|feat(rota): add staff availability management components
+a1124f7156af981729e87698f962b56bab6a67cc|2025-08-25|feat(ui): add time picker component and refactor week range picker
+1c50a1d8ffcd4b5eb3fbca528a3eae0cd1ec7f05|2025-08-25|feat(auth): refactor token handling and implement centralized refresh service
+14b745359436cf727fca1b520f819f386be122ef|2025-08-25|feat(ui): add week range picker component and staff page integration
+66a476e8cf5ec979cc46d9255b740030654bd2b5|2025-08-25|feat(staff): add staff statistics component and user status enum
+9439d7e9b0aa0189208fd5eed84fd271fbdc247d|2025-08-24|refactor(StaffTable): remove role column and sorting functionality
+acafea3ccdba30f5cb3eb64068ad527adc8f3b88|2025-08-24|chore
+697bd3f72e05fa54410c28454dd00df5f72d3761|2025-08-24|feat(staff): improve staff management UI and functionality
+653e693078f0a4f39b1d8609a6d0278add2aa4ca|2025-08-21|build: update @hookform/resolvers dependency to v5.2.1
+d53689eef1e5f8f72f5f79a47eea1802261f4c1c|2025-08-21|fix(StaffModal): improve form validation and styling
+623eedb93fb972dca8b537cbe410ece27e726702|2025-08-21|build: update @hookform/resolvers dependency to v5.2.1
+54b73c8d948cc160c7607ec46e50bfb109b050af|2025-08-19|Revert "Global hospital selection"
+a56a293bf622bb186b7fabe0b75ea77b83de7c15|2025-08-19|chore
+59d813b6cfbac96235fe30858ceb169f14d2a33b|2025-08-19|feat(auth): implement custom logout with token cache cleanup
+29ac75f682be3a1f0bb54672387a04365f5f3f9b|2025-08-18|feat(auth): refactor token refresh logic and add TokenRefreshService
+7f83248aa0d9422b86822378125085cdda0eb26c|2025-08-18|refactor(dialog): split dialog component into simplified and redesigned versions
+8408f7cb40e3046d77ea09dfcb483822fab78aa0|2025-08-18|feat(dialog): enhance dialog component with auto separators and padding
+821489963edce681cf747a68d36d90a835498202|2025-08-18|feat(staff-table): implement sorting and avatar display using react-table
+ef861723a910fd1c1fc3eb5d044101a669bd71b5|2025-08-18|chore
+cf5ca086cd366b81784ba38349b69a34d111ca6c|2025-08-18|feat(staff): enhance staff management with password generation and deep comparison
+b45a47e12cbd73e8b060673af33939c06a767249|2025-08-18|feat(staff): add gender field to staff form
+ca039cedc7d4d683e6533ccdaf457d0100734ed5|2025-08-17|refactor(redux): move StoreProvider to lib directory
+5ee9944fa91d258f5291ab7d504f34471568da64|2025-08-17|refactor(staff): consolidate staff operations into single hook and update API calls
+521ea74b9f7d3d6672b429e3587ff5b043cb0ec1|2025-08-17|feat(login): add feature flag support for social login buttons
+d0afc73ef06da52b426547a32d302919e334a64a|2025-08-17|feat(staff): add staff management modal with form validation
+670ba283cfd0e08307560e80f191c9a9ab78234c|2025-08-17|refactor(staff): move staff components to shared components directory
+fbe7692a7b85dae5893b2c8fab2842bd32b5dcc7|2025-08-17|feat(doctor-staffs): implement staff management with filters and table
+4afef22b61d35c09419dcf8d0d053efb0851d365|2025-08-17|fix: sidebar issue when long title
+cc6a3cb2ca83a65804862fe6917a5cc538902b0c|2025-08-17|feat: populate the page title on the navbar.
+90d02563d6a2e51d2b5b411667cad81c9e81e1ba|2025-08-17|feat(doctor-staffs): add doctor staffs page and related components
+a98189d33be26dcdcd3d53c0d29a3ff7df33f209|2025-08-17|refactor(redux): move hooks to redux-store directory and update imports
+2d3338d67f5a5bff496927a6b165a70a94bdb684|2025-08-17|refactor(admin): replace custom header with HospitalSelector component
+9a50cf2a3593d27a10a1222e63a400a021108c11|2025-08-17|refactor(redux): restructure store and add hospital feature
+5a6b051563f38428d0b801e926ee0db1c658b9bb|2025-08-16|feat(sidebar): add tooltips for collapsed sidebar items
+91de4700135be86b32e75f02b3826e361a739eed|2025-08-16|refactor(auth): improve role handling and token expiration logic
+d92047f60a48f5e60b094e5ec3e4c4d07ef01fca|2025-08-16|chore: header style
+76b201073c116705e8ceb6f6f1466fea8c3708a0|2025-08-16|fix: correct spacing and type definitions for user role
+a2ab3d81b1f5c46deb829523a3d9bae192ae8e7a|2025-08-16|chore
+2efa83105992fe186ccc1fca1db84f27b152e51d|2025-08-16|feat(auth): add role-based sidebar permissions
+37f82803e6cca54d8f644affa28d325cf046c807|2025-08-16|refactor(admin): remove unused sidebar components and clean up nav items
+8e858ea790a9dd3b2e882632be053c3eda692bd2|2025-08-14|fix(feature-flag): improve type safety and add toast notification
+8fcdf3f932395c9e7f9ffb62fad5ea6583e31287|2025-08-14|feat(feature-flag): add qa tools page and wrapper component
+3623cef3fe71a0c7d265606596435a6f551313b1|2025-08-13|docs(use-create-feature-flag): add todo comment about validation issue
+d75fa0f8feb4a420380ad769df1ec7906c7aecdc|2025-08-13|feat(hooks): add 'use client' directive to feature flag hooks
+9456ad7ef97c73785186a59a8a3b90bd8af8b2ce|2025-08-12|refactor(feature-flags): improve form validation and remove mock data
+bbae6d1ea7d855be3800fb806d56f5ff42314450|2025-08-12|feat(feature-flags): add feature flag management ui and api integration
+a6870d114d6d5641cc6f26e0e5770e0e137950fb|2025-08-11|feat: add feature flag management system

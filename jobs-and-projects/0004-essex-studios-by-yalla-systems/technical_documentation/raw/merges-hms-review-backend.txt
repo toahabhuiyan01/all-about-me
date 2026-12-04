@@ -1,0 +1,12 @@
+69a5400235621cee3bc71cd8c28f2b29895df9b0|2026-06-20|Merge pull request #31 from YallaSystems/scrum-1284
+8015590895ff14e9958c23675c4c829c07bd4903|2025-12-25|Merge pull request #6 from YallaSystems/scrum-840
+5ee7c30a143acf13e835ebe15ac54efc14d4ff30|2025-12-22|Merge pull request #5 from YallaSystems/scrum-779
+f597fe7bd4672885610f3208cc7a321ae3607ede|2025-12-11|Merge pull request #3 from YallaSystems/review
+2cf48068d18097f4319d701027fb8ce1e4c2dffd|2025-12-11|Merge pull request #4 from YallaSystems/test-db
+57d905332761a8122f9330bf8306f1199297dfc8|2025-12-06|Merge pull request #1 from YallaSystems/project-setup
+acdf063853763fb10886083b95b491e90a25e286|2025-12-06|Merge pull request #2 from YallaSystems/ci/cd-and-workflows
+9bf8578ad8d134eadee7bec52e07d094dbaa19e0|2025-12-03|Merge branch 'ci/cd-and-workflows' into review
+4ec43c8ac053f874365d7503053b368f3c00238a|2025-12-03|Merge branch 'project-setup' into ci/cd-and-workflows
+c917d881876991c938715af22315413b8ff60afb|2025-12-03|On review: review-stats
+0b5570cd60532810f0801c1929758c9fe25a345a|2025-12-02|Merge branch 'project-setup' into ci/cd-and-workflows
+7e1cc224dde1dab2f74dd416dbbfe4d59392a3bc|2025-12-02|Merge branch 'project-setup' into ci/cd-and-workflows

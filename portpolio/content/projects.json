@@ -1,0 +1,179 @@
+{
+  "projects": [
+    {
+      "slug": "docdesk",
+      "title": "DocDesk — Doctor Prescription Platform",
+      "shortTitle": "DocDesk",
+      "type": "launch",
+      "status": "live",
+      "featured": true,
+      "dateRange": "May 2026 – Aug 2026",
+      "oneLiner": "Web platform where doctors write, share, and verify prescriptions, and patients book visits and view their prescriptions.",
+      "problem": "Doctors write prescriptions on paper and patients lose them or photograph them into chat threads. Small clinics need a structured way to write, share, and verify prescriptions without forcing every patient through a full account signup.",
+      "approach": [
+        "Sole author of 4 repositories: a NestJS API, a React doctor dashboard, a Next.js patient app, and an Express medicine search microservice.",
+        "Structured prescription domain with QR share/verify tokens and role-scoped queries, plus OpenFGA relationship-based sharing (patient = owner, doctor = viewer) documented as an ADR.",
+        "Auth with email/SMS OTP, Google login, rotating refresh tokens, and Cloudflare Turnstile; offline prescription drafts auto-saved to IndexedDB with a resume UI.",
+        "Medicine search with PostgreSQL as source of truth and Meilisearch dual-write for weighted, typo-tolerant queries.",
+        "Observability with 14 Prometheus metrics, Grafana and Loki dashboards, and Uptime Kuma; GitHub Actions SSH deploys to a VPS with Doppler-managed secrets."
+      ],
+      "architecture": "Four services behind one domain: a NestJS API owning the prescription, appointment, and auth modules; a React doctor dashboard and a Next.js patient portal as separate frontends; an Express search microservice dual-writing medicine data into Meilisearch. Redis carries sessions and a BullMQ mail queue with retries and a dead-letter queue. Docker containers are built and deployed by GitHub Actions to a VPS, with Prometheus scraping the API and Grafana/Loki serving dashboards.",
+      "challenge": "Giving patients access to a prescription without a full account. The solution was relationship-based authorization with OpenFGA — the patient is the owner, the prescribing doctor is a viewer — so sharing is a QR link with a scoped token instead of a credentials hand-off, and the trade-off is written up in an ADR.",
+      "outcome": "Live at docdesk.bd and app.docdesk.bd (HTTP 200 verified 2026-11-19). 249 commits, built solo from May to Aug 2026, with CI/CD, a full Prometheus/Grafana/Loki monitoring stack, privacy and terms pages, and ADRs for the hard decisions.",
+      "techStack": [
+        "TypeScript",
+        "NestJS",
+        "PostgreSQL",
+        "TypeORM",
+        "Redis",
+        "BullMQ",
+        "React",
+        "Next.js",
+        "Express",
+        "Meilisearch",
+        "OpenFGA",
+        "Docker",
+        "GitHub Actions",
+        "Prometheus",
+        "Grafana",
+        "Loki",
+        "Cloudflare Turnstile"
+      ],
+      "links": {
+        "live": "https://docdesk.bd",
+        "repo": "https://github.com/SynZora/prescription-app-backend"
+      },
+      "image": "/projects/docdesk.svg",
+      "seoDescription": "Case study of DocDesk, a solo-built prescription platform for doctors and patients: NestJS, PostgreSQL, Meilisearch, OpenFGA authorization, and a full CI/CD and monitoring stack."
+    },
+    {
+      "slug": "keywordfix",
+      "title": "KeywordFix — AI Negative-Keyword Engine for Google Ads",
+      "shortTitle": "KeywordFix",
+      "type": "launch",
+      "status": "live",
+      "featured": true,
+      "dateRange": "Jun 2025 – Jul 2026",
+      "oneLiner": "Chrome extension, dashboard, and AI engine that syncs search terms from the Google Ads API, detects wasted-spend queries, and adds them as negatives — automatically or after review.",
+      "problem": "PPC marketers export search-term reports to spreadsheets, filter them by hand, and paste negatives back into Google Ads — a loop that runs weekly and still misses queries while the budget leaks. The work is repetitive, the volume grows with every campaign, and nobody catches the wasteful terms fast enough. KeywordFix closes that loop in the browser, then automates it: search terms sync from the Google Ads API on a schedule, an AI pass scores them against each account's preferences, and flagged queries become negatives.",
+      "approach": [
+        "Sole author of both repositories: a Next.js web app and a Manifest V3 Chrome extension.",
+        "Google Ads API integration: OAuth-connected accounts, periodic search-term sync that pulls the latest queries without manual exports.",
+        "AI detection layer: each search term is scored for relevance against per-account preferences and campaign context, and low-relevance queries are flagged as negative candidates with a stated reason.",
+        "Two application modes, chosen per account: fully automatic (flagged terms are added as campaign-level negatives immediately) or approval queue (each candidate waits for a one-click review before it is applied).",
+        "Every AI decision is recorded with the term, the matched preference, the reason, and the resulting negative — an audit trail that can be undone rather than a black box.",
+        "Extension capture for the manual path: content script reads Google Ads via text selection and row checkboxes, re-attaching to dynamic rows with a MutationObserver.",
+        "Match-type formatting (broad, phrase, exact) with clipboard copy and .txt export.",
+        "Server-side license keys with 32-byte device binding and one-device activation, so the extension cannot self-authorize.",
+        "Team accounts with organizations, expiring invitation tokens, per-member licenses, and org/system admin roles.",
+        "Auth with email and password, Google sign-in, hashed OTPs with attempt and resend caps, and RS256 JWTs."
+      ],
+      "architecture": "A Next.js app on Vercel owns auth, licensing, teams, the Google Ads API connection, and the automation engine over MongoDB with Mongoose. A scheduled sync job pulls search terms per connected account through the Google Ads API and normalizes them into the account's search-term history. The detection pass scores each new term against that account's saved preferences and campaign context, producing a negative candidate or discarding it. Depending on the account's mode, candidates are either applied immediately as campaign negatives through the same API or held in an approval queue in the dashboard, where a reviewer approves or dismisses each one. Every write is logged with its reason and a reversal record. The Chrome MV3 extension stays a thin client: a content script reads the Google Ads DOM, a service worker holds no secrets, and every license check round-trips to the server where the key is bound to a 32-byte device fingerprint.",
+      "challenge": "Making automation safe enough to leave running. A wrong negative silently kills valid traffic, so the engine had to be conservative and reversible: preferences are explicit per account, every candidate carries the reason it was flagged, auto-mode has a reviewable trail with the ability to undo, and the approval queue exists precisely so a team can start there and graduate to automatic once they trust it. Licensing was the second hard problem — anything checked inside the extension can be patched out, so validation runs server-side with device binding and a switch-device flow. On the DOM side, Google Ads renders tables through Angular, so a MutationObserver keeps the capture layer attached as rows appear and disappear.",
+      "outcome": "Live at app.keywordfix.io on Vercel (HTTP 200 verified 2026-11-19). The AI negative-keyword engine is built and running: connected accounts sync search terms on a schedule and apply negatives automatically or through the review queue. 159 commits, built solo from Jun 2025 to Jul 2026. Stripe subscriptions and coupons were built and later shelved to branches when the core workflow mattered more than billing.",
+      "techStack": [
+        "TypeScript",
+        "Next.js",
+        "React",
+        "MongoDB",
+        "Mongoose",
+        "Tailwind CSS",
+        "shadcn/ui",
+        "TanStack Query",
+        "Zustand",
+        "Chrome Extension MV3",
+        "Google Ads API",
+        "OAuth 2.0",
+        "LLM classification",
+        "JWT (RS256)",
+        "Nodemailer",
+        "Vercel"
+      ],
+      "links": {
+        "live": "https://app.keywordfix.io",
+        "repo": "https://github.com/toahabhuiyan/keyword-fix"
+      },
+      "image": "/projects/keywordfix.svg",
+      "seoDescription": "Case study of KeywordFix: a Next.js dashboard and Chrome extension with an AI engine that syncs search terms through the Google Ads API, detects wasted-spend queries, and adds negatives automatically or after review."
+    },
+    {
+      "slug": "ai-rag-chatbot",
+      "title": "AI RAG Chatbot — Chat With Your Documents",
+      "shortTitle": "AI RAG Chatbot",
+      "type": "hobby",
+      "status": "unfinished",
+      "featured": true,
+      "dateRange": "Nov 2025 – Sep 2026",
+      "oneLiner": "Multi-tenant platform that trains a chatbot on your text, PDFs, or website and answers questions only from that content, with citations.",
+      "problem": "Language models hallucinate on private documentation. I built this to learn retrieval-augmented generation end-to-end — every stage of it, from chunking to citation enforcement, not just the happy path.",
+      "approach": [
+        "Ingestion pipeline: PDF extraction, text paste, sitemap-first website crawling, and custom chunking with an experimental semantic mode.",
+        "Hybrid retrieval in Qdrant: dense plus custom hashed sparse vectors fused with Reciprocal Rank Fusion, filtered per tenant by chatbotId.",
+        "Retrieval orchestration: history trimming, LLM query rewriting for follow-ups, confidence-gated multi-query expansion, parent-chunk dedup, and citations on every answer.",
+        "Rate-limited BullMQ training jobs with persisted progress and failure state — batches of 10, 60 chunks per minute.",
+        "Multi-tenant NestJS backend with org-scoped authorization, refresh-token auth with OTP, structured logging, and LLM-generated conversation analytics.",
+        "React dashboard plus an embeddable iframe chat widget, with an axios layer that queues 401 refreshes."
+      ],
+      "architecture": "A NestJS backend with 17 modules and 13 TypeORM entities coordinates ingestion, embedding, and chat. Documents are chunked and embedded into Qdrant as dense and sparse vectors; hybrid retrieval fuses both with RRF, then a retrieval orchestrator rewrites the query, expands it when confidence is low, and deduplicates parent chunks before the prompt is assembled. BullMQ on Redis rate-limits training jobs, and a React dashboard plus an iframe widget sit in front.",
+      "challenge": "Retrieval quality. Follow-up questions retrieve the wrong chunks because the embedded query has no history, and naive query expansion drowns the results in noise. The fix was LLM query rewriting for follow-ups, confidence-gated expansion that only fires when the first retrieval looks weak, and parent-chunk dedup — each stage designed to fail gracefully into the previous one.",
+      "outcome": "Not deployed — a learning project, and I say so plainly. The backend's last commit was Sep 2026 with the strongest work unmerged on a branch; portfolio claims in the repo were checked against the actual code and corrected where they overstated things.",
+      "techStack": [
+        "TypeScript",
+        "NestJS",
+        "Qdrant",
+        "Gemini API",
+        "BullMQ",
+        "Redis",
+        "PostgreSQL",
+        "TypeORM",
+        "React",
+        "TanStack Query",
+        "Zustand",
+        "Docker Compose"
+      ],
+      "links": {
+        "repo": "https://github.com/toahabhuiyan01/chatbot-backend"
+      },
+      "image": "/projects/ai-rag-chatbot.svg",
+      "seoDescription": "Case study of a from-scratch RAG pipeline: hybrid dense and sparse retrieval with RRF in Qdrant, query rewriting, citations, and rate-limited training jobs in NestJS."
+    },
+    {
+      "slug": "baseerah",
+      "title": "Baseerah — Offline Islamic Practice Tracker",
+      "shortTitle": "Baseerah",
+      "type": "launch",
+      "status": "pre-launch",
+      "featured": false,
+      "dateRange": "Jan 2026 – May 2026",
+      "oneLiner": "Offline-first Android app: prayer times with reliable Azan alarms, a Quran reader with audio, worship counters, and wellbeing tracking — all on-device.",
+      "problem": "Users juggle a prayer-time app, a Quran app, a paper zikir counter, and a habit tracker — and most of those apps demand accounts and phone home to a server. One offline companion could replace all four.",
+      "approach": [
+        "Sole author in React Native and Expo — 80 commits, version 4.1.2.",
+        "Local notification scheduler: a 5-day exact-alarm buffer, reboot detection by comparing the saved schedule against the OS queue, hourly background refill, and retry/backoff on timing fetches.",
+        "Prayer tracking with weekly progress from the Aladhan API and GPS location with a fallback ladder (saved location, permission states, Mecca default).",
+        "Quran reader with a bundled base edition, on-demand edition downloads, favorites and last-read position, and a resumable per-surah audio download state machine.",
+        "Ibadah counters on a date-keyed AsyncStorage pattern, plus wellbeing features behind a feature flag — Google Fit and HealthKit adapters with permission-nag guards.",
+        "Validated JSON backup export and import with per-key conflict resolution: overwrite, keep, or merge."
+      ],
+      "architecture": "A single React Native app with Expo Router, Zustand for local state, and TanStack Query for the few network calls (prayer times, health data). Everything else is on-device: AsyncStorage for tracking data, expo-notifications for alarms, and an hourly background task that refills the exact-alarm buffer. No account system, no backend, no analytics.",
+      "challenge": "Making the Azan ring after a phone reboot. The OS wipes scheduled notifications on restart, so the scheduler keeps a five-day buffer of exact alarms, detects reboots by diffing its saved schedule against the OS queue, refills from a background task every hour, and retries prayer-time fetches with backoff.",
+      "outcome": "Feature-complete at version 4.1.2 with EAS dev, preview, and production build profiles ready, but never launched: Play Store submission is blocked on a privacy policy, versionCode, and store listing assets. Paused since May 2026.",
+      "techStack": [
+        "TypeScript",
+        "React Native",
+        "Expo",
+        "Expo Router",
+        "expo-notifications",
+        "TanStack Query",
+        "Zustand",
+        "AsyncStorage",
+        "EAS Build"
+      ],
+      "links": {
+        "repo": "https://github.com/SynZora/Baseerah"
+      },
+      "image": "/projects/baseerah.svg",
+      "seoDescription": "Case study of Baseerah, an offline-first Android practice tracker with reboot-safe Azan alarms, a Quran reader, and on-device data — built solo with React Native and Expo."
+    }
+  ]
+}

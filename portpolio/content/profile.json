@@ -1,0 +1,240 @@
+{
+  "name": "Toaha Bhuiyan",
+  "title": "Fullstack Developer",
+  "location": "Dhaka, Bangladesh",
+  "openTo": "remote",
+  "yearsExperience": 5,
+  "pitch": "I build scalable web apps from database to UI — Next.js and NestJS on top, CI/CD and observability underneath.",
+  "intro": "Fullstack Developer with 5 years of experience building high-performance web apps with Next.js, React, NestJS, Node.js, and LLM/RAG pipelines. I care about the whole delivery path: type-safe APIs, Tailwind CSS interfaces, CI/CD, and the monitoring that keeps production honest.",
+  "about": [
+    "I work end-to-end. That means the database schema, the API contract, the React screen, the deploy pipeline, and the dashboard that tells you it broke — all of which I've shipped as the sole engineer on products that are live today.",
+    "Most of my recent work is TypeScript across the stack: NestJS services with queues and fine-grained authorization, Next.js frontends with TanStack Query and Zod-validated forms, and GitHub Actions pipelines that deploy Docker containers without a manual step.",
+    "I write the docs and the ADRs too. When a trade-off is worth remembering, I want it recorded where the next person — usually future me — will find it."
+  ],
+  "availability": "Open to remote roles, and open to relocation for the right team.",
+  "email": "toahabhuiyan@gmail.com",
+  "phone": "+8801626711767",
+  "links": {
+    "github": "https://github.com/toahabhuiyan01",
+    "linkedin": "https://www.linkedin.com/in/toaha-bhuiyan/",
+    "email": "mailto:toahabhuiyan@gmail.com",
+    "resume": "/resume.pdf"
+  },
+  "hero": {
+    "panelTitle": "Ownership, top to bottom",
+    "layers": [
+      {
+        "label": "Interface",
+        "tech": [
+          "Next.js",
+          "React",
+          "Tailwind CSS",
+          "TanStack Query",
+          "Zod forms"
+        ]
+      },
+      {
+        "label": "API",
+        "tech": [
+          "NestJS",
+          "REST + GraphQL",
+          "OpenAPI",
+          "OpenFGA auth",
+          "Versioned routes"
+        ]
+      },
+      {
+        "label": "Data and events",
+        "tech": [
+          "PostgreSQL",
+          "Redis",
+          "Kafka",
+          "BullMQ",
+          "Meilisearch"
+        ]
+      },
+      {
+        "label": "Delivery and ops",
+        "tech": [
+          "Docker",
+          "GitHub Actions",
+          "AWS EC2",
+          "Grafana + Loki",
+          "Doppler"
+        ]
+      }
+    ],
+    "stats": [
+      {
+        "value": "5+",
+        "label": "years building production web apps"
+      },
+      {
+        "value": "4 roles",
+        "label": "across 3 companies, frontend to full stack"
+      },
+      {
+        "value": "2 live",
+        "label": "products designed, built, and shipped solo"
+      },
+      {
+        "value": "2,000+",
+        "label": "commits on a 6-repo hospital platform"
+      }
+    ]
+  },
+  "experience": [
+    {
+      "company": "Essex Studios by Yalla Systems",
+      "role": "Full Stack Developer",
+      "slug": "essex-studios-full-stack-developer",
+      "location": "Dhaka, Bangladesh",
+      "start": "2025-06",
+      "end": null,
+      "dates": "Jun 2025 – Present",
+      "bullets": [
+        "Architected a versioned NestJS REST API suite with strict DTO validation, OpenFGA fine-grained authorization, and Doppler-managed secrets.",
+        "Built event-driven asynchronous processing with Apache Kafka and BullMQ, backed by Redis for sessions, caching, and message queues.",
+        "Designed the CI/CD pipeline with GitHub Actions — lint, Jest/Supertest tests, and automated Docker deploys to AWS EC2 — plus centralized logging through Grafana Loki.",
+        "Shipped React and Next.js features with TanStack Query and Zod-validated forms; optimized the rendering path for a 60% increase in user satisfaction."
+      ]
+    },
+    {
+      "company": "TNT The Next Tech Limited",
+      "role": "Full Stack Engineer",
+      "slug": "tnt-full-stack-engineer",
+      "location": "Kwun Tong, Hong Kong",
+      "start": "2023-07",
+      "end": "2024-06",
+      "dates": "Jul 2023 – Jun 2024",
+      "bullets": [
+        "Owned full-stack product development, making scalability and performance decisions across the platform.",
+        "Migrated a legacy codebase and fixed critical stability issues; introduced feature flags and role-based access control.",
+        "Implemented Elastic Observability with OpenTelemetry — logs, metrics, and distributed traces visualized in Kibana dashboards for real-time debugging.",
+        "Built a Zapier app, a React/TypeScript Chrome extension, and a CRM ticketing system with O(1) ticket order processing for high-volume usage."
+      ]
+    },
+    {
+      "company": "TNT The Next Tech Limited",
+      "role": "Frontend Developer",
+      "slug": "tnt-frontend-developer",
+      "location": "Kwun Tong, Hong Kong",
+      "start": "2022-05",
+      "end": "2023-06",
+      "dates": "May 2022 – Jun 2023",
+      "bullets": [
+        "Developed frontend and backend components for web applications with a focus on performance and scalability.",
+        "Built and integrated RESTful APIs with React frontends to improve data flow and user interaction.",
+        "Reduced query response time by optimizing SQL queries and database indexing.",
+        "Practiced test-driven development for backend features and maintained payment integrations including Stripe."
+      ]
+    },
+    {
+      "company": "Shadhin Lab LLC",
+      "role": "Solution Developer",
+      "slug": "shadhin-lab-solution-developer",
+      "location": "Dhaka, Bangladesh",
+      "start": "2021-04",
+      "end": "2022-06",
+      "dates": "Apr 2021 – Jun 2022",
+      "bullets": [
+        "Developed the frontend of an EdTech platform, implementing features that improved usability and user interaction.",
+        "Built interactive React applications with reusable components following React lifecycle best practices.",
+        "Integrated RESTful APIs to retrieve and display data, improving site performance.",
+        "Worked with AWS serverless services."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Bangladesh Army International University of Science and Technology",
+      "degree": "B.Sc. in Computer Science and Engineering",
+      "dates": "Mar 2017 – Jun 2021",
+      "detail": "GPA: 3.68 / 4.0"
+    }
+  ],
+  "certifications": [],
+  "skills": [
+    {
+      "category": "Frontend",
+      "note": "Daily driver for 5 years — design systems, forms, data fetching.",
+      "items": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "JavaScript (ES6+)",
+        "TailwindCSS",
+        "shadcn/ui",
+        "MaterialUI",
+        "TanStack Query",
+        "Zustand",
+        "Redux Toolkit",
+        "Formik",
+        "react-hook-form",
+        "Apollo GraphQL"
+      ]
+    },
+    {
+      "category": "Backend",
+      "note": "NestJS services with queues, auth, and versioned APIs.",
+      "items": [
+        "NestJS",
+        "Express.js",
+        "Node.js",
+        "Serverless Framework",
+        "Python",
+        "REST APIs",
+        "GraphQL",
+        "OpenAPI",
+        "Redis",
+        "Kafka",
+        "BullMQ",
+        "OpenFGA",
+        "Google Ads API",
+        "AI classification"
+      ]
+    },
+    {
+      "category": "Database & Search",
+      "note": "Schema design, indexing, and typo-tolerant search.",
+      "items": [
+        "PostgreSQL",
+        "TypeORM",
+        "MongoDB",
+        "MySQL",
+        "ElasticSearch",
+        "Meilisearch"
+      ]
+    },
+    {
+      "category": "Cloud & DevOps",
+      "note": "I ship it myself: pipeline, containers, dashboards.",
+      "items": [
+        "AWS (Lambda, S3, EC2, API Gateway, CloudWatch, Cognito, SQS, SNS, DynamoDB)",
+        "Docker",
+        "GitHub Actions",
+        "Vercel",
+        "nginx",
+        "Prometheus",
+        "Grafana",
+        "Loki",
+        "Doppler",
+        "OAuth 2.0"
+      ]
+    },
+    {
+      "category": "Practices & Tools",
+      "note": "How the work stays maintainable.",
+      "items": [
+        "Jest",
+        "Supertest",
+        "TDD",
+        "CI/CD",
+        "ESLint",
+        "OAuth / JWT",
+        "Web Scraping",
+        "ADRs & Technical Writing"
+      ]
+    }
+  ]
+}
