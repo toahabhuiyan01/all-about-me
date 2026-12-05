@@ -37,6 +37,12 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "/",
   },
+  // Google Search Console ownership verification (HTML tag method). The
+  // HTML-file method is also served from public/google82dfc23648edd20d.html,
+  // so either one verifies the property.
+  verification: {
+    google: "UMlnjJGjTF0NFc8qFHoyNERA79oJStz8TUWL4tCYTWQ",
+  },
   openGraph: {
     type: "website",
     locale: "en_US",
